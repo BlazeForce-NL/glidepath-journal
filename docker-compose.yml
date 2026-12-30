@@ -1,0 +1,27 @@
+# Glidepath on a VPS, reachable only over the VPN.
+#
+# BIND_ADDR must be the server's Tailscale/WireGuard address (e.g. 100.x.y.z),
+# or 127.0.0.1 when a reverse proxy on the same host serves the VPN. Never use
+# 0.0.0.0 or a public IP. See docs/deployment.md.
+services:
+  glidepath:
+    build: .
+    image: glidepath:local
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "${BIND_ADDR:?set BIND_ADDR to the VPN address in .env}:${HOST_PORT:-3000}:3000"
+    volumes:
+      - ./data:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options: { max-size: "5m", max-file: "3" }
+    # Imports and backups use the same image:
+    #   docker compose run --rm glidepath dist/cli.js import /data/inbox/<file>
+    #   docker compose run --rm glidepath dist/cli.js backup /data/backups/glidepath.db

@@ -1,0 +1,313 @@
+{
+  "mealMissing": "Choose a meal first. This suggestion stays hidden until then.",
+  "mealWindows": "Choose a meal and a time window for Today. You always confirm before saving. Default meals are also used to fill in Libre food entries.",
+  "mealSuggest": "Suggest on Today",
+  "mealfrom": "From",
+  "mealto": "Until",
+  "mealTimesError": "Choose non-overlapping times in breakfast, lunch, dinner order.",
+  "kicker": "Settings",
+  "title": "Settings",
+  "intro": "Every screen calculates with these values.",
+  "save": "Save settings",
+  "saved": "Saved. The dashboard and log now calculate with these values.",
+  "language": {
+    "nl": "Nederlands",
+    "en": "English"
+  },
+  "prefs": {
+    "title": "Appearance, language and unit",
+    "language": "Language",
+    "unit": "Glucose unit",
+    "hint": "Only the display changes. Glidepath always stores and calculates in mmol/L, so switching changes no data.",
+    "save": "Save language and unit"
+  },
+  "thresholds": {
+    "title": "Glucose thresholds ({unit})",
+    "veryLow": "Very low (below)",
+    "low": "Lower limit",
+    "high": "Upper limit",
+    "rangeHint": "Your target range determines the colour of the main glucose card and is used in your charts and reports.",
+    "lines": "Dashed lines in the chart",
+    "lineLow": "Lower line",
+    "lineHigh": "Upper line",
+    "linesHint": "Leave empty to follow your lower and upper limit. These are only guides: the green zone, time in range, GMI and the colours do not change.",
+    "linesOrder": "Check the dashed lines. The lower one cannot be below your lower limit and must be below the upper one.",
+    "colours": "Colour margins for the four tiles",
+    "changeLowMargin": "Above lower limit (+)",
+    "changeHighMargin": "Below upper limit (−)",
+    "neutral": "Neutral zone",
+    "colourHint": "When the latest reading is in this zone, the tiles stay blue-grey. An orange arrow indicates a rapid change. Margins only affect the display.",
+    "more": "Other glucose thresholds",
+    "save": "Save limits and colours",
+    "saved": "Limits and colours saved.",
+    "invalid": "Check ‘{field}’. Use a valid number with up to two decimals. Margins must be zero or greater.",
+    "order": "Check the other glucose thresholds too. Very low < lower limit < tight range ≤ upper limit < very high.",
+    "overlap": "The margins leave no neutral zone. Reduce one or both margins.",
+    "veryHigh": "Very high (above)",
+    "tightHigh": "Tight range up to",
+    "consensus": "Consensus (ATTD 2019): time in range {low}–{high} above 70%, below {low} under 4%, below {veryLow} under 1%, above {veryHigh} under 5%. Tight range {low}–{tight} is a newer, stricter measure."
+  },
+  "analysis": {
+    "title": "Analysis",
+    "fastingFrom": "Fasting window from",
+    "fastingTo": "Fasting window to",
+    "windowHours": "Window after food/exercise (hours)",
+    "bigRise": "Big peak from a rise of ({unit})",
+    "overlapHours": "Food counts as overlapping within (hours)",
+    "lunchWalkMinutes": "Lunch walk without watch (min)",
+    "lunchWalkHint": "Applies to walks from 10:30 until 15:00 with no recorded duration, including past walks. Enter 0 to turn estimates off.",
+    "rapidActionHours": "Rapid-acting duration (hours)",
+    "includeLibre": "Count carbs and insulin from the Libre app",
+    "includeLibreHint": "If you also log the same in the log, switch this off (otherwise it counts twice). A completion of a Libre event always replaces the Libre value.",
+    "prefill": "Count the suggested meal automatically",
+    "prefillHint": "For a Libre food event without a completion, the meal from the note or the default meal for that part of the day counts, marked as a suggestion.",
+    "nutrition": "Check nutritional values automatically",
+    "nutritionHint": "What changed every day and everything every week. Glidepath only prepares proposals.",
+    "sources": "Check Libre and watch data automatically",
+    "sourcesHint": "The past two weeks every day and everything every week. A check changes no readings."
+  },
+  "defaultMeals": {
+    "title": "Default meal per part of the day"
+  },
+  "basal": {
+    "title": "Long-acting insulin (fixed schedule)",
+    "lead": "Your scheduled amount appears in the log after the set time. It counts towards totals once confirmed. From 20:00 until midnight, Today lets you confirm, edit or mark it as skipped. Editing a note alone leaves confirmation pending.",
+    "enabled": "Log the daily dose automatically",
+    "enabledHint": "Only from the moment you switch this on; earlier days are not filled in.",
+    "type": "Insulin type",
+    "units": "Units",
+    "time": "Time",
+    "noTypes": "The Library has no long-acting insulin yet. Add it first."
+  },
+  "dose": {
+    "title": "Dose calculator",
+    "notice": "Calculator, off by default. Only enter values you have agreed with your diabetes team. Active insulin (IOB), exercise, illness, alcohol and fat/protein are not taken into account; you always decide yourself.",
+    "enabled": "Show the calculator in the log",
+    "target": "Target value ({unit})",
+    "roundTo": "Round to",
+    "roundHalf": "0.5 U (half-unit pen)",
+    "roundOne": "1 U",
+    "max": "Warning above (U)",
+    "negative": "Negative correction",
+    "negativeHint": "On: with glucose below your target the meal dose is reduced.",
+    "ratiosTitle": "Carb ratio and correction factor per part of the day",
+    "col": {
+      "from": "From",
+      "carbRatio": "Carb ratio (g per 1 U)",
+      "correction": "Correction factor ({unit} per 1 U)"
+    },
+    "carbRatioAria": "Carb ratio",
+    "correctionAria": "Correction factor",
+    "removeRow": "Remove",
+    "addRow": "+ Row",
+    "ratiosHint": "The first row must be 00:00, times ascending. Example: carb ratio 10 = 1 U per 10 g; correction factor {cf} = 1 U lowers you by about {cf} {unit}. Low threshold now {low}: below it the calculator gives no number."
+  },
+  "help": {
+    "intro": "Here you set how Glidepath calculates: your glucose thresholds, the windows around food and exercise, default meals and the dose calculator. At the top you choose language and glucose unit.",
+    "screen": {
+      "title": "Settings",
+      "what": "The values every screen calculates with. A change applies straight away to everything, including earlier days.",
+      "read": "Every field has an (i) with an explanation. The defaults follow the international consensus.",
+      "watch": "Agree your personal thresholds and targets with your diabetes team. Glidepath gives no treatment advice.",
+      "calc": "All values are stored in mmol/L. If you choose mg/dL, input and display are converted (18.016 mg/dL per mmol/L; consensus thresholds 3.0/3.9/7.8/10.0/13.9 ↔ 54/70/140/180/250). The server checks the order: very low < low < tight range up to ≤ high < very high, each between 2 and 25 mmol/L.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "prefs": {
+      "title": "Language and unit",
+      "what": "The language of the app and the unit in which you see and enter glucose.",
+      "read": "mmol/L is usual in the Netherlands and the United Kingdom, mg/dL in the United States among others.",
+      "watch": "Switching only changes the display. Your data stays the same."
+    },
+    "language": {
+      "title": "Language",
+      "what": "Dutch or English. Texts from the server, such as insights, follow this choice too.",
+      "limits": "Your own notes are never translated. Names from your own lists and the NEVO table stay as they are."
+    },
+    "unit": {
+      "title": "Glucose unit",
+      "what": "mmol/L or mg/dL. All glucose values, thresholds and charts follow this choice.",
+      "calc": "Factor 18.016. The consensus thresholds get their published mg/dL value (3.9 ↔ 70, 10.0 ↔ 180 and so on). Differences (rise, correction factor) use the factor only. In mg/dL mode GMI shows the percentage first, in mmol/L mode mmol/mol first."
+    },
+    "thresholds": {
+      "title": "Glucose thresholds",
+      "what": "The limits that decide what is low, in range and high. Time in range and all colours use them.",
+      "read": "Default: very low below 3.0, low below 3.9, high above 10.0, very high above 13.9 and tight range up to 7.8 mmol/L.",
+      "watch": "Only change these together with your diabetes team. Other thresholds make your figures harder to compare with your care provider's reports.",
+      "calc": "Share of readings: very low = < very low; low = ≥ very low and < low; in range = low to high inclusive; high = > high and ≤ very high; very high = > very high; tight range = low to tight upper bound inclusive.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "veryLow": {
+      "title": "Very low",
+      "what": "Below this value a reading counts as very low (level 2). Default 3.0 mmol/L (54 mg/dL).",
+      "calc": "Consensus target: less than 1% of the time. Agree your personal target with your diabetes team."
+    },
+    "low": {
+      "title": "Low",
+      "what": "Below this value a reading counts as low. Default 3.9 mmol/L (70 mg/dL). This is also the lower limit of time in range.",
+      "calc": "Consensus target: less than 4% of the time below 3.9 (including very low). The dose calculator gives no number below this threshold, and never below 3.9."
+    },
+    "high": {
+      "title": "High",
+      "what": "Above this value a reading counts as high. Default 10.0 mmol/L (180 mg/dL). This is the upper limit of time in range.",
+      "calc": "Consensus target: time in range (3.9–10.0) more than 70%, time above 10.0 less than 25% (including very high)."
+    },
+    "veryHigh": {
+      "title": "Very high",
+      "what": "Above this value a reading counts as very high. Default 13.9 mmol/L (250 mg/dL).",
+      "calc": "Consensus target: less than 5% of the time."
+    },
+    "tightHigh": {
+      "title": "Tight range up to",
+      "what": "Upper limit of the tight range. Default 7.8 mmol/L (140 mg/dL). Time in tight range is the time between low and this limit.",
+      "limits": "A newer, stricter measure; there is no consensus target for it in the 2019 guideline. Must lie between low and high."
+    },
+    "analysis": {
+      "title": "Analysis",
+      "what": "Windows and thresholds Glidepath uses to describe your glucose around food, exercise and the morning.",
+      "read": "The defaults work for most people. Only change them if you know why."
+    },
+    "fastingFrom": {
+      "title": "Fasting window",
+      "what": "The morning period for your morning value. Default 05:30 to 07:00.",
+      "read": "The morning value is the average of your sensor readings in this window.",
+      "calc": "Average of sensor readings with from ≤ time < to, only before the first logged food of that day.",
+      "limits": "Not a true fasting measurement: without logged food Glidepath does not know whether you had already eaten."
+    },
+    "fastingTo": {
+      "title": "Fasting window to",
+      "what": "End of the period for your morning value. Must be after the start."
+    },
+    "windowHours": {
+      "title": "Window after food or exercise",
+      "what": "How long after an event Glidepath looks for your highest and lowest value. Default 3 hours.",
+      "calc": "Peak and lowest = highest and lowest sensor reading from the event up to this number of hours after it. Allowed 1 to 6 hours. An event is only assessed with at least 4 readings after it, reaching at least 90 minutes after the event (or the whole window if that is shorter)."
+    },
+    "bigRise": {
+      "title": "Big peak",
+      "what": "A rise after food of at least this value is called a big peak. Half of it is called a moderate rise. Default 4 mmol/L.",
+      "calc": "Rise = peak in the window minus the start value (average from 20 minutes before to 5 minutes after). Big peak: rise ≥ this value; moderate rise: ≥ half; otherwise calm. Allowed 1 to 10 mmol/L.",
+      "limits": "A description of your own data, not a judgement of your treatment."
+    },
+    "overlapHours": {
+      "title": "Overlap",
+      "what": "If you eat within this time before or after another food event, the reactions mix. Such an event then does not count in averages. Default 1.5 hours.",
+      "calc": "A meal overlaps when another meal lies within this number of hours before or after it. Allowed 0 to 4 hours."
+    },
+    "lunchWalkMinutes": {
+      "title": "Lunch walk",
+      "what": "Choose the estimated length of a lunch walk in your logbook. Logging lunch alone does not count as a walk.",
+      "calc": "Enter 0 to 180 whole minutes. A duration you enter or a matching watch workout takes priority, even after a later import."
+    },
+    "rapidActionHours": {
+      "title": "Rapid-acting duration",
+      "what": "How long rapid-acting insulin works for you. Default 4 hours.",
+      "calc": "Only used for the ‘insulin still active’ notice and in the dose calculator: an earlier dose within this time gives a warning, uncertain Libre insulin within this time blocks the number. Allowed 1 to 8 hours.",
+      "limits": "Glidepath never subtracts active insulin."
+    },
+    "includeLibre": {
+      "title": "Carbs and insulin from the Libre app",
+      "what": "Whether the carbs and insulin you note in the Libre app count in totals.",
+      "watch": "If you also note everything in the Log, switch this off. Otherwise it counts twice.",
+      "calc": "A completion of a Libre event always replaces the Libre value of that event. A workout that comes both from your log and from your watch (within an hour) counts once."
+    },
+    "prefill": {
+      "title": "Count the suggested meal",
+      "what": "For a food event in the Libre app without a completion, Glidepath fills in a meal: from the note, or the default meal for that part of the day.",
+      "read": "Such a meal is marked as a suggestion. Confirm or change it in the Log.",
+      "calc": "Only works when ‘Count carbs and insulin from the Libre app’ is on. Off: only meals you confirm count."
+    },
+    "defaultMeals": {
+      "title": "Default meal per part of the day",
+      "what": "Select a saved meal per part of the day. Turn on suggestions to show it on Today between From and Until. Selecting none hides it. You can change the time and portion before saving or skip today on this device.",
+      "calc": "These times apply to Today. Imported Libre meal events with no recognised meal keep the existing classification. Breakfast 05:00–10:30, lunch 10:30–15:00, dinner 16:30–20:30. Other times count as snacks."
+    },
+    "basal": {
+      "title": "Long-acting insulin (fixed schedule)",
+      "what": "Glidepath puts your fixed daily long-acting dose in the logbook once the set time has passed.",
+      "read": "Until you confirm it, it says ‘automatic, not confirmed yet’. A missed injection stays visible, so the logbook never says ‘taken’ when it was not.",
+      "calc": "A Libre long-acting entry within four hours of the scheduled time replaces a pending placeholder. Confirmed and imported entries keep their original times. Possible duplicates are flagged for review and excluded from confirmed totals.",
+      "limits": "Glidepath never changes the dose itself and gives no advice. When your dose changes (for example from 10 to 12 U), update it here; days already logged stay as they were."
+    },
+    "basalEnabled": {
+      "title": "Log automatically",
+      "what": "On: an automatic dose in your logbook every day after the time. Off: nothing more is added; what was logged stays."
+    },
+    "basalType": {
+      "title": "Insulin type",
+      "what": "Only long-acting (basal) types from the Library, so the dose counts as basal in your totals."
+    },
+    "basalUnits": {
+      "title": "Units",
+      "what": "The dose you take every day, as agreed with your diabetes team. Glidepath calculates nothing with it."
+    },
+    "basalTime": {
+      "title": "Time",
+      "what": "The time you usually inject. After this time the automatic dose appears; if you inject earlier, tap ‘Taken now’ on Today."
+    },
+    "dose": {
+      "title": "Dose calculator",
+      "what": "A calculator for a dose. It is off by default and only calculates with values you enter.",
+      "read": "When switched on you see a suggestion in the Log with the whole calculation. You always decide yourself.",
+      "watch": "Only enter values you have agreed with your diabetes team. Active insulin (IOB), exercise, illness, alcohol and fat/protein are not taken into account.",
+      "calc": "Carbs ÷ carb ratio + (glucose − target) ÷ correction factor, rounded to your pen step, never below 0. Without negative correction the correction part only counts when it is positive. Glucose = your finger-prick reading, otherwise the latest sensor reading up to 20 minutes before (then with a notice).\n\nNo number when: there is no glucose value; your finger-prick reading, the sensor reading or the lowest sensor reading from 30 minutes before to 5 minutes after is below your low threshold (never lower than 3.9 mmol/L); carb ratio, correction factor or target is missing; the event is more than 30 minutes from now; you have not confirmed your carbs as complete; there is unconfirmed insulin from the Libre app within the action time; or the result is above your maximum. An earlier dose within the action time is not subtracted but shown as a warning.",
+      "limits": "Not a medical device. The suggestion is never saved or sent anywhere by itself.",
+      "source": "src/dose.ts; the owner's choice (17 December 2026) to keep the calculator as opt-in."
+    },
+    "doseEnabled": {
+      "title": "Show the calculator",
+      "what": "On: the Log shows a suggestion from the calculator for an event. Off (default): no suggestion."
+    },
+    "doseTarget": {
+      "title": "Target value",
+      "what": "The glucose value the correction calculates towards. Only enter what you have agreed with your diabetes team.",
+      "calc": "Allowed 4 to 12 mmol/L. Without a target the calculator gives no number."
+    },
+    "roundTo": {
+      "title": "Round to",
+      "what": "The step of your pen: 0.5 U (half-unit pen) or 1 U."
+    },
+    "maxDose": {
+      "title": "Warning above",
+      "what": "If the result is above this number of units, the calculator gives no number, only the reason.",
+      "calc": "Allowed 1 to 100 U. Empty = no maximum."
+    },
+    "negativeCorrection": {
+      "title": "Negative correction",
+      "what": "On: with glucose below your target the meal dose is reduced. Off: the correction is never negative.",
+      "watch": "Below your low threshold the calculator gives no number in any case."
+    },
+    "ratios": {
+      "title": "Carb ratio and correction factor per part of the day",
+      "what": "Your carb ratio and correction factor per time period. A row applies from its time until the next row.",
+      "read": "The first row starts at 00:00. Times ascend.",
+      "calc": "1 to 8 rows. If a value is missing in the row for that moment, the calculator gives no number and says which value is missing."
+    },
+    "carbRatio": {
+      "title": "Carb ratio",
+      "what": "How many grams of carbohydrate 1 unit of insulin covers. Carb ratio 10 = 1 U per 10 g.",
+      "calc": "Allowed 1 to 100 g per U."
+    },
+    "correction": {
+      "title": "Correction factor",
+      "what": "About how much your glucose drops from 1 unit of insulin.",
+      "calc": "Stored in mmol/L per U; allowed 0.2 to 20. Converted with factor 18.016 in mg/dL mode."
+    },
+    "mealAssistant": {
+      "title": "Meal assistant",
+      "what": "Here you choose whether Glidepath may use an AI service to find a recipe and estimate your portion from a dish name and photo. Everything is off by default; the assistant then only works locally.",
+      "read": "‘Use OpenAI for photo recipes’ gives permission to send the dish name and a reduced photo to OpenAI when you press the search button. Claude (Anthropic) is available for one-off analyses. You can skip the extra check box when saving here.",
+      "watch": "An AI request may cost money. A proposal stays an estimate: check products and grams before you save. Untick the permission and save to withdraw it.",
+      "calc": "The server checks the permission again on every request. Only the dish name and reduced photo are sent; tableware, weighings and health values are not. Validated proposals are stored encrypted (at most 128, usable for 30 days) so the same photo with the same name does not trigger a new request.",
+      "limits": "A photo does not give a reliable weight, hidden oil or an exact recipe. Estimated portions are not used by the dose calculator.",
+      "source": "Help → Logging food and carbs, and Privacy and your data."
+    },
+    "tableware": {
+      "title": "My tableware and weights",
+      "what": "Your own plates, bowls and glasses, so Glidepath can estimate a portion in a photo better, and the portions you weighed yourself.",
+      "read": "For a plate, measure the diameter of the top rim; for a bowl or glass, also the volume to the rim in ml. Choose one default per type.",
+      "watch": "A weighing only counts when you choose ‘Remember measured weight’ in a photo proposal yourself. Saving or editing a meal does not teach anything.",
+      "calc": "For the same recipe source, tableware and fill level, Glidepath uses the median of up to five recent weighings. With a large deviation the personal correction is dropped and you see a warning. At most 20 pieces of tableware and 50 weighing combinations.",
+      "limits": "Height, density and perspective in a photo remain uncertain. Tableware and weighings stay on your own server and are not sent to an AI service."
+    }
+  }
+}

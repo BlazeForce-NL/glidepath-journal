@@ -1,0 +1,3369 @@
+{
+ "source": "spreadsheet logbook",
+ "ingredients": [
+  {
+   "name": "Volkorenbrood",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 40,
+   "portionG": 35,
+   "portionLabel": "1 snee",
+   "note": null
+  },
+  {
+   "name": "Bruinbrood",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 43,
+   "portionG": 35,
+   "portionLabel": "1 snee",
+   "note": null
+  },
+  {
+   "name": "Witbrood",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 47,
+   "portionG": 35,
+   "portionLabel": "1 snee",
+   "note": null
+  },
+  {
+   "name": "Krentenbol",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 52,
+   "portionG": 60,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Croissant",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 45,
+   "portionG": 45,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Tortillawrap",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 50,
+   "portionG": 60,
+   "portionLabel": "1 wrap",
+   "note": null
+  },
+  {
+   "name": "Knäckebröd",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 65,
+   "portionG": 10,
+   "portionLabel": "1 plak",
+   "note": null
+  },
+  {
+   "name": "Rijstwafel",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 80,
+   "portionG": 8,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Beschuit",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 72,
+   "portionG": 10,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Havermout (droog)",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 60,
+   "portionG": 40,
+   "portionLabel": "4 el",
+   "note": null
+  },
+  {
+   "name": "Muesli",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 62,
+   "portionG": 45,
+   "portionLabel": "1 kom",
+   "note": null
+  },
+  {
+   "name": "Cornflakes",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 84,
+   "portionG": 30,
+   "portionLabel": "1 kom",
+   "note": null
+  },
+  {
+   "name": "Granola",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 60,
+   "portionG": 45,
+   "portionLabel": "1 kom",
+   "note": null
+  },
+  {
+   "name": "Jam",
+   "category": "Beleg",
+   "carbsPer100g": 60,
+   "portionG": 15,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Hagelslag (melk)",
+   "category": "Beleg",
+   "carbsPer100g": 75,
+   "portionG": 15,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Honing",
+   "category": "Beleg",
+   "carbsPer100g": 82,
+   "portionG": 10,
+   "portionLabel": "1 tl",
+   "note": null
+  },
+  {
+   "name": "Pindakaas",
+   "category": "Beleg",
+   "carbsPer100g": 12,
+   "portionG": 15,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Kaas (48+)",
+   "category": "Beleg",
+   "carbsPer100g": 0,
+   "portionG": 20,
+   "portionLabel": "1 plak",
+   "note": null
+  },
+  {
+   "name": "Vleeswaren",
+   "category": "Beleg",
+   "carbsPer100g": 1,
+   "portionG": 15,
+   "portionLabel": "1 plak",
+   "note": null
+  },
+  {
+   "name": "Roomboter / halvarine",
+   "category": "Vet",
+   "carbsPer100g": 0,
+   "portionG": 5,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Olijfolie",
+   "category": "Vet",
+   "carbsPer100g": 0,
+   "portionG": 10,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Witte rijst (gekookt)",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 28,
+   "portionG": 200,
+   "portionLabel": "1 bord",
+   "note": null
+  },
+  {
+   "name": "Zilvervliesrijst (gekookt)",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 25,
+   "portionG": 200,
+   "portionLabel": "1 bord",
+   "note": null
+  },
+  {
+   "name": "Pasta (gekookt)",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 28,
+   "portionG": 200,
+   "portionLabel": "1 bord",
+   "note": null
+  },
+  {
+   "name": "Pasta (droog)",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 70,
+   "portionG": 80,
+   "portionLabel": "1 portie droog",
+   "note": null
+  },
+  {
+   "name": "Volkorenpasta (gekookt)",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 25,
+   "portionG": 200,
+   "portionLabel": "1 bord",
+   "note": null
+  },
+  {
+   "name": "Couscous (gekookt)",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 23,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Aardappel (gekookt)",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 17,
+   "portionG": 200,
+   "portionLabel": "4 stuks",
+   "note": null
+  },
+  {
+   "name": "Zoete aardappel (gekookt)",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 20,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Aardappelpuree",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 14,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Friet (oven)",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 30,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Pizza (kant-en-klaar)",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 30,
+   "portionG": 350,
+   "portionLabel": "1 pizza",
+   "note": null
+  },
+  {
+   "name": "Bruine bonen (gekookt)",
+   "category": "Peulvruchten",
+   "carbsPer100g": 14,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Linzen (gekookt)",
+   "category": "Peulvruchten",
+   "carbsPer100g": 12,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Kikkererwten (gekookt)",
+   "category": "Peulvruchten",
+   "carbsPer100g": 15,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Broccoli",
+   "category": "Groente",
+   "carbsPer100g": 2,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Sperziebonen",
+   "category": "Groente",
+   "carbsPer100g": 4,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Wortel",
+   "category": "Groente",
+   "carbsPer100g": 6,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Doperwten",
+   "category": "Groente",
+   "carbsPer100g": 9,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Mais",
+   "category": "Groente",
+   "carbsPer100g": 15,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Paprika",
+   "category": "Groente",
+   "carbsPer100g": 5,
+   "portionG": 100,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Tomaat",
+   "category": "Groente",
+   "carbsPer100g": 3,
+   "portionG": 100,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Ui",
+   "category": "Groente",
+   "carbsPer100g": 6,
+   "portionG": 50,
+   "portionLabel": "1/2 ui",
+   "note": null
+  },
+  {
+   "name": "Sla / rauwkost",
+   "category": "Groente",
+   "carbsPer100g": 1,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Tomatensaus (pasta)",
+   "category": "Sauzen",
+   "carbsPer100g": 7,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Ketchup",
+   "category": "Sauzen",
+   "carbsPer100g": 23,
+   "portionG": 15,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Mayonaise",
+   "category": "Sauzen",
+   "carbsPer100g": 2,
+   "portionG": 15,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Kipfilet",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 0,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Rundergehakt",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 0,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Zalm",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 0,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Ei",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 0,
+   "portionG": 60,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Tofu",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 2,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Appel",
+   "category": "Fruit",
+   "carbsPer100g": 12,
+   "portionG": 150,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Banaan",
+   "category": "Fruit",
+   "carbsPer100g": 20,
+   "portionG": 120,
+   "portionLabel": "1 stuk (zonder schil)",
+   "note": null
+  },
+  {
+   "name": "Sinaasappel",
+   "category": "Fruit",
+   "carbsPer100g": 9,
+   "portionG": 150,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Mandarijn",
+   "category": "Fruit",
+   "carbsPer100g": 10,
+   "portionG": 70,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Peer",
+   "category": "Fruit",
+   "carbsPer100g": 12,
+   "portionG": 150,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Druiven",
+   "category": "Fruit",
+   "carbsPer100g": 16,
+   "portionG": 100,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "Aardbeien",
+   "category": "Fruit",
+   "carbsPer100g": 5,
+   "portionG": 150,
+   "portionLabel": "1 bakje",
+   "note": null
+  },
+  {
+   "name": "Blauwe bessen",
+   "category": "Fruit",
+   "carbsPer100g": 10,
+   "portionG": 100,
+   "portionLabel": "1 bakje",
+   "note": null
+  },
+  {
+   "name": "Kiwi",
+   "category": "Fruit",
+   "carbsPer100g": 10,
+   "portionG": 75,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Mango",
+   "category": "Fruit",
+   "carbsPer100g": 14,
+   "portionG": 150,
+   "portionLabel": "1/2 mango",
+   "note": null
+  },
+  {
+   "name": "Melk halfvol",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 4.7,
+   "portionG": 200,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Yoghurt naturel",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 4.5,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "Kwark mager",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 4,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "Griekse yoghurt",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 4,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "Vruchtenyoghurt",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 13,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "Chocolademelk",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 10,
+   "portionG": 200,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Sinaasappelsap",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 9,
+   "portionG": 200,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Appelsap",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 10,
+   "portionG": 200,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Cola (regular)",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 10.6,
+   "portionG": 250,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Cola zero / light",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 0,
+   "portionG": 250,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Bier (pils)",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 3,
+   "portionG": 250,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Wijn (droog)",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 1,
+   "portionG": 125,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Druivensuiker / dextro",
+   "category": "Snoep & snack",
+   "carbsPer100g": 90,
+   "portionG": 3,
+   "portionLabel": "1 tablet",
+   "note": null
+  },
+  {
+   "name": "Suiker",
+   "category": "Snoep & snack",
+   "carbsPer100g": 100,
+   "portionG": 5,
+   "portionLabel": "1 klontje/tl",
+   "note": null
+  },
+  {
+   "name": "Chocolade (melk)",
+   "category": "Snoep & snack",
+   "carbsPer100g": 55,
+   "portionG": 25,
+   "portionLabel": "1 reep klein",
+   "note": null
+  },
+  {
+   "name": "Biscuit / koekje",
+   "category": "Snoep & snack",
+   "carbsPer100g": 70,
+   "portionG": 10,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Chips",
+   "category": "Snoep & snack",
+   "carbsPer100g": 50,
+   "portionG": 25,
+   "portionLabel": "1 handje",
+   "note": null
+  },
+  {
+   "name": "Noten (ongezouten)",
+   "category": "Snoep & snack",
+   "carbsPer100g": 10,
+   "portionG": 25,
+   "portionLabel": "1 handje",
+   "note": null
+  },
+  {
+   "name": "Winegums / snoep",
+   "category": "Snoep & snack",
+   "carbsPer100g": 77,
+   "portionG": 20,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Volkoren bolletje",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 42,
+   "portionG": 50,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Koolhydraatarm broodje",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 12,
+   "portionG": 50,
+   "portionLabel": "1 stuk (sterk merkafhankelijk)",
+   "note": null
+  },
+  {
+   "name": "Bananencake",
+   "category": "Snoep & snack",
+   "carbsPer100g": 50,
+   "portionG": 60,
+   "portionLabel": "1 plak",
+   "note": null
+  },
+  {
+   "name": "Dadel (gedroogd)",
+   "category": "Fruit",
+   "carbsPer100g": 65,
+   "portionG": 8,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Taaitaai",
+   "category": "Snoep & snack",
+   "carbsPer100g": 72,
+   "portionG": 40,
+   "portionLabel": "1 poppetje",
+   "note": null
+  },
+  {
+   "name": "Pepernoten / kruidnoten",
+   "category": "Snoep & snack",
+   "carbsPer100g": 72,
+   "portionG": 3,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Stamppot boerenkool",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 12,
+   "portionG": 400,
+   "portionLabel": "1 bord",
+   "note": null
+  },
+  {
+   "name": "Stamppot zuurkool",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 11,
+   "portionG": 400,
+   "portionLabel": "1 bord",
+   "note": null
+  },
+  {
+   "name": "Rookworst",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 2,
+   "portionG": 100,
+   "portionLabel": "1/2 worst",
+   "note": null
+  },
+  {
+   "name": "Pastinaak (gekookt)",
+   "category": "Groente",
+   "carbsPer100g": 12,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Tomatensoep",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 6,
+   "portionG": 250,
+   "portionLabel": "1 kom",
+   "note": null
+  },
+  {
+   "name": "Champignonsoep",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 5,
+   "portionG": 250,
+   "portionLabel": "1 kom",
+   "note": null
+  },
+  {
+   "name": "Vissoep (romig)",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 6,
+   "portionG": 250,
+   "portionLabel": "1 kom",
+   "note": null
+  },
+  {
+   "name": "Cappuccino",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 4,
+   "portionG": 150,
+   "portionLabel": "1 kop (ml)",
+   "note": null
+  },
+  {
+   "name": "Kipsaté / satésaus",
+   "category": "Sauzen",
+   "carbsPer100g": 15,
+   "portionG": 40,
+   "portionLabel": "1 portie saus",
+   "note": null
+  },
+  {
+   "name": "Vloerbrood volkoren (heel)",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 42,
+   "portionG": 40,
+   "portionLabel": "1 snee (geschat)",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker volkoren",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 39,
+   "portionG": 35,
+   "portionLabel": "1 snee (geschat)",
+   "note": null
+  },
+  {
+   "name": "Knäckebröd volkoren",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 68,
+   "portionG": 10,
+   "portionLabel": "1 plak (geschat)",
+   "note": null
+  },
+  {
+   "name": "100% pindakaas naturel",
+   "category": "Beleg",
+   "carbsPer100g": 14,
+   "portionG": 15,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Excellent Pizza spinaci e formaggi",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 26,
+   "portionG": 430,
+   "portionLabel": "1 pizza (diepvries)",
+   "note": null
+  },
+  {
+   "name": "Excellent Steenoven pizza caprese",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 26,
+   "portionG": 415,
+   "portionLabel": "1 pizza (diepvries)",
+   "note": null
+  },
+  {
+   "name": "Excellent Zuurdesem pizza spianata hot honey",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 30,
+   "portionG": 415,
+   "portionLabel": "1 pizza",
+   "note": null
+  },
+  {
+   "name": "Excellent Zuurdesem pizza mozzarella olijftapenade",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 27,
+   "portionG": 430,
+   "portionLabel": "1 pizza",
+   "note": null
+  },
+  {
+   "name": "Pizza 4 kazen",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 24,
+   "portionG": null,
+   "portionLabel": "gewicht onbekend",
+   "note": null
+  },
+  {
+   "name": "Aardappelsalade (AH Basic)",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 15,
+   "portionG": 150,
+   "portionLabel": "1 portie (geschat)",
+   "note": null
+  },
+  {
+   "name": "Magere kwark",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 4,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "Magere kwark met magere yoghurt vanille",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 4.3,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "0% vanille yoghurt",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 5,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "1 minuut basmati rijst",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 31,
+   "portionG": 125,
+   "portionLabel": "1 portie (geschat)",
+   "note": null
+  },
+  {
+   "name": "1 minuut witte rijst",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 35,
+   "portionG": 125,
+   "portionLabel": "1 portie (geschat)",
+   "note": null
+  },
+  {
+   "name": "Aardappelen iets kruimig",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 19,
+   "portionG": 200,
+   "portionLabel": "4 stuks (geschat)",
+   "note": null
+  },
+  {
+   "name": "Aardappelpuree (kant-en-klaar)",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 12,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Aardappelschijfjes",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 18,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Aardappelpartjes voorgebakken",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 20,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Aardappel crisps",
+   "category": "Snoep & snack",
+   "carbsPer100g": 50,
+   "portionG": 25,
+   "portionLabel": "1 handje (geschat)",
+   "note": null
+  },
+  {
+   "name": "Bloemkool",
+   "category": "Groente",
+   "carbsPer100g": 2.9,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Bloemkoolrijst",
+   "category": "Groente",
+   "carbsPer100g": 2.9,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Courgette",
+   "category": "Groente",
+   "carbsPer100g": 5,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Komkommer",
+   "category": "Groente",
+   "carbsPer100g": 1.3,
+   "portionG": 100,
+   "portionLabel": "1/4 komkommer",
+   "note": null
+  },
+  {
+   "name": "Spinazie",
+   "category": "Groente",
+   "carbsPer100g": 0.9,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Champignons",
+   "category": "Groente",
+   "carbsPer100g": 0.4,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Spruitjes (gekookt)",
+   "category": "Groente",
+   "carbsPer100g": 5.2,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Prei",
+   "category": "Groente",
+   "carbsPer100g": 3.8,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Rode biet",
+   "category": "Groente",
+   "carbsPer100g": 6,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Avocado",
+   "category": "Fruit",
+   "carbsPer100g": 1.8,
+   "portionG": 70,
+   "portionLabel": "1/2 avocado",
+   "note": null
+  },
+  {
+   "name": "Frambozen",
+   "category": "Fruit",
+   "carbsPer100g": 4.5,
+   "portionG": 125,
+   "portionLabel": "1 bakje",
+   "note": null
+  },
+  {
+   "name": "Watermeloen",
+   "category": "Fruit",
+   "carbsPer100g": 8,
+   "portionG": 200,
+   "portionLabel": "1 plak",
+   "note": null
+  },
+  {
+   "name": "Quinoa (gekookt)",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 18.5,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Cottage cheese",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 2.3,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Kwark (volle)",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 4.4,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "Yoghurt (volle)",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 3.4,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "Slagroom",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 3,
+   "portionG": 15,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Garnalen",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 0.1,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Kabeljauw",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 0,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Tonijn (blik, op water)",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 0,
+   "portionG": 100,
+   "portionLabel": "1 blikje",
+   "note": null
+  },
+  {
+   "name": "Varkenshaas",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 0,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Amandelen",
+   "category": "Snoep & snack",
+   "carbsPer100g": 14.1,
+   "portionG": 25,
+   "portionLabel": "1 handje",
+   "note": null
+  },
+  {
+   "name": "Walnoten",
+   "category": "Snoep & snack",
+   "carbsPer100g": 5.4,
+   "portionG": 25,
+   "portionLabel": "1 handje",
+   "note": null
+  },
+  {
+   "name": "Chiazaad",
+   "category": "Snoep & snack",
+   "carbsPer100g": 7.7,
+   "portionG": 15,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Pure chocolade",
+   "category": "Snoep & snack",
+   "carbsPer100g": 46.7,
+   "portionG": 20,
+   "portionLabel": "2-3 blokjes",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker zaans witte bollen",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 45,
+   "portionG": 50,
+   "portionLabel": "1 bol (geschat)",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker zaans volkoren bol",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 43,
+   "portionG": 50,
+   "portionLabel": "1 bol (geschat)",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker tijger bruin heel",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 48,
+   "portionG": 35,
+   "portionLabel": "1 snee",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker super mueslibollen",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 39,
+   "portionG": 105,
+   "portionLabel": "1 bol (420 g / 4)",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker mini mueslibol",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 36,
+   "portionG": 42,
+   "portionLabel": "1 bolletje (380 g / 9)",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker waldkorn bollen eiwit",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 26,
+   "portionG": null,
+   "portionLabel": "gewicht per bol onbekend",
+   "note": null
+  },
+  {
+   "name": "Mini eierkoeken",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 64,
+   "portionG": 25,
+   "portionLabel": "1 eierkoek",
+   "note": null
+  },
+  {
+   "name": "Roomboter stroopwafels",
+   "category": "Snoep & snack",
+   "carbsPer100g": 62,
+   "portionG": 39,
+   "portionLabel": "1 stroopwafel (468 g / 12)",
+   "note": null
+  },
+  {
+   "name": "Stroopwafels (390 g)",
+   "category": "Snoep & snack",
+   "carbsPer100g": 63,
+   "portionG": 39,
+   "portionLabel": "1 stroopwafel (390 g / 10)",
+   "note": null
+  },
+  {
+   "name": "Hagelslag puur",
+   "category": "Beleg",
+   "carbsPer100g": 67,
+   "portionG": 15,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Brinta Volkoren graanontbijt",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 64,
+   "portionG": 35,
+   "portionLabel": "4 el droog",
+   "note": null
+  },
+  {
+   "name": "Brinta Graanontbijt appel-rozijn",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 72,
+   "portionG": 40,
+   "portionLabel": "5 el droog",
+   "note": null
+  },
+  {
+   "name": "Krokante muesli proteine 0% suiker",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 36,
+   "portionG": 40,
+   "portionLabel": "1 kom",
+   "note": null
+  },
+  {
+   "name": "Halfvolle kwark",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 3.9,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "Dr. Oetker Ristorante pizza margherita",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 27,
+   "portionG": 295,
+   "portionLabel": "1 pizza (diepvries)",
+   "note": null
+  },
+  {
+   "name": "Dr. Oetker Ristorante pizza salami",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 26,
+   "portionG": 320,
+   "portionLabel": "1 pizza (diepvries)",
+   "note": null
+  },
+  {
+   "name": "Pastasaus pomodori basilicum (vers)",
+   "category": "Sauzen",
+   "carbsPer100g": 7.8,
+   "portionG": 112,
+   "portionLabel": "1/2 bakje (geschat)",
+   "note": null
+  },
+  {
+   "name": "Unox Klassieke tomatensoep",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 5.4,
+   "portionG": 285,
+   "portionLabel": "1 kom (ml)",
+   "note": null
+  },
+  {
+   "name": "Haribo Starmix",
+   "category": "Snoep & snack",
+   "carbsPer100g": 77,
+   "portionG": 25,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Tony's Chocolonely puur 70%",
+   "category": "Snoep & snack",
+   "carbsPer100g": 31,
+   "portionG": 20,
+   "portionLabel": "2-3 blokjes (geschat)",
+   "note": null
+  },
+  {
+   "name": "Andijvie fijngesneden grootverpakking",
+   "category": "Groente",
+   "carbsPer100g": 1.2,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Andijvie gesneden",
+   "category": "Groente",
+   "carbsPer100g": 1.2,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Bimi",
+   "category": "Groente",
+   "carbsPer100g": 2,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Biologisch Creme fraiche",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 3,
+   "portionG": 15,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Biologisch Kruidenzuurkool",
+   "category": "Groente",
+   "carbsPer100g": 1.5,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Biologisch Rode kool met appeltjes",
+   "category": "Groente",
+   "carbsPer100g": 8,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Biologisch Rundersoepballetjes",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 3,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Bleekselderij",
+   "category": "Groente",
+   "carbsPer100g": 1.5,
+   "portionG": 100,
+   "portionLabel": "2 stengels",
+   "note": null
+  },
+  {
+   "name": "Boerenkool",
+   "category": "Groente",
+   "carbsPer100g": 4,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Boerenkool grootverpakking",
+   "category": "Groente",
+   "carbsPer100g": 4,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Botersla",
+   "category": "Groente",
+   "carbsPer100g": 1.5,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Creme fraiche 30% vet",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 3,
+   "portionG": 15,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Fijngesneden ijsbergsla",
+   "category": "Groente",
+   "carbsPer100g": 2,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Flespompoen stukjes",
+   "category": "Groente",
+   "carbsPer100g": 6,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Gegrilde groentemix",
+   "category": "Groente",
+   "carbsPer100g": 5,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Gegrilde paprikamix",
+   "category": "Groente",
+   "carbsPer100g": 5,
+   "portionG": 150,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Gehaktbal plakjes",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 3,
+   "portionG": 50,
+   "portionLabel": "2 plakjes (geschat)",
+   "note": null
+  },
+  {
+   "name": "Gehaktballetjes Hollands 12 stuks",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 5,
+   "portionG": 100,
+   "portionLabel": "5 balletjes (geschat)",
+   "note": null
+  },
+  {
+   "name": "Gehaktballetjes pikant",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 5,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Gemarineerde artisjok",
+   "category": "Groente",
+   "carbsPer100g": 3,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Gezouten macadamia mix",
+   "category": "Snoep & snack",
+   "carbsPer100g": 8,
+   "portionG": 25,
+   "portionLabel": "1 handje",
+   "note": null
+  },
+  {
+   "name": "Groene olijven in plakjes",
+   "category": "Groente",
+   "carbsPer100g": 1,
+   "portionG": 30,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Groene olijven met basilicum",
+   "category": "Groente",
+   "carbsPer100g": 1,
+   "portionG": 30,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "IJsbergsla melange",
+   "category": "Groente",
+   "carbsPer100g": 2,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Knolselderij",
+   "category": "Groente",
+   "carbsPer100g": 5,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Kookroom",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 3,
+   "portionG": 50,
+   "portionLabel": "1 scheut (ml)",
+   "note": null
+  },
+  {
+   "name": "Koolmix",
+   "category": "Groente",
+   "carbsPer100g": 4,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Kruidenkaas light",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 3,
+   "portionG": 30,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Luxe wok Japans",
+   "category": "Groente",
+   "carbsPer100g": 6,
+   "portionG": 200,
+   "portionLabel": "1 portie (kan saus bevatten)",
+   "note": null
+  },
+  {
+   "name": "Luxe wok Japans champignons peultjes",
+   "category": "Groente",
+   "carbsPer100g": 6,
+   "portionG": 200,
+   "portionLabel": "1 portie (kan saus bevatten)",
+   "note": null
+  },
+  {
+   "name": "Muskaatpompoen stukjes",
+   "category": "Groente",
+   "carbsPer100g": 6,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Oven & airfryer courgette rode paprika",
+   "category": "Groente",
+   "carbsPer100g": 4,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Oven & airfryer groente zoete aardappel",
+   "category": "Groente",
+   "carbsPer100g": 12,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Oven & airfryer prei peen",
+   "category": "Groente",
+   "carbsPer100g": 6,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Ovengroente bloemkool champignon",
+   "category": "Groente",
+   "carbsPer100g": 3,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Peulen",
+   "category": "Groente",
+   "carbsPer100g": 5,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Radijs",
+   "category": "Groente",
+   "carbsPer100g": 2,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Ricotta",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 3,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Roerbakgroente Italiaans grootverpakking",
+   "category": "Groente",
+   "carbsPer100g": 4,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Rundersoepballetjes",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 3,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Scharrel kipborrelhapjes gemarineerd",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 3,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Scharrel kipburger 2 stuks",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 4,
+   "portionG": 100,
+   "portionLabel": "1 burger (geschat)",
+   "note": null
+  },
+  {
+   "name": "Scharrel kipburger jalapeño 2 stuks",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 5,
+   "portionG": 100,
+   "portionLabel": "1 burger (geschat)",
+   "note": null
+  },
+  {
+   "name": "Terra Edamame",
+   "category": "Groente",
+   "carbsPer100g": 5,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Tricolor kluitsla",
+   "category": "Groente",
+   "carbsPer100g": 1.5,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Witlof",
+   "category": "Groente",
+   "carbsPer100g": 2.4,
+   "portionG": 100,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Wokgroente Chinees",
+   "category": "Groente",
+   "carbsPer100g": 4,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Wokgroente oosters",
+   "category": "Groente",
+   "carbsPer100g": 4,
+   "portionG": 200,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Arla Skyr naturel yoghurt 0% vet XL",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 4,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "Boursin Cuisine knoflook & fijne kruiden",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 4,
+   "portionG": 30,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "De Zaanse Hoeve Creme fraiche",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 3,
+   "portionG": 15,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Del Monte Ananasschijven op sap",
+   "category": "Fruit",
+   "carbsPer100g": 15,
+   "portionG": 100,
+   "portionLabel": "2 schijven (geschat)",
+   "note": null
+  },
+  {
+   "name": "Fairtrade Original Kokosmelk",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 2.8,
+   "portionG": 100,
+   "portionLabel": "1 portie (ml)",
+   "note": null
+  },
+  {
+   "name": "Fairtrade Original Kokosmelk biologisch",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 2.8,
+   "portionG": 100,
+   "portionLabel": "1 portie (ml)",
+   "note": null
+  },
+  {
+   "name": "Go-Tan Biologische kokosmelk",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 2.8,
+   "portionG": 100,
+   "portionLabel": "1 portie (ml)",
+   "note": null
+  },
+  {
+   "name": "Lipton Ice tea green zero sugar",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 0.5,
+   "portionG": 250,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Lipton Zero green ice tea mango",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 0.5,
+   "portionG": 250,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Molensteen Amandelmeel",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 6,
+   "portionG": 30,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Royal Club Tonic 0% suiker 4-pack",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 0.5,
+   "portionG": 250,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Streeckgenoten Limburgse gehaktballen",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 5,
+   "portionG": 85,
+   "portionLabel": "1 bal (geschat)",
+   "note": null
+  },
+  {
+   "name": "Activia Yoghurt muesli",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 12,
+   "portionG": 125,
+   "portionLabel": "1 potje",
+   "note": null
+  },
+  {
+   "name": "Activia Yoghurt granen",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 12.6,
+   "portionG": 125,
+   "portionLabel": "1 potje",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker rozijnen krentenbollen (wit, 6/10 stuks)",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 53,
+   "portionG": 65,
+   "portionLabel": "1 bol (portie volgens Open Food Facts)",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker rozijnen krentenbollen (volkoren, 4 stuks)",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 50,
+   "portionG": 65,
+   "portionLabel": "1 bol (geschat)",
+   "note": null
+  },
+  {
+   "name": "Dr. Oetker Ristorante pizza hawaii",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 26,
+   "portionG": 355,
+   "portionLabel": "1 pizza (diepvries)",
+   "note": null
+  },
+  {
+   "name": "Appelsientje Kids fruitdrink appel",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 4.6,
+   "portionG": 200,
+   "portionLabel": "1 pakje (ml)",
+   "note": null
+  },
+  {
+   "name": "HiPRO Protein bar caramel",
+   "category": "Snoep & snack",
+   "carbsPer100g": 32,
+   "portionG": 45,
+   "portionLabel": "1 reep",
+   "note": null
+  },
+  {
+   "name": "Tijgerbol wit",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 52,
+   "portionG": null,
+   "portionLabel": "gewicht per bol onbekend",
+   "note": null
+  },
+  {
+   "name": "Campina Zacht en luchtig framboos smaak",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 10,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje (ml)",
+   "note": null
+  },
+  {
+   "name": "Tortilla chips sweet chili",
+   "category": "Snoep & snack",
+   "carbsPer100g": 64,
+   "portionG": 30,
+   "portionLabel": "1 handje (geschat)",
+   "note": null
+  },
+  {
+   "name": "Aardappel ovenschaal Koreaanse stijl",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 13,
+   "portionG": 300,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Appelkruimel koeken",
+   "category": "Snoep & snack",
+   "carbsPer100g": 55,
+   "portionG": 65,
+   "portionLabel": "1 koek (geschat)",
+   "note": null
+  },
+  {
+   "name": "Bakkersbollen boulogne",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 48,
+   "portionG": 60,
+   "portionLabel": "1 bol (geschat)",
+   "note": null
+  },
+  {
+   "name": "Biologisch Quinoa",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 60,
+   "portionG": 60,
+   "portionLabel": "1 portie droog",
+   "note": null
+  },
+  {
+   "name": "Dunne linzenwafels paprika smaak 4-pack",
+   "category": "Snoep & snack",
+   "carbsPer100g": 60,
+   "portionG": 25,
+   "portionLabel": "3-4 wafels (geschat)",
+   "note": null
+  },
+  {
+   "name": "ELL Eiwitrijk volkoren meerzaden half",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 28,
+   "portionG": 35,
+   "portionLabel": "1 snee (zelfde soort als waldkorn eiwit, 28 g)",
+   "note": null
+  },
+  {
+   "name": "Excellent Popcorn crispy chili oil",
+   "category": "Snoep & snack",
+   "carbsPer100g": 55,
+   "portionG": 25,
+   "portionLabel": "1 handje",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker beschuitbollen",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 50,
+   "portionG": 50,
+   "portionLabel": "1 bol (geschat)",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker super rozijnenbollen",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 50,
+   "portionG": 95,
+   "portionLabel": "1 bol (geschat)",
+   "note": null
+  },
+  {
+   "name": "Frikandelbroodje",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 25,
+   "portionG": 110,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Gebakken uitjes",
+   "category": "Snoep & snack",
+   "carbsPer100g": 40,
+   "portionG": 15,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Gehakt cordon bleu",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 12,
+   "portionG": 110,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Grand macarons vanille framboos",
+   "category": "Snoep & snack",
+   "carbsPer100g": 60,
+   "portionG": 35,
+   "portionLabel": "1 macaron",
+   "note": null
+  },
+  {
+   "name": "Ham kaas croissant",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 30,
+   "portionG": 100,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Hotdogbroodjes",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 50,
+   "portionG": 45,
+   "portionLabel": "1 broodje",
+   "note": null
+  },
+  {
+   "name": "Italiaanse mix M",
+   "category": "Groente",
+   "carbsPer100g": 5,
+   "portionG": 150,
+   "portionLabel": "1 portie (onbekende samenstelling)",
+   "note": null
+  },
+  {
+   "name": "Kaas croissant",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 30,
+   "portionG": 90,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Kaiserbroodjes wit nat",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 52,
+   "portionG": 65,
+   "portionLabel": "1 broodje",
+   "note": null
+  },
+  {
+   "name": "Kersenflappen met room",
+   "category": "Snoep & snack",
+   "carbsPer100g": 30,
+   "portionG": 130,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Knäckebröd pompoenpit",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 55,
+   "portionG": 10,
+   "portionLabel": "1 plak",
+   "note": null
+  },
+  {
+   "name": "Kroepoek naturel",
+   "category": "Snoep & snack",
+   "carbsPer100g": 70,
+   "portionG": 20,
+   "portionLabel": "1 handje (geschat)",
+   "note": null
+  },
+  {
+   "name": "Krokante muesli cookies & cream smaak",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 62,
+   "portionG": 40,
+   "portionLabel": "1 kom",
+   "note": null
+  },
+  {
+   "name": "Luchtige crackers naturel",
+   "category": "Snoep & snack",
+   "carbsPer100g": 70,
+   "portionG": 15,
+   "portionLabel": "2 crackers (geschat)",
+   "note": null
+  },
+  {
+   "name": "Luxe hamburger broodjes",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 50,
+   "portionG": 60,
+   "portionLabel": "1 broodje",
+   "note": null
+  },
+  {
+   "name": "Mega mix",
+   "category": "Snoep & snack",
+   "carbsPer100g": 45,
+   "portionG": 30,
+   "portionLabel": "1 handje",
+   "note": null
+  },
+  {
+   "name": "Mezzelune con mozzarella",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 35,
+   "portionG": 125,
+   "portionLabel": "1/2 pak",
+   "note": null
+  },
+  {
+   "name": "Mezzelune ricotta tartufo",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 35,
+   "portionG": 125,
+   "portionLabel": "1/2 pak",
+   "note": null
+  },
+  {
+   "name": "Mini donuts choco",
+   "category": "Snoep & snack",
+   "carbsPer100g": 45,
+   "portionG": 25,
+   "portionLabel": "1 donut",
+   "note": null
+  },
+  {
+   "name": "Mini naan brood volkoren",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 45,
+   "portionG": 50,
+   "portionLabel": "1 naan",
+   "note": null
+  },
+  {
+   "name": "Mini stroopwafels",
+   "category": "Snoep & snack",
+   "carbsPer100g": 62,
+   "portionG": 15,
+   "portionLabel": "1 mini-wafel (zelfde soort als stroopwafels, 62 g)",
+   "note": null
+  },
+  {
+   "name": "Nasi groente",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 22,
+   "portionG": 225,
+   "portionLabel": "1/2 pak",
+   "note": null
+  },
+  {
+   "name": "Pannenkoeken naturel",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 30,
+   "portionG": 50,
+   "portionLabel": "1 pannenkoek",
+   "note": null
+  },
+  {
+   "name": "Pastasaus tomaat mascarpone",
+   "category": "Sauzen",
+   "carbsPer100g": 7.5,
+   "portionG": 112,
+   "portionLabel": "1/2 bakje",
+   "note": null
+  },
+  {
+   "name": "Petit stokbrood meerzaden",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 45,
+   "portionG": 80,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Petit stokbrood wit",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 52,
+   "portionG": 80,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Roomboter cupcake naturel",
+   "category": "Snoep & snack",
+   "carbsPer100g": 50,
+   "portionG": 50,
+   "portionLabel": "1 cupcake",
+   "note": null
+  },
+  {
+   "name": "Roze koeken",
+   "category": "Snoep & snack",
+   "carbsPer100g": 70,
+   "portionG": 40,
+   "portionLabel": "1 koek",
+   "note": null
+  },
+  {
+   "name": "Saucijzenbroodje",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 25,
+   "portionG": 90,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Scharrel kip cordon bleu voordeel",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 12,
+   "portionG": 110,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Scharrel kip saté schnitzel 2 stuks",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 13,
+   "portionG": 125,
+   "portionLabel": "1 schnitzel",
+   "note": null
+  },
+  {
+   "name": "Snoepgroentemix met hummus",
+   "category": "Groente",
+   "carbsPer100g": 8,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Terra Plantaardig 100% pindakaas met stukjes",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 12,
+   "portionG": 15,
+   "portionLabel": "1 portie (naturel is 14 g)",
+   "note": null
+  },
+  {
+   "name": "Terra Plantaardig pastasaus napolitana",
+   "category": "Sauzen",
+   "carbsPer100g": 7,
+   "portionG": 112,
+   "portionLabel": "1/2 bakje",
+   "note": null
+  },
+  {
+   "name": "Terra Tomaat basilicum spread",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 7,
+   "portionG": 30,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Terra Verse pureersoep tomaat oregano",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 6,
+   "portionG": 250,
+   "portionLabel": "1 kom (ml)",
+   "note": null
+  },
+  {
+   "name": "Verse soep Chinese tomaat",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 6,
+   "portionG": 250,
+   "portionLabel": "1 kom (ml)",
+   "note": null
+  },
+  {
+   "name": "XL pizzadeeg",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 48,
+   "portionG": 100,
+   "portionLabel": "1/5 deeg",
+   "note": null
+  },
+  {
+   "name": "Zeewiersalade",
+   "category": "Groente",
+   "carbsPer100g": 5,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Bonduelle Chilibonen in saus",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 10,
+   "portionG": 100,
+   "portionLabel": "1/2 blik",
+   "note": null
+  },
+  {
+   "name": "Bonduelle Maïs salsa",
+   "category": "Sauzen",
+   "carbsPer100g": 10,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Campina Dubbelvla chocolade vanille smaak",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 15,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje (ml)",
+   "note": null
+  },
+  {
+   "name": "Céréal Pure chocolade minder suikers",
+   "category": "Snoep & snack",
+   "carbsPer100g": 40,
+   "portionG": 20,
+   "portionLabel": "2-3 blokjes",
+   "note": null
+  },
+  {
+   "name": "Chio Pom-bär original partypack",
+   "category": "Snoep & snack",
+   "carbsPer100g": 55,
+   "portionG": 25,
+   "portionLabel": "1 handje",
+   "note": null
+  },
+  {
+   "name": "Conimex Gembersiroop",
+   "category": "Snoep & snack",
+   "carbsPer100g": 60,
+   "portionG": 20,
+   "portionLabel": "1 el (ml)",
+   "note": null
+  },
+  {
+   "name": "Conimex Pindasaus Javaans recept",
+   "category": "Sauzen",
+   "carbsPer100g": 12,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Dextro Energy citroen 3-pack",
+   "category": "Snoep & snack",
+   "carbsPer100g": 95,
+   "portionG": 3,
+   "portionLabel": "1 tablet",
+   "note": null
+  },
+  {
+   "name": "Dr. Oetker Ristorante pizza funghi",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 26,
+   "portionG": 365,
+   "portionLabel": "1 pizza (diepvries; margherita/salami/hawaii: 26-27 g)",
+   "note": null
+  },
+  {
+   "name": "Dr. Oetker Ristorante pizza pollo",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 26,
+   "portionG": 355,
+   "portionLabel": "1 pizza (diepvries; margherita/salami/hawaii: 26-27 g)",
+   "note": null
+  },
+  {
+   "name": "Dr. Oetker Ristorante pizza salami mozzarella pesto",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 26,
+   "portionG": 360,
+   "portionLabel": "1 pizza (diepvries; margherita/salami/hawaii: 26-27 g)",
+   "note": null
+  },
+  {
+   "name": "Faja Lobi Platbrood trafasie",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 50,
+   "portionG": 60,
+   "portionLabel": "1 platbrood",
+   "note": null
+  },
+  {
+   "name": "Fruittella Dummy",
+   "category": "Snoep & snack",
+   "carbsPer100g": 75,
+   "portionG": 20,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Grand' Italia Sugocasa aglio",
+   "category": "Sauzen",
+   "carbsPer100g": 5,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Hak Appelmoes 0%",
+   "category": "Sauzen",
+   "carbsPer100g": 10,
+   "portionG": 100,
+   "portionLabel": "1 schaaltje",
+   "note": null
+  },
+  {
+   "name": "Hamlet Candy canes",
+   "category": "Snoep & snack",
+   "carbsPer100g": 90,
+   "portionG": 15,
+   "portionLabel": "1 stok",
+   "note": null
+  },
+  {
+   "name": "HiPRO Protein bar banana peanut butter",
+   "category": "Snoep & snack",
+   "carbsPer100g": 32,
+   "portionG": 45,
+   "portionLabel": "1 reep (caramel: 32 g)",
+   "note": null
+  },
+  {
+   "name": "Karvan Cévitam Zero bosvruchten",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 1,
+   "portionG": 20,
+   "portionLabel": "1 scheut siroop (ml)",
+   "note": null
+  },
+  {
+   "name": "Karvan Cévitam Zero cassis siroop",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 1,
+   "portionG": 20,
+   "portionLabel": "1 scheut siroop (ml)",
+   "note": null
+  },
+  {
+   "name": "Knorr Wortel wraps met 35% wortel",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 45,
+   "portionG": 50,
+   "portionLabel": "1 wrap",
+   "note": null
+  },
+  {
+   "name": "La Morena Nachos kruidenmix",
+   "category": "Sauzen",
+   "carbsPer100g": 50,
+   "portionG": 6,
+   "portionLabel": "1 portie kruidenmix",
+   "note": null
+  },
+  {
+   "name": "La Morena Zwarte bonenspread",
+   "category": "Sauzen",
+   "carbsPer100g": 12,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Laurieri Scrocchi rozemarijn glutenvrij",
+   "category": "Snoep & snack",
+   "carbsPer100g": 60,
+   "portionG": 25,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "LU Prince ministars melkchocolade",
+   "category": "Snoep & snack",
+   "carbsPer100g": 66,
+   "portionG": 30,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Magioni bloemkoolbodem pizza",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 18,
+   "portionG": 195,
+   "portionLabel": "1 pizza",
+   "note": null
+  },
+  {
+   "name": "Maille Cornichons extra fins",
+   "category": "Sauzen",
+   "carbsPer100g": 3,
+   "portionG": 30,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Melkunie Bolletjesvla met vanillesmaak",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 15,
+   "portionG": 150,
+   "portionLabel": "1 schaaltje (ml)",
+   "note": null
+  },
+  {
+   "name": "Molensteen Haverzemelen",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 45,
+   "portionG": 20,
+   "portionLabel": "2 el",
+   "note": null
+  },
+  {
+   "name": "Mutti Pizzasaus aromatica",
+   "category": "Sauzen",
+   "carbsPer100g": 6,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Mutti Tomaten concentraat dubbel",
+   "category": "Sauzen",
+   "carbsPer100g": 17,
+   "portionG": 15,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Patak's Mini naan plain",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 50,
+   "portionG": 47,
+   "portionLabel": "1 naan",
+   "note": null
+  },
+  {
+   "name": "Patak's Pappadums garlic coriander kant en klaar",
+   "category": "Snoep & snack",
+   "carbsPer100g": 50,
+   "portionG": 10,
+   "portionLabel": "1 pappadum",
+   "note": null
+  },
+  {
+   "name": "Red Band Schatkistjes zacht zoet uitdeelzak",
+   "category": "Snoep & snack",
+   "carbsPer100g": 75,
+   "portionG": 20,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Santa Maria Giant tortilla chips nacho cheese",
+   "category": "Snoep & snack",
+   "carbsPer100g": 60,
+   "portionG": 30,
+   "portionLabel": "1 handje",
+   "note": null
+  },
+  {
+   "name": "Santa Maria Mexican style chili bonen",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 11,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Schär Baguettini glutenvrij",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 50,
+   "portionG": 50,
+   "portionLabel": "1 stuk",
+   "note": null
+  },
+  {
+   "name": "Slimpie Bloedsinaasappel grapefruit siroop 0%",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 1,
+   "portionG": 20,
+   "portionLabel": "1 scheut siroop (ml)",
+   "note": null
+  },
+  {
+   "name": "Smarties Melkchocolade 6-pack",
+   "category": "Snoep & snack",
+   "carbsPer100g": 70,
+   "portionG": 30,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Snickers Hi protein milk reep",
+   "category": "Snoep & snack",
+   "carbsPer100g": 30,
+   "portionG": 57,
+   "portionLabel": "1 reep",
+   "note": null
+  },
+  {
+   "name": "Snickers Hi protein white reep",
+   "category": "Snoep & snack",
+   "carbsPer100g": 32,
+   "portionG": 57,
+   "portionLabel": "1 reep",
+   "note": null
+  },
+  {
+   "name": "Soubry Chinese eiermie",
+   "category": "Graan & aardappel",
+   "carbsPer100g": 68,
+   "portionG": 80,
+   "portionLabel": "1 portie droog",
+   "note": null
+  },
+  {
+   "name": "Spa Touch bruisend blackcurrant",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 0.5,
+   "portionG": 250,
+   "portionLabel": "1 glas (ml)",
+   "note": null
+  },
+  {
+   "name": "Streeckgenoten Shoarmareepjes",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 2,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Streeckgenoten Stroopwafels",
+   "category": "Snoep & snack",
+   "carbsPer100g": 62,
+   "portionG": 39,
+   "portionLabel": "1 stroopwafel",
+   "note": null
+  },
+  {
+   "name": "Sweet Baby Ray's Original barbecuesaus",
+   "category": "Sauzen",
+   "carbsPer100g": 33,
+   "portionG": 20,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Tillman's Varkensschnitzel XXL",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 12,
+   "portionG": 150,
+   "portionLabel": "1 schnitzel (gepaneerd?)",
+   "note": null
+  },
+  {
+   "name": "Tony's Chocolonely Reep wit",
+   "category": "Snoep & snack",
+   "carbsPer100g": 55,
+   "portionG": 25,
+   "portionLabel": "2-3 blokjes",
+   "note": null
+  },
+  {
+   "name": "Unox Chinese tomatensoep",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 6,
+   "portionG": 285,
+   "portionLabel": "1 kom (ml)",
+   "note": null
+  },
+  {
+   "name": "Unox Indiase currysoep",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 6,
+   "portionG": 285,
+   "portionLabel": "1 kom (ml)",
+   "note": null
+  },
+  {
+   "name": "Unox Pompoen rode linzensoep",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 7,
+   "portionG": 285,
+   "portionLabel": "1 kom (ml)",
+   "note": null
+  },
+  {
+   "name": "Unox Schouderhammix",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 2,
+   "portionG": 50,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Unox Smac XXL",
+   "category": "Vlees, vis, ei",
+   "carbsPer100g": 5,
+   "portionG": 100,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Unox Tomaat kidneybonensoep",
+   "category": "Kant-en-klaar",
+   "carbsPer100g": 8,
+   "portionG": 285,
+   "portionLabel": "1 kom (ml)",
+   "note": null
+  },
+  {
+   "name": "Upfront Eiwitreep choco chip",
+   "category": "Snoep & snack",
+   "carbsPer100g": 35,
+   "portionG": 50,
+   "portionLabel": "1 reep",
+   "note": null
+  },
+  {
+   "name": "Upfront Eiwitreep crispy framboos witte choco",
+   "category": "Snoep & snack",
+   "carbsPer100g": 35,
+   "portionG": 50,
+   "portionLabel": "1 reep",
+   "note": null
+  },
+  {
+   "name": "Upfront Eiwitreep crispy matcha witte choco",
+   "category": "Snoep & snack",
+   "carbsPer100g": 35,
+   "portionG": 50,
+   "portionLabel": "1 reep",
+   "note": null
+  },
+  {
+   "name": "Van Wijngaarden's Zaanse mayonaise",
+   "category": "Sauzen",
+   "carbsPer100g": 3,
+   "portionG": 15,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Van Wijngaarden's Zaanse pittige mayonaise",
+   "category": "Sauzen",
+   "carbsPer100g": 3,
+   "portionG": 15,
+   "portionLabel": "1 el",
+   "note": null
+  },
+  {
+   "name": "Venco Dropstaafjes",
+   "category": "Snoep & snack",
+   "carbsPer100g": 70,
+   "portionG": 20,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Venco Engelse drop zacht zoet",
+   "category": "Snoep & snack",
+   "carbsPer100g": 65,
+   "portionG": 20,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "Venz Aardbeien smoothie aardbeismaak",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 12,
+   "portionG": 200,
+   "portionLabel": "1 pak",
+   "note": null
+  },
+  {
+   "name": "Venz Tijgervlokken melk & vanille",
+   "category": "Snoep & snack",
+   "carbsPer100g": 62,
+   "portionG": 15,
+   "portionLabel": "1 portie",
+   "note": null
+  },
+  {
+   "name": "YAYA Kombucha ginger",
+   "category": "Zuivel & drank",
+   "carbsPer100g": 3,
+   "portionG": 330,
+   "portionLabel": "1 flesje (ml)",
+   "note": null
+  },
+  {
+   "name": "Bakkerspuntjes met roomboter",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 50,
+   "portionG": 40,
+   "portionLabel": "1 puntje",
+   "note": null
+  },
+  {
+   "name": "Extra lang lekker roomboterpuntjes wit",
+   "category": "Brood & ontbijt",
+   "carbsPer100g": 50,
+   "portionG": 40,
+   "portionLabel": "1 puntje",
+   "note": null
+  },
+  {
+   "name": "Kerriepoeder",
+   "category": "Sauzen",
+   "carbsPer100g": 25,
+   "portionG": 3,
+   "portionLabel": "1 tl",
+   "note": "Schatting op basis van vergelijkbare producten (geen etiket); controleer etiket"
+  },
+  {
+   "name": "Eru Kids",
+   "category": "Nog opzoeken",
+   "carbsPer100g": null,
+   "portionG": null,
+   "portionLabel": "100 g",
+   "note": "KH per 100 g nog opzoeken op het etiket"
+  },
+  {
+   "name": "Honig Basis spaghettisaus bolognese voordeel",
+   "category": "Nog opzoeken",
+   "carbsPer100g": null,
+   "portionG": null,
+   "portionLabel": "82 g",
+   "note": "KH per 100 g nog opzoeken op het etiket"
+  },
+  {
+   "name": "Klene Suikervrij dropgums",
+   "category": "Nog opzoeken",
+   "carbsPer100g": null,
+   "portionG": null,
+   "portionLabel": "110 g",
+   "note": "KH per 100 g nog opzoeken op het etiket"
+  },
+  {
+   "name": "Klene Suikervrij dubbelzoute dobbelstenen",
+   "category": "Nog opzoeken",
+   "carbsPer100g": null,
+   "portionG": null,
+   "portionLabel": "110 g",
+   "note": "KH per 100 g nog opzoeken op het etiket"
+  },
+  {
+   "name": "Klene Suikervrij honingbijtjes",
+   "category": "Nog opzoeken",
+   "carbsPer100g": null,
+   "portionG": null,
+   "portionLabel": "110 g",
+   "note": "KH per 100 g nog opzoeken op het etiket"
+  },
+  {
+   "name": "Klene Suikervrij zout & salmiak dropliefde",
+   "category": "Nog opzoeken",
+   "carbsPer100g": null,
+   "portionG": null,
+   "portionLabel": "90 g",
+   "note": "KH per 100 g nog opzoeken op het etiket"
+  },
+  {
+   "name": "Klene Suikervrij zoute ovaaltjes",
+   "category": "Nog opzoeken",
+   "carbsPer100g": null,
+   "portionG": null,
+   "portionLabel": "110 g",
+   "note": "KH per 100 g nog opzoeken op het etiket"
+  },
+  {
+   "name": "AH Excellent Tapas",
+   "category": "Nog opzoeken",
+   "carbsPer100g": null,
+   "portionG": null,
+   "portionLabel": "100 g",
+   "note": "KH per 100 g nog opzoeken op het etiket"
+  }
+ ],
+ "insulins": [
+  {
+   "name": "NovoRapid",
+   "substance": "insuline aspart",
+   "kind": "Snelwerkend",
+   "use": "Maaltijd/correctie",
+   "onset": "10–20 min",
+   "peak": "1–3 uur",
+   "duration": "3–5 uur",
+   "note": null
+  },
+  {
+   "name": "Humalog",
+   "substance": "insuline lispro",
+   "kind": "Snelwerkend",
+   "use": "Maaltijd/correctie",
+   "onset": "ca. 15 min",
+   "peak": "0,5–2,5 uur",
+   "duration": "2–5 uur",
+   "note": null
+  },
+  {
+   "name": "Apidra",
+   "substance": "insuline glulisine",
+   "kind": "Snelwerkend",
+   "use": "Maaltijd/correctie",
+   "onset": "10–20 min",
+   "peak": "1–2 uur",
+   "duration": "3–5 uur",
+   "note": null
+  },
+  {
+   "name": "Fiasp",
+   "substance": "insuline aspart (snellere vorm)",
+   "kind": "Ultrasnel",
+   "use": "Maaltijd/correctie",
+   "onset": "2–5 min",
+   "peak": "1–2 uur",
+   "duration": "3–5 uur",
+   "note": null
+  },
+  {
+   "name": "Lyumjev",
+   "substance": "insuline lispro (snellere vorm)",
+   "kind": "Ultrasnel",
+   "use": "Maaltijd/correctie",
+   "onset": "ca. 15 min",
+   "peak": "1–2 uur",
+   "duration": "ca. 5 uur",
+   "note": null
+  },
+  {
+   "name": "Actrapid",
+   "substance": "humane insuline",
+   "kind": "Kortwerkend",
+   "use": "Maaltijd/correctie",
+   "onset": "ca. 30 min",
+   "peak": "1,5–3,5 uur",
+   "duration": "7–8 uur",
+   "note": null
+  },
+  {
+   "name": "Insulatard",
+   "substance": "NPH-insuline",
+   "kind": "Middellangwerkend",
+   "use": "Basaal",
+   "onset": "ca. 1,5 uur",
+   "peak": "4–12 uur",
+   "duration": "tot 24 uur",
+   "note": null
+  },
+  {
+   "name": "Lantus / Abasaglar",
+   "substance": "insuline glargine 100 E/ml",
+   "kind": "Langwerkend",
+   "use": "Basaal",
+   "onset": "1–2 uur",
+   "peak": "vlak",
+   "duration": "ca. 24 uur",
+   "note": null
+  },
+  {
+   "name": "Toujeo",
+   "substance": "insuline glargine 300 E/ml",
+   "kind": "Langwerkend",
+   "use": "Basaal",
+   "onset": "1–6 uur",
+   "peak": "vlak",
+   "duration": "tot 36 uur",
+   "note": null
+  },
+  {
+   "name": "Levemir",
+   "substance": "insuline detemir",
+   "kind": "Langwerkend",
+   "use": "Basaal",
+   "onset": "1–2 uur",
+   "peak": "vlak",
+   "duration": "12–24 uur",
+   "note": "Wordt uit de handel genomen; check beschikbaarheid."
+  },
+  {
+   "name": "Tresiba",
+   "substance": "insuline degludec",
+   "kind": "Ultralangwerkend",
+   "use": "Basaal",
+   "onset": "1–2 uur",
+   "peak": "vlak",
+   "duration": "> 42 uur",
+   "note": null
+  },
+  {
+   "name": "NovoMix 30",
+   "substance": "aspart + aspart-protamine",
+   "kind": "Mengsel",
+   "use": "Mengsel",
+   "onset": "10–20 min",
+   "peak": "1–4 uur",
+   "duration": "tot 24 uur",
+   "note": null
+  },
+  {
+   "name": "Humalog Mix 25 / 50",
+   "substance": "lispro + lispro-protamine",
+   "kind": "Mengsel",
+   "use": "Mengsel",
+   "onset": "ca. 15 min",
+   "peak": "1–4 uur",
+   "duration": "tot 24 uur",
+   "note": null
+  },
+  {
+   "name": "Anders",
+   "substance": null,
+   "kind": null,
+   "use": "Anders",
+   "onset": null,
+   "peak": null,
+   "duration": null,
+   "note": null
+  }
+ ],
+ "factors": [
+  {
+   "category": "Voeding",
+   "name": "Koolhydraten (hoeveelheid)",
+   "effect": "Stijgt",
+   "timing": "15 min – 2 uur",
+   "explanation": "Grootste factor na insuline. Meer KH = meer stijging.",
+   "tip": "KH tellen en afstemmen op je KH-ratio.",
+   "experience": null
+  },
+  {
+   "category": "Voeding",
+   "name": "Soort koolhydraten (snel/langzaam)",
+   "effect": "Stijgt",
+   "timing": "Snel: 10–30 min; langzaam: 1–3 uur",
+   "explanation": "Wit brood, frisdrank, snoep pieken snel; volkoren en peulvruchten geleidelijker.",
+   "tip": "Bij snelle KH de spuit-eet-tijd wat langer nemen (in overleg).",
+   "experience": null
+  },
+  {
+   "category": "Voeding",
+   "name": "Vloeibare suikers (sap, frisdrank)",
+   "effect": "Stijgt",
+   "timing": "5–20 min",
+   "explanation": "Worden zeer snel opgenomen.",
+   "tip": "Handig bij hypo, lastig bij normale maaltijden.",
+   "experience": null
+  },
+  {
+   "category": "Voeding",
+   "name": "Vet in de maaltijd",
+   "effect": "Stijgt (vertraagd)",
+   "timing": "3–6 uur na eten",
+   "explanation": "Vertraagt de opname; stijging komt later (pizza-effect).",
+   "tip": "Let op late stijging; eventueel gesplitste bolus (vraag je team).",
+   "experience": null
+  },
+  {
+   "category": "Voeding",
+   "name": "Veel eiwit (zonder veel KH)",
+   "effect": "Stijgt (vertraagd)",
+   "timing": "3–5 uur",
+   "explanation": "Een deel van eiwit wordt later glucose.",
+   "tip": "Noteer grote eiwitmaaltijden om patronen te zien.",
+   "experience": null
+  },
+  {
+   "category": "Voeding",
+   "name": "Vezels",
+   "effect": "Remt stijging",
+   "timing": "Tijdens maaltijd",
+   "explanation": "Vertragen de opname van KH.",
+   "tip": "Groente en volkoren erbij helpen pieken afvlakken.",
+   "experience": null
+  },
+  {
+   "category": "Voeding",
+   "name": "Volgorde van eten",
+   "effect": "Remt stijging",
+   "timing": "Tijdens maaltijd",
+   "explanation": "Eerst groente/eiwit, daarna KH geeft vaak een lagere piek.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Voeding",
+   "name": "Alcohol",
+   "effect": "Daalt (later)",
+   "timing": "Tot 12–24 uur erna",
+   "explanation": "Lever maakt minder glucose aan; zoete drankjes geven eerst juist een stijging.",
+   "tip": "Eet KH bij alcohol, meet voor het slapen.",
+   "experience": null
+  },
+  {
+   "category": "Voeding",
+   "name": "Cafeïne",
+   "effect": "Stijgt (bij sommigen)",
+   "timing": "0,5–3 uur",
+   "explanation": "Effect wisselt per persoon.",
+   "tip": "Test of je ochtendkoffie effect heeft.",
+   "experience": null
+  },
+  {
+   "category": "Voeding",
+   "name": "Maaltijd overslaan / laat eten",
+   "effect": "Wisselend",
+   "timing": "-",
+   "explanation": "Kans op hypo bij basale overdosering, of op hoge waarden later.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Insuline & medicatie",
+   "name": "Te weinig of vergeten insuline",
+   "effect": "Stijgt",
+   "timing": "Binnen uren",
+   "explanation": "Bij langdurig tekort ook kans op ketonen.",
+   "tip": "Bij hoge waarden + ziek gevoel: ketonen meten.",
+   "experience": null
+  },
+  {
+   "category": "Insuline & medicatie",
+   "name": "Te veel insuline / insuline stapelen",
+   "effect": "Daalt",
+   "timing": "Tot einde werkingsduur",
+   "explanation": "Opnieuw corrigeren terwijl vorige dosis nog werkt (insulin on board).",
+   "tip": "Houd rekening met de werkingsduur (zie tab Insuline).",
+   "experience": null
+  },
+  {
+   "category": "Insuline & medicatie",
+   "name": "Timing bolus (spuit-eet-tijd)",
+   "effect": "Wisselend",
+   "timing": "-",
+   "explanation": "Te laat spuiten geeft piek, te vroeg kan dip geven.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Insuline & medicatie",
+   "name": "Injectieplaats",
+   "effect": "Wisselend",
+   "timing": "-",
+   "explanation": "Buik werkt meestal sneller dan bil/been; spierwerk verhoogt opname.",
+   "tip": "Wissel plekken af.",
+   "experience": null
+  },
+  {
+   "category": "Insuline & medicatie",
+   "name": "Bulten op spuitplek (lipohypertrofie)",
+   "effect": "Stijgt / onvoorspelbaar",
+   "timing": "-",
+   "explanation": "Insuline wordt slecht en wisselend opgenomen.",
+   "tip": "Niet in bulten spuiten; laat plekken checken.",
+   "experience": null
+  },
+  {
+   "category": "Insuline & medicatie",
+   "name": "Bedorven insuline (te warm/bevroren/verlopen)",
+   "effect": "Stijgt",
+   "timing": "-",
+   "explanation": "Insuline werkt minder goed.",
+   "tip": "Bewaar volgens bijsluiter; nieuwe pen bij onverklaarbaar hoog.",
+   "experience": null
+  },
+  {
+   "category": "Insuline & medicatie",
+   "name": "Pomp/infuusset probleem",
+   "effect": "Stijgt",
+   "timing": "Binnen uren",
+   "explanation": "Knik, lucht of verstopping: geen insuline-afgifte.",
+   "tip": "Bij onverklaarbaar hoog: set vervangen, ketonen meten.",
+   "experience": null
+  },
+  {
+   "category": "Insuline & medicatie",
+   "name": "Prednison / corticosteroïden",
+   "effect": "Stijgt (sterk)",
+   "timing": "Uren tot dagen",
+   "explanation": "Maken je tijdelijk insulineresistent.",
+   "tip": "Overleg met je team bij een kuur.",
+   "experience": null
+  },
+  {
+   "category": "Insuline & medicatie",
+   "name": "Andere medicijnen",
+   "effect": "Wisselend",
+   "timing": "-",
+   "explanation": "O.a. sommige plaspillen, antipsychotica; bètablokkers kunnen hypo-signalen maskeren.",
+   "tip": "Check bij nieuwe medicatie met arts/apotheek.",
+   "experience": null
+  },
+  {
+   "category": "Beweging",
+   "name": "Duursport (wandelen, fietsen, zwemmen)",
+   "effect": "Daalt",
+   "timing": "Tijdens en tot 24 uur erna",
+   "explanation": "Spieren gebruiken glucose en worden gevoeliger voor insuline.",
+   "tip": "Extra KH of minder insuline; let op nachtelijke hypo.",
+   "experience": null
+  },
+  {
+   "category": "Beweging",
+   "name": "Intensief / kracht / sprint",
+   "effect": "Stijgt (kortdurend)",
+   "timing": "Tijdens en 1–2 uur erna",
+   "explanation": "Adrenaline laat de lever glucose afgeven; later kan het alsnog dalen.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Beweging",
+   "name": "Wandeling na de maaltijd",
+   "effect": "Remt stijging",
+   "timing": "Tijdens",
+   "explanation": "10–15 minuten bewegen dempt de piek.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Beweging",
+   "name": "Minder bewegen dan normaal",
+   "effect": "Stijgt",
+   "timing": "Dagen",
+   "explanation": "Bijv. vakantie, ziek op bed, thuiswerken.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Hormonen & lichaam",
+   "name": "Dageraadfenomeen",
+   "effect": "Stijgt",
+   "timing": "Ca. 3:00–8:00 uur",
+   "explanation": "Ochtendhormonen (cortisol, groeihormoon) verhogen de glucose.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Hormonen & lichaam",
+   "name": "Menstruatiecyclus",
+   "effect": "Wisselend",
+   "timing": "Vaak hoger in de dagen voor menstruatie",
+   "explanation": "Hormoonschommelingen veranderen insulinegevoeligheid.",
+   "tip": "Cyclus noteren helpt patronen zien.",
+   "experience": null
+  },
+  {
+   "category": "Hormonen & lichaam",
+   "name": "Zwangerschap / overgang / puberteit",
+   "effect": "Wisselend",
+   "timing": "Weken tot maanden",
+   "explanation": "Insulinebehoefte verandert flink.",
+   "tip": "Nauw contact met je team.",
+   "experience": null
+  },
+  {
+   "category": "Hormonen & lichaam",
+   "name": "Gewichtsverandering",
+   "effect": "Wisselend",
+   "timing": "Weken tot maanden",
+   "explanation": "Meer gewicht = vaak minder insulinegevoelig.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Hormonen & lichaam",
+   "name": "Schildklier",
+   "effect": "Wisselend",
+   "timing": "-",
+   "explanation": "Over- of onderactieve schildklier beïnvloedt glucose.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Ziekte & stress",
+   "name": "Ziekte, infectie, koorts",
+   "effect": "Stijgt",
+   "timing": "Zolang je ziek bent",
+   "explanation": "Stresshormonen verhogen glucose; ketonenrisico.",
+   "tip": "Volg je ziekteregels (sick day rules); vaker meten.",
+   "experience": null
+  },
+  {
+   "category": "Ziekte & stress",
+   "name": "Braken / diarree",
+   "effect": "Daalt (risico)",
+   "timing": "-",
+   "explanation": "KH worden niet of slecht opgenomen.",
+   "tip": "Neem contact op met je team als je niets binnenhoudt.",
+   "experience": null
+  },
+  {
+   "category": "Ziekte & stress",
+   "name": "Stress / spanning",
+   "effect": "Stijgt",
+   "timing": "Uren",
+   "explanation": "Adrenaline en cortisol.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Ziekte & stress",
+   "name": "Pijn, blessure, operatie",
+   "effect": "Stijgt",
+   "timing": "Uren tot dagen",
+   "explanation": "Lichamelijke stressreactie.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Slaap",
+   "name": "Slaaptekort / slechte nacht",
+   "effect": "Stijgt",
+   "timing": "Volgende dag",
+   "explanation": "Lager insulinegevoeligheid.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Slaap",
+   "name": "Onregelmatig ritme / nachtdienst / jetlag",
+   "effect": "Wisselend",
+   "timing": "Dagen",
+   "explanation": "Insulineschema loopt niet meer synchroon met je dag.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Omgeving",
+   "name": "Warmte, sauna, heet bad",
+   "effect": "Daalt",
+   "timing": "Tijdens en erna",
+   "explanation": "Insuline wordt sneller opgenomen.",
+   "tip": "Meet vaker bij warm weer.",
+   "experience": null
+  },
+  {
+   "category": "Omgeving",
+   "name": "Kou",
+   "effect": "Wisselend",
+   "timing": "-",
+   "explanation": "Opname kan trager zijn; rillen verbruikt energie.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Omgeving",
+   "name": "Uitdroging",
+   "effect": "Stijgt",
+   "timing": "-",
+   "explanation": "Bloed wordt geconcentreerder; hoge glucose droogt je ook uit.",
+   "tip": "Voldoende water drinken.",
+   "experience": null
+  },
+  {
+   "category": "Omgeving",
+   "name": "Hoogte (bergen, vliegen)",
+   "effect": "Wisselend",
+   "timing": "-",
+   "explanation": "Kan meters en insulinegevoeligheid beïnvloeden.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Glucose na hypo",
+   "name": "Hypo overcorrigeren / rebound",
+   "effect": "Stijgt",
+   "timing": "1–3 uur na hypo",
+   "explanation": "Te veel snelle KH + stresshormonen na een hypo.",
+   "tip": "Hypo-regel: 15–20 g snelle KH, 15 min wachten, opnieuw meten.",
+   "experience": null
+  },
+  {
+   "category": "Meting / techniek",
+   "name": "Sensor (CGM) loopt achter",
+   "effect": "Meetverschil",
+   "timing": "Ca. 5–15 min",
+   "explanation": "Sensor meet weefselvocht, niet bloed.",
+   "tip": "Bij snelle daling/stijging vingerprik ter controle.",
+   "experience": null
+  },
+  {
+   "category": "Meting / techniek",
+   "name": "Liggen op de sensor (compressie)",
+   "effect": "Vals laag",
+   "timing": "Nacht",
+   "explanation": "Druk op de sensor geeft valse lage waarden.",
+   "tip": null,
+   "experience": null
+  },
+  {
+   "category": "Meting / techniek",
+   "name": "Vieze vingers bij vingerprik",
+   "effect": "Vals hoog",
+   "timing": "-",
+   "explanation": "Suiker op je vingers (fruit!) geeft foute meting.",
+   "tip": "Handen wassen voor het prikken.",
+   "experience": null
+  },
+  {
+   "category": "Meting / techniek",
+   "name": "Medicatie die de sensor stoort",
+   "effect": "Vals hoog/laag",
+   "timing": "-",
+   "explanation": "Bijv. paracetamol of hoge dosis vitamine C bij sommige sensoren.",
+   "tip": "Check de bijsluiter van je sensor.",
+   "experience": null
+  },
+  {
+   "category": "Meting / techniek",
+   "name": "Verlopen strips / nieuwe sensor eerste dag",
+   "effect": "Meetverschil",
+   "timing": "-",
+   "explanation": "Minder betrouwbare waarden.",
+   "tip": null,
+   "experience": null
+  }
+ ]
+}

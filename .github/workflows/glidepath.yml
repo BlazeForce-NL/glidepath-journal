@@ -1,0 +1,28 @@
+name: GlidePath
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: glidepath-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.24.0
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm run health:check
+      - run: npm run build
+      - run: npm test
+      - run: node node_modules/playwright/cli.js install --with-deps --only-shell chromium webkit
+      - run: npm run test:ui
+      - run: npm run test:design

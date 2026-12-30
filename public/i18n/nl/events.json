@@ -1,0 +1,142 @@
+{
+  "kicker": "Momenten",
+  "title": "Momenten met glucosereactie",
+  "intro": {
+    "one": "Eten, insuline, beweging en notities uit Libre, je logboek en je assistent, met wat je glucose daarna deed (venster {hours} uur).",
+    "other": "Eten, insuline, beweging en notities uit Libre, je logboek en je assistent, met wat je glucose daarna deed (venster {hours} uur)."
+  },
+  "range": {
+    "from": "Van",
+    "to": "Tot en met"
+  },
+  "note": "Start = gemiddelde sensorwaarde van 20 min voor tot 5 min na het moment. Eten binnen {hours} uur na ander eten telt als ‘overlapt’ en gaat niet mee in gemiddelden en top-5.",
+  "empty": "Geen momenten in deze periode.",
+  "noMatch": "Geen momenten die bij deze filters passen.",
+  "suggestion": "voorstel: {name}",
+  "suggestedMark": "(voorstel)",
+  "openChart": "Grafiek van deze training",
+  "notCounted": "Telt niet mee: {reason}",
+  "filter": {
+    "title": "Filters",
+    "kind": "Soort",
+    "part": "Dagdeel",
+    "assessment": "Beoordeling",
+    "search": "Zoeken",
+    "searchPlaceholder": "Omschrijving of maaltijd",
+    "allKinds": "Alle soorten",
+    "noMeasurement": "Alles behalve losse metingen",
+    "allParts": "Alle dagdelen",
+    "allAssessments": "Alle beoordelingen",
+    "counted": "Telt mee in gemiddelden",
+    "excluded": "Telt niet mee",
+    "reset": "Filters wissen",
+    "count": {
+      "one": "{shown} van {total} moment",
+      "other": "{shown} van {total} momenten"
+    }
+  },
+  "col": {
+    "time": "Tijdstip",
+    "kind": "Soort",
+    "dayPart": "Dagdeel",
+    "description": "Omschrijving",
+    "carbs": "KH",
+    "bolus": "Snel",
+    "basal": "Basaal",
+    "start": "Start",
+    "peak": "Piek",
+    "after2h": "Na 2 u",
+    "rise": "Stijging",
+    "lowest": "Laagste",
+    "drop": "Daling",
+    "assessment": "Beoordeling"
+  },
+  "help": {
+    "intro": "Elk moment dat je at, insuline nam, bewoog of iets noteerde, met wat je glucose in de uren erna deed. Filter op soort, dagdeel en beoordeling, of zoek op een maaltijd.",
+    "screen": {
+      "title": "Momenten",
+      "what": "Een lijst van alle momenten in de gekozen periode: uit de Libre-app, je logboek, bevestigde voorstellen van je assistent en trainingen van je horloge. Per moment zie je hoe je sensorglucose erna verliep.",
+      "read": "Elke rij is één moment. De glucosekolommen vergelijken de waarde rond het moment (Start) met het hoogste en laagste punt daarna. Tik op de datum om die dag in het logboek te openen.",
+      "watch": "Een moment dat ‘niet meetelt’ heeft te weinig metingen of overlapt met ander eten. Het staat er wel, maar gaat niet mee in gemiddelden en rangordes.",
+      "calc": "Sensorbron: LibreView-historiewaarden (per 15 min), aangevuld met LibreLinkUp waar de export nog ontbreekt; scanwaarden tellen niet mee. Start = gemiddelde van de sensorwaarden van 20 min vóór tot en met 5 min na het moment. Piek en laagste = hoogste en laagste sensorwaarde na het moment, binnen het reactievenster uit Instellingen (standaard 3 uur). Na 2 u = gemiddelde van 110 tot 130 min na het moment. Stijging = piek − start; daling = start − laagste.",
+      "limits": "Een moment wordt pas beoordeeld met minstens 4 sensorwaarden erna die samen minstens 90 minuten beslaan (of het hele venster als dat korter is). Sensorglucose loopt achter op bloedglucose. Tijden van Libre zijn lokale apparaattijden met een aangenomen tijdzone.",
+      "source": "Libre-app (LibreView-export), LibreLinkUp, je logboek, je horloge. Rekenregels in src/analytics/compute.ts."
+    },
+    "time": {
+      "title": "Tijdstip",
+      "what": "Datum en lokale tijd van het moment.",
+      "read": "Tik erop om die dag in het logboek te openen."
+    },
+    "kind": {
+      "title": "Soort",
+      "what": "Wat voor moment het is: maaltijd, insuline, beweging, notitie of meting.",
+      "calc": "Libre-insuline wordt Insuline; een Libre-eetregel is altijd Maaltijd; notities met woorden als oefening, hardlopen of wandelen worden Beweging, met ontbijt, lunch of gegeten Maaltijd. Woorden worden in het Nederlands en Engels herkend. Horlogetrainingen zijn altijd Beweging."
+    },
+    "dayPart": {
+      "title": "Dagdeel",
+      "what": "Bij welk deel van de dag een maaltijd hoort. Alleen voor maaltijden.",
+      "calc": "Op lokale tijd: vóór 05:00 tussendoor, 05:00–10:30 ontbijt, 10:30–15:00 lunch, 16:30–20:30 avondeten, overige tijden tussendoor."
+    },
+    "description": {
+      "title": "Omschrijving",
+      "what": "Wat je at, nam of deed, uit Libre, je logboek of je horloge.",
+      "read": "‘voorstel’ betekent dat Glidepath een maaltijd voorstelt die jij nog niet bevestigd hebt."
+    },
+    "carbs": {
+      "title": "Koolhydraten (KH)",
+      "what": "Koolhydraten van dit moment, in gram.",
+      "read": "‘≥’ betekent een ondergrens: een ingrediënt had geen KH-waarde, dus het echte getal is hoger. ‘(voorstel)’ is een niet-bevestigde schatting.",
+      "limits": "KH-waarden zijn indicatief; het etiket is leidend."
+    },
+    "bolus": {
+      "title": "Snel",
+      "what": "Eenheden snelwerkende insuline bij dit moment.",
+      "limits": "Zoals ingevoerd in de Libre-app of je logboek; Glidepath controleert of berekent dit niet."
+    },
+    "basal": {
+      "title": "Basaal",
+      "what": "Eenheden langwerkende (basale) insuline bij dit moment."
+    },
+    "start": {
+      "title": "Start",
+      "what": "Je sensorglucose rond het moment.",
+      "read": "Het uitgangspunt voor stijging en daling.",
+      "calc": "Gemiddelde van de sensorwaarden van 20 min vóór tot en met 5 min na het moment. Zonder waarde in dat venster telt het moment niet mee (‘geen startwaarde’)."
+    },
+    "peak": {
+      "title": "Piek",
+      "what": "De hoogste sensorwaarde na het moment.",
+      "calc": "Maximum van de sensorwaarden na het moment, binnen het reactievenster uit Instellingen (standaard 3 uur)."
+    },
+    "after2h": {
+      "title": "Na 2 uur",
+      "what": "Je sensorglucose ongeveer twee uur na het moment.",
+      "calc": "Gemiddelde van de sensorwaarden van 110 tot en met 130 min na het moment."
+    },
+    "rise": {
+      "title": "Stijging",
+      "what": "Hoeveel je glucose steeg: piek min start.",
+      "read": "Een grote stijging na een maaltijd zie je als ‘flinke piek’ in de beoordeling.",
+      "calc": "Piek − start, in de gekozen eenheid."
+    },
+    "lowest": {
+      "title": "Laagste",
+      "what": "De laagste sensorwaarde na het moment.",
+      "watch": "Een gemarkeerde waarde ligt onder je laaggrens.",
+      "calc": "Minimum van de sensorwaarden na het moment, binnen het reactievenster."
+    },
+    "drop": {
+      "title": "Daling",
+      "what": "Hoeveel je glucose daalde: start min laagste.",
+      "calc": "Start − laagste, in de gekozen eenheid."
+    },
+    "assessment": {
+      "title": "Beoordeling",
+      "what": "Een korte typering van wat je glucose na het moment deed. Het is een beschrijving, geen oordeel of advies.",
+      "read": "Bij maaltijden: flinke piek, matige stijging, rustig of overlapt met ander eten. Bij beweging: daling en stijging, duidelijke daling, stijging of weinig verandering.",
+      "watch": "‘Telt niet mee’ eronder betekent dat het moment niet in gemiddelden en de top-5 meegaat, met de reden.",
+      "calc": "Maaltijd: overlapt als ander eten binnen de overlaptijd (Instellingen, standaard 1,5 uur) ervoor of erna ligt; anders flinke piek bij een stijging van minstens de grens uit Instellingen (standaard 4,0 mmol/L), matige stijging bij minstens de helft daarvan, anders rustig. Beweging: daling en/of stijging van minstens 2,0 mmol/L (36 mg/dL). ‘Onvoldoende metingen’: minder dan 4 waarden of minder dan 90 minuten na het moment.\n\nNiet meegeteld (alleen maaltijden en beweging): een gelogde training die ook van je horloge komt (start binnen een uur, telt één keer), geen startwaarde, te weinig metingen, of overlap met ander eten.",
+      "limits": "Een stijging na beweging kan ook door eten, stress of insuline komen; de beoordeling legt geen oorzaak uit."
+    }
+  }
+}

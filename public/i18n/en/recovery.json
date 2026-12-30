@@ -1,0 +1,52 @@
+{
+  "title": "{label} and stress",
+  "layer": "Daily resources and stress",
+  "recovery": "Daily resources",
+  "bodyBattery": "Body Battery",
+  "state": {
+    "s1": "Relaxed",
+    "s2": "Active",
+    "s3": "Inactive",
+    "s4": "Stress"
+  },
+  "open": "{label} {value}% at {time}. Open the chart.",
+  "openState": "{label} {value}% at {time}, {state}. Open the chart.",
+  "openNone": "{label}: no recent value. Open the chart.",
+  "chartAria": "{label} from 0 to 100% and your state per half hour, from {from} to {to}",
+  "measured": "measured at {time}",
+  "none": "No values in this period.",
+  "last24": "Last 24 hours",
+  "noStates": "Garmin does not provide a state per half hour.",
+  "duration": "{h} h {m} min",
+  "source": "Estimate by your watch. Stress here is physical strain, not a mood.",
+  "short": "Your energy now. Not your recovery status.",
+  "perDay": "View per day",
+  "days": {
+    "title": "Daily resources and stress per day",
+    "aria": "Daily resources per day from lowest to highest with the average, and hours per state",
+    "range": "Lowest to highest",
+    "mean": "Average",
+    "hours": "Hours per state",
+    "tap": "Tap a day for its values.",
+    "readout": "{date} · daily resources {min} to {max}%, average {avg}%"
+  },
+  "help": {
+    "now": {
+      "title": "Daily resources and stress",
+      "what": "The bar next to your glucose chart shows your daily resources: how much energy you have now according to your Suunto, from 0 to 100%. It works like a battery. Rest and sleep recharge it, activity and stress use it up.",
+      "read": "Below the bar is your state according to the watch, with the time of the measurement. Tap the bar for the course and for how long you were relaxed, active, inactive or stressed. When you tap the glucose chart, it also shows your resources at that moment. Turn the bar off under Records and layers.",
+      "watch": "The recovery status in the Suunto app is another number. It looks at your HRV and sleep of the last seven days and at your training balance. So your battery can be full while your recovery status is low. Glidepath does not receive the recovery status from Suunto and therefore does not show it. The watch measures your resources once per half hour and syncs hourly, so the value lags behind the app. When it is older than 6 hours, the bar stays empty.",
+      "calc": "The values come from the watch unchanged. Each measurement counts as half an hour for the time per state. With a window shorter than 12 hours, this chart shows the last 24 hours.",
+      "limits": "Estimate from heart rate variation and movement, not a medical measurement. Stress is physical strain and says nothing about your mood. Garmin's Body Battery is another measure and is never mixed with it."
+    },
+    "days": {
+      "title": "Daily resources and stress per day",
+      "what": "At the top your daily resources, your energy according to Suunto: the bar runs from the lowest to the highest value and the dot is the average. Below, how many hours you were relaxed, active, inactive or stressed according to the watch.",
+      "read": "A bar that ends high means you recharged well that day, usually at night. Compare mainly with your own other days.",
+      "watch": "Hours without the watch are missing. A short stack is therefore not a calm day, but a day with fewer measurements.",
+      "calc": "Lowest, average and highest value of the day as Suunto provides them. Each measurement of the state counts as half an hour.",
+      "limits": "Estimate by your watch, not a medical measurement. This is not the recovery status of the Suunto app. Today is not complete yet."
+    }
+  },
+  "about": "Daily resources is your energy right now, like a battery: rest recharges it, activity and stress use it up. The recovery status in the Suunto app is another number, about the last seven days."
+}

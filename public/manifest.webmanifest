@@ -1,0 +1,16 @@
+{
+  "name": "Glidepath",
+  "short_name": "Glidepath",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#081827",
+  "theme_color": "#081827",
+  "shortcuts": [
+    { "name": "In één oogopslag", "url": "/#/vandaag?mode=compact" },
+    { "name": "Vandaag", "url": "/#/vandaag" },
+    { "name": "Sportmodus", "url": "/#/vandaag?mode=sport" },
+    { "name": "Notitie inspreken", "url": "/#/vandaag?mode=note" }
+  ],
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,690 @@
+{
+  "title": "Kracht",
+  "tab": {
+    "start": "Start",
+    "programma": "Programma",
+    "oefeningen": "Oefeningen",
+    "voortgang": "Voortgang"
+  },
+  "weekday": {
+    "1": "maandag",
+    "2": "dinsdag",
+    "3": "woensdag",
+    "4": "donderdag",
+    "5": "vrijdag",
+    "6": "zaterdag",
+    "7": "zondag"
+  },
+  "failed": "Dat lukte niet. Probeer het opnieuw.",
+  "nextUp": "Volgende training",
+  "nextOn": "Volgende training, {day}",
+  "daySum": {
+    "one": "{count} oefening, ongeveer {minutes} minuten",
+    "other": "{count} oefeningen, ongeveer {minutes} minuten"
+  },
+  "startTraining": "Start training",
+  "change": {
+    "up": "zwaarder",
+    "down": "lichter"
+  },
+  "welcome": "Je krachttraining op één plek",
+  "welcomeText": "Stel je programma samen, log je sets tijdens de training en laat je coach elke week bijsturen.",
+  "chooseStart": "Kies een startprogramma",
+  "chooseTemplate": "Kies dit programma",
+  "templateNote": "Je kunt daarna alles aanpassen. Oefeningen op apparaten die je hebt uitgezet, worden vervangen. Nieuw of lang niet getraind? Doe de eerste twee weken 2 sets per oefening.",
+  "toEquipment": "Apparatuur instellen",
+  "freeTraining": "Losse training",
+  "logPast": "Achteraf invullen",
+  "continue": "Verder",
+  "training": "Training",
+  "trainings": "Trainingen",
+  "date": "Datum",
+  "startTime": "Begintijd",
+  "minutes": "Duur in minuten",
+  "future": "Deze training ligt nog in de toekomst.",
+  "unlogged": "Nog niet ingevuld",
+  "unloggedText": "Deze trainingen staan op je horloge. Vul in wat je deed, dan zijn ze meteen gekoppeld.",
+  "logThis": "Sets invullen",
+  "min": "{count} min",
+  "thisWeek": "Deze week",
+  "volume": "Getild gewicht",
+  "recent": "Laatste trainingen",
+  "older": "Ouder",
+  "setCount": {
+    "one": "{count} set",
+    "other": "{count} sets"
+  },
+  "prs": {
+    "one": "{count} record",
+    "other": "{count} records"
+  },
+  "busy": "Training loopt",
+  "busyPast": "Nog niet opgeslagen",
+  "busyElsewhere": "Begonnen op een ander toestel",
+  "busySets": {
+    "one": "{count} set gedaan",
+    "other": "{count} sets gedaan"
+  },
+  "resume": "Verdergaan",
+  "waitingTitle": "Training wacht op verbinding",
+  "waitingText": "{name} staat veilig op dit toestel en wordt verstuurd zodra er verbinding is.",
+  "sendNow": "Nu versturen",
+  "todayBusy": "Training loopt nog",
+  "todayPlanned": {
+    "one": "Staat vandaag op je programma, {count} oefening",
+    "other": "Staat vandaag op je programma, {count} oefeningen"
+  },
+  "fromCoach": "Voorstel van je coach",
+  "proposalWaiting": "Bekijk de wijzigingen",
+  "proposalAdjust": "{name} aanpassen",
+  "proposalNew": "Nieuw programma: {name}",
+  "accept": "Overnemen",
+  "reject": "Niet overnemen",
+  "acceptNote": "Je huidige versie blijft bewaard en kun je terugzetten.",
+  "acceptNewNote": "Je huidige programma blijft bewaard onder andere programma's.",
+  "exerciseCount": {
+    "one": "{count} oefening",
+    "other": "{count} oefeningen"
+  },
+  "diff": {
+    "newDay": "nieuwe training",
+    "goneDay": "training vervalt",
+    "renamed": "heette {from}",
+    "weekday": "nu op {day}",
+    "none": "geen",
+    "place": {
+      "gym": "nu in de sportschool",
+      "home": "nu thuis"
+    }
+  },
+  "part": {
+    "sets": "sets",
+    "min": "minimum",
+    "max": "maximum",
+    "rest": "rust",
+    "kg": "gewicht",
+    "rir": "over",
+    "note": "notitie"
+  },
+  "anyDay": "Geen vaste dag",
+  "coach": {
+    "title": "Laat je coach meekijken",
+    "text": "Plak deze vraag in Claude of ChatGPT met je Glidepath-koppeling. Een voorstel verschijnt hier, en verandert pas iets als jij het overneemt. Je kunt ook vragen: \"Ik wil vandaag 30 minuten in mijn home gym trainen, zet iets klaar.\"",
+    "review": "Je bent mijn krachtcoach. Bekijk in Glidepath mijn krachtprogramma, mijn gelogde sets van de afgelopen weken en mijn profiel, herstel en andere trainingen. Vertel kort wat goed gaat en wat achterblijft. Is er een aanpassing nodig, stel dan met propose_strength_program hooguit drie kleine wijzigingen voor, met de reden erbij. Loopt het goed, zeg dat dan en laat het programma staan. Houd rekening met mijn andere sporten. Ben ik ziek of heb ik pijn, verhoog dan niets.",
+    "new": "Je bent mijn krachtcoach. Bekijk in Glidepath mijn sportprofiel, doelen, andere trainingen en de oefeningen die in mijn sportschool kunnen. Stel me hooguit drie vragen en vraag in elk geval naar blessures en hoeveel dagen ik echt haal. Zet daarna met propose_strength_program een krachtprogramma voor me klaar dat past bij mijn week.",
+    "copy": "Kopieer vraag",
+    "copied": "Gekopieerd",
+    "select": "Geselecteerd. Kopieer de tekst zelf."
+  },
+  "disclaimer": "Algemene uitleg over techniek, geen fysiotherapie. Adem uit bij het zwaarste deel en houd je adem niet vast. Stop bij pijn. Heb je oogschade door diabetes, hoge bloeddruk of weinig gevoel in je voeten? Overleg dan eerst met je zorgteam over zwaar tillen. Glucose staat er alleen ter informatie.",
+  "backKeep": "Terug, de training loopt door",
+  "finish": "Afronden",
+  "finishAll": "Training afronden",
+  "saveTraining": "Training opslaan",
+  "onDevice": "Bewaard op dit toestel, wordt verstuurd zodra het kan",
+  "stored": "Alles opgeslagen",
+  "noStorage": "Dit toestel kan niets bewaren. Houd dit scherm open.",
+  "exercises": "Oefeningen",
+  "exercise": "Oefening",
+  "add": "Toevoegen",
+  "addExercise": "Oefening toevoegen",
+  "skipped": "overgeslagen",
+  "emptyTitle": "Wat ga je doen?",
+  "emptyText": "Kies je eerste oefening. Je gewicht van de vorige keer staat al klaar.",
+  "today": "Vandaag {kg} kg × {goal}.",
+  "todayNoKg": "Vandaag {goal}.",
+  "why": {
+    "first": "Eerste keer. Kies een gewicht waarmee je netjes het minimum haalt en er nog 2 of 3 over hebt.",
+    "program": "Zo staat het in je programma.",
+    "up": "Je haalde overal het maximum, dus een stap erbij.",
+    "same": "Nog geen stap zwaarder. Ga voor het aantal dat klaarstaat.",
+    "down": "Twee keer onder het minimum, dus iets lichter.",
+    "break": "Meer dan drie weken geleden, dus rustig terug.",
+    "ill": "Je hebt ziekte genoteerd, dus geen verhoging.",
+    "cap": "Je haalt overal het maximum. Kies een zwaardere variant of voeg gewicht toe.",
+    "easy": "Je had er in elke set nog minstens 4 over, dus een stap erbij.",
+    "recover": "Je bent net ziek geweest, dus rustig terug.",
+    "pain": "De vorige keer deed dit pijn, dus lichter. Doet het weer pijn, stop dan en wissel.",
+    "firstBody": "Eerste keer. Begin rustig en houd er 2 of 3 over.",
+    "capBand": "Je haalt overal het maximum. Pak een zwaarder elastiek of kort het in."
+  },
+  "lastTime": "{date}:",
+  "lastDone": "Laatst gedaan op {date}",
+  "eachSide": "per kant",
+  "restShort": "rust {time}",
+  "keepRir": {
+    "one": "houd er {count} over",
+    "other": "houd er {count} over"
+  },
+  "kgLabel": {
+    "kg": "Gewicht (kg)",
+    "hand": "Per dumbbell (kg)",
+    "body": "Extra gewicht (kg)",
+    "help": "Hulp (kg)",
+    "time": "Gewicht (kg)"
+  },
+  "reps": "Herhalingen",
+  "repsSide": "Herhalingen per kant",
+  "time": "Tijd",
+  "repsOnly": "{reps} keer",
+  "helpShort": "hulp",
+  "less": "{what} lager",
+  "more": "{what} hoger",
+  "checkNumbers": "Controleer de getallen.",
+  "weightMissing": "Vul het gewicht in. Zonder extra gewicht? Vul dan 0 in.",
+  "setDone": "Set {n} klaar",
+  "warmDone": "Opwarmset klaar",
+  "warmup": "Opwarmset, telt niet mee",
+  "warmShort": "Op",
+  "warmHint": "Eerst opwarmen? Tik als het gedaan is.",
+  "startClock": "Start klok",
+  "stopClock": "Stop en opslaan",
+  "removeSet": "Set verwijderen",
+  "editSet": "Set wijzigen: {set}",
+  "barWeight": "Gewicht van de stang",
+  "bar": "stang {kg} kg",
+  "barOnly": "Lichter dan de stang",
+  "emptyBar": "Alleen de stang",
+  "perSide": "Per kant {plates}",
+  "platesLeft": "({kg} kg past niet)",
+  "next": "Volgende: {name}",
+  "extraSet": "Nog een set",
+  "asPlanned": "Alles zoals gepland",
+  "swap": "Wissel",
+  "swapTitle": "In plaats van {name}",
+  "skip": "Sla over",
+  "takeOut": "Haal weg",
+  "how": "Zo doe je het",
+  "addNote": "Eigen notitie, zoals je zitstand",
+  "rest": "rust",
+  "restLess": "15 seconden minder rust",
+  "restMore": "15 seconden meer rust",
+  "restSkip": "Verder",
+  "rirAsk": "Hoeveel had je er nog netjes gekund?",
+  "rirLeft": "nog {count} over",
+  "finishTitle": "Training afronden",
+  "finishSum": {
+    "one": "{count} set in {time}.",
+    "other": "{count} sets in {time}."
+  },
+  "finishOpen": {
+    "one": "{count} oefening is nog niet af. Dat mag.",
+    "other": "{count} oefeningen zijn nog niet af. Dat mag."
+  },
+  "finishNone": "Je hebt nog geen set afgevinkt.",
+  "effort": "Hoe zwaar was het?",
+  "effortHint": "1 is heel licht, 10 is alles gegeven. Je coach gebruikt dit om bij te sturen.",
+  "noteLabel": "Notitie",
+  "finishNote": "Bijvoorbeeld: knie voelde stijf",
+  "drop": "Weggooien",
+  "dropAsk": "Deze training weggooien? Je sets zijn dan weg.",
+  "dropChanges": "Niet opslaan",
+  "dropChangesAsk": "Stoppen zonder op te slaan?",
+  "pain": "Dit deed pijn",
+  "painText": "Kies iets dat geen pijn doet. De volgende keer begin je lichter en je coach ziet het ook. Is de pijn na 2 weken niet minder of komt hij terug, ga dan naar je fysiotherapeut of huisarts.",
+  "short": "Weinig tijd",
+  "ownStep": "Kleinste stap in kg op dit apparaat",
+  "painShort": "deed pijn",
+  "brake": {
+    "pain": {
+      "title": "{exercise} doet vaker pijn",
+      "text": "Dit deed pijn in 2 van je laatste 3 keren. Wissel de oefening en laat er een fysiotherapeut naar kijken.",
+      "short": "Een oefening doet vaker pijn"
+    },
+    "ill": {
+      "title": "Eerst beter worden",
+      "text": "Je hebt ziekte genoteerd. Sla krachttraining over tot je je weer goed voelt.",
+      "short": "Je bent ziek, sla vandaag over"
+    },
+    "return": {
+      "title": "Rustig terugkomen",
+      "text": "Dit is je eerste krachttraining na een pauze of ziekte. Doe per oefening één set minder en houd er 3 over.",
+      "short": "Rustig terugkomen na je pauze"
+    },
+    "hardDays": {
+      "title": "Drie zware dagen achter elkaar",
+      "text": "Je lichaam wordt sterker van rust na het werk. Neem vandaag vrij of houd het echt licht.",
+      "short": "Drie zware dagen op rij, neem rust"
+    },
+    "allOut": {
+      "title": "Twee keer bijna alles gegeven",
+      "text": "Je laatste twee krachttrainingen waren een 9 of 10. Houd de volgende keer in elke set 3 herhalingen over.",
+      "short": "Houd in elke set 3 herhalingen over"
+    },
+    "longRun": {
+      "title": "Je liep verder dan je gewend bent",
+      "text": "Je liep {new} km, je langste van de 30 dagen ervoor was {old} km. Houd je benen licht of train je bovenlichaam.",
+      "short": "Lange loop gehad, houd je benen licht"
+    },
+    "sets": {
+      "title": "Veel extra voor {muscle}.",
+      "text": "Dit zijn {new} sets per week, je hoogste week was {old}. Bouw op met hooguit 2 sets per week erbij.",
+      "short": "Je deed deze week veel extra sets"
+    },
+    "jump": {
+      "title": "Grote sprong",
+      "text": "Je zwaarste gewicht van de laatste zes weken was {old} kg, nu staat er {new} kg. Klopt dat? Neem liever één stap erbij.",
+      "help": "De minste hulp van de laatste zes weken was {old} kg, nu staat er {new} kg. Klopt dat? Neem liever één stap minder hulp."
+    },
+    "now": {
+      "title": "Stop met deze oefening"
+    }
+  },
+  "brakeOk": "Begrepen",
+  "brakeRight": "Klopt",
+  "brakeNote": "Vuistregel, geen voorspelling van blessures.",
+  "flags": {
+    "title": "Pijn: wat nu?",
+    "stop": {
+      "lead": "Stop meteen",
+      "text": "bij scherpe of toenemende pijn, of als je anders gaat bewegen door de pijn."
+    },
+    "emergency": {
+      "lead": "Bel 112",
+      "text": "bij druk of pijn op de borst die niet weggaat, uitstraalt naar arm, kaak, hals of rug, of samengaat met zweten, misselijkheid, duizeligheid of benauwdheid. Ook bij rugpijn met krachtverlies of een doof gevoel in beide benen, een doof gevoel rond je geslachtsdelen of anus, of plotseling moeite met plassen of ontlasting."
+    },
+    "doctor": {
+      "lead": "Bel dezelfde dag je huisarts of de huisartsenpost",
+      "text": "als je een krak hoorde, iets scheef staat, je er niet op kunt steunen, of een arm of been doof, koud of blauw is."
+    },
+    "physio": {
+      "lead": "Maak een afspraak met je fysiotherapeut of huisarts",
+      "text": "als pijn na 2 weken niet minder is, steeds terugkomt of je 's nachts wakker houdt."
+    },
+    "shaky": {
+      "lead": "Trillerig of zweterig zonder pijn op de borst?",
+      "text": "Stop en volg de afspraken met je zorgteam."
+    }
+  },
+  "help": {
+    "brake": {
+      "title": "Wanneer Glidepath je afremt",
+      "what": "Vaste regels die kijken of je te snel opbouwt: terugkerende pijn, ziekte, terugkomen na een pauze, een grote sprong in gewicht, drie zware dagen op rij, twee keer bijna alles gegeven, een veel langere loop en veel extra sets.",
+      "calc": "Pijn: 2 van de laatste 3 keren binnen 42 dagen. Sprong: meer dan 2 stappen en 10% boven je zwaarste van 6 weken. Zware dag: piek-trainingseffect vanaf 4 of inspanning vanaf 8. Lange loop: meer dan 10% en 1 km langer dan de langste van 30 dagen. Sets: minstens 4 en 30% meer dan je hoogste week van de laatste vier.",
+      "limits": "Voorzichtige vuistregels. Alleen de regel over de lange loop steunt op een groot onderzoek onder hardlopers. Zonder melding is niet bewezen dat het veilig is, en met te weinig gegevens blijft het stil.",
+      "source": "Lange loop: cohort van ongeveer 5.200 hardlopers, pmc.ncbi.nlm.nih.gov/articles/PMC12421110. De overige grenzen zijn inschattingen."
+    },
+    "coach": {
+      "title": "Je coach en je programma",
+      "what": "Je gekoppelde assistent leest je programma, je sets en je horlogegegevens en kan een aanpassing voorstellen. Hij kan je programma niet zelf wijzigen.",
+      "read": "Een voorstel staat bovenaan bij Kracht, met de reden en elke wijziging. Neem je het over, dan wordt het een nieuwe versie. De oude kun je altijd terugzetten.",
+      "limits": "Een coach op afstand ziet je techniek niet. Bij pijn of blijvende klachten ga je naar een fysiotherapeut of arts."
+    },
+    "target": {
+      "title": "Het gewicht dat klaarstaat",
+      "what": "Glidepath kijkt naar je vorige keer. Haalde je in alle sets het maximum aantal herhalingen, dan komt er één stap bij. Anders blijft het gewicht gelijk en probeer je een herhaling meer.",
+      "watch": "Het is een vaste rekenregel, geen beoordeling van hoe je je vandaag voelt. Pas het gewicht gerust aan.",
+      "calc": "Dubbele progressie, vanaf het gewicht dat je in minstens de helft van je sets gebruikte. Had je in elke set nog 4 of meer over, dan ook een stap erbij. Twee keer in de helft van je sets onder het minimum: ongeveer 5% lichter. Na meer dan 21 dagen 10%, 42 dagen 20% en 84 dagen 30% lichter. De eerste keer na ziekte of pijn 10% lichter. Een vast gewicht in een nieuwere versie van je programma gaat voor, maar niet boven die grens."
+    },
+    "max": {
+      "title": "Geschat maximum",
+      "what": "Het gewicht dat je naar schatting één keer kunt tillen. Zo kun je sets met verschillende gewichten en herhalingen vergelijken.",
+      "calc": "Formule van Epley: gewicht × (1 + herhalingen / 30), alleen tot en met 12 herhalingen. Opwarmsets tellen niet mee.",
+      "limits": "Een schatting. Je hoeft dit gewicht niet te proberen. Getallen van verschillende apparaten kun je niet vergelijken."
+    },
+    "muscle": {
+      "title": "Sets per spier",
+      "what": "Hoeveel werksets een spiergroep krijgt. Zo zie je wat veel en wat weinig aandacht krijgt.",
+      "calc": "De belangrijkste spier van een oefening telt 1 per set, spieren die meehelpen 0,5. Opwarmsets en conditie tellen niet mee."
+    },
+    "link": {
+      "title": "Koppeling met je horloge",
+      "what": "Start op je horloge gewoon een krachttraining of CrossFit. Glidepath koppelt die aan je sets als de tijden overlappen.",
+      "calc": "De training met de meeste overlap, vanaf de helft van de kortste van de twee. Hardlopen, wandelen, fietsen, zwemmen en roeien worden overgeslagen. Je eigen keuze gaat altijd voor."
+    },
+    "chart": {
+      "title": "Hartslag en glucose per set",
+      "what": "De lijn van je horloge en je sensor tijdens de training. Elk streepje is een afgeronde set, de nummers horen bij de oefeningen eronder.",
+      "limits": "Sensorglucose loopt achter op bloedglucose, tijdens inspanning meer. Hartslag aan de pols is bij krachttraining minder nauwkeurig."
+    },
+    "volume": {
+      "title": "Getild gewicht",
+      "what": "Gewicht keer herhalingen, opgeteld over alle werksets. Bij een oefening met een dumbbell in elke hand tellen ze allebei mee. Opwarmsets, elastieken, je eigen lichaamsgewicht en de hulp van een optrekmachine tellen niet mee."
+    }
+  },
+  "all": "Alles",
+  "search": "Zoek oefening, spier of apparaat",
+  "nothingFound": "Niets gevonden.",
+  "alternatives": "Vergelijkbare oefeningen",
+  "allExercises": "Alle oefeningen",
+  "figure": "Getekende uitleg van {name}",
+  "play": "Beweging afspelen",
+  "pause": "Beweging pauzeren",
+  "begin": "Begin",
+  "end": "Eind",
+  "noFigure": "Geen tekening bij een eigen oefening.",
+  "muscles": "Spieren",
+  "equipmentShort": "Apparaat",
+  "noEquipment": "Zonder apparaat",
+  "ownVideo": "Mijn video",
+  "findVideo": "Zoek video op YouTube",
+  "videoQuery": "uitleg techniek",
+  "ownNote": "Eigen notitie",
+  "noteHint": "Bijvoorbeeld: zitting op 4, smalle greep",
+  "videoLink": "Link naar een video",
+  "noteAndVideo": "Notitie en video",
+  "found": {
+    "one": "{count} oefening",
+    "other": "{count} oefeningen"
+  },
+  "inProgram": "in programma",
+  "todayWord": "vandaag",
+  "notAvailable": "Apparaat staat uit",
+  "showAll": "Toon ook oefeningen op apparaten die uit staan",
+  "gear": "Apparatuur in mijn sportschool",
+  "gearCount": "{on} van {total} aan",
+  "gearText": "Zet uit wat er niet is. Die oefeningen verdwijnen hier, bij het wisselen en bij je coach.",
+  "gearSaved": "Opgeslagen. Je kunt nu {count} oefeningen doen.",
+  "group": {
+    "free": "Vrije gewichten",
+    "machine": "Apparaten",
+    "cable": "Kabels",
+    "body": "Eigen gewicht",
+    "cardio": "Conditie"
+  },
+  "newOwn": "Eigen oefening",
+  "editOwn": "Eigen oefening wijzigen",
+  "removeOwnAsk": "{name} verwijderen? Gelogde sets blijven bewaard.",
+  "name": "Naam",
+  "mainMuscle": "Belangrijkste spier",
+  "counting": "Zo tel je",
+  "step": "Kleinste stap in kg",
+  "load": {
+    "kg": "Totaal gewicht en herhalingen",
+    "hand": "Gewicht per hand en herhalingen",
+    "body": "Alleen herhalingen",
+    "help": "Hulpgewicht en herhalingen",
+    "time": "Tijd"
+  },
+  "myProgram": "Mijn programma",
+  "fromScratch": "Zelf beginnen met een leeg programma",
+  "programName": "Naam van je programma",
+  "dayName": "Training {n}",
+  "addDay": "Training",
+  "fixedDay": "Vaste dag",
+  "version": "Versie {n}, sinds {when}",
+  "versionShort": "Versie {n}",
+  "byCoach": "van je coach",
+  "byYou": "van jou",
+  "noItems": "Nog geen oefeningen.",
+  "up": "{name} omhoog",
+  "down": "{name} omlaag",
+  "removeItem": "{name} verwijderen",
+  "removeDay": "Training verwijderen",
+  "removeDayAsk": "{name} uit je programma halen?",
+  "sets": "Sets",
+  "restSeconds": "Rust (seconden)",
+  "repsMin": "Herhalingen vanaf",
+  "repsMax": "tot en met",
+  "secondsMin": "Seconden vanaf",
+  "secondsMax": "tot en met",
+  "rangeHint": "Haal je in elke set het maximum, dan stelt Glidepath de volgende keer een stap zwaarder voor.",
+  "rangeError": "Het maximum ligt onder het minimum.",
+  "kgFixed": "Vast gewicht (kg)",
+  "rirField": "Herhalingen overhouden",
+  "kgHint": "Laat gewicht leeg om uit te gaan van je vorige training.",
+  "itemNote": "Aanwijzing",
+  "apply": "Klaar",
+  "balance": "Sets per spier in je programma",
+  "balanceText": "Als je elke training één keer doet. Een spier die meehelpt telt half.",
+  "emptyDay": "Voeg aan elke training minstens één oefening toe.",
+  "saveProgram": "Programma opslaan",
+  "undo": "Ongedaan maken",
+  "moreProgram": "Versies en andere programma's",
+  "versions": "Eerdere versies",
+  "active": "Nu actief",
+  "putBack": "Terugzetten",
+  "otherPrograms": "Andere programma's",
+  "activate": "Gebruiken",
+  "removeProgramAsk": "{name} verwijderen? Je gelogde trainingen blijven bewaard.",
+  "newProgram": "Ander startprogramma",
+  "newProgramText": "Je huidige programma blijft bewaard.",
+  "noProgress": "Nog niets te zien",
+  "noProgressText": "Na je eerste training zie je hier per oefening hoe je vooruitgaat.",
+  "perExercise": "Per oefening",
+  "measure": {
+    "kg": "geschat maximum voor 1 herhaling",
+    "hand": "geschat maximum per dumbbell",
+    "body": "meeste herhalingen",
+    "help": "minste hulp",
+    "time": "langste tijd"
+  },
+  "since": "Op {date} was dat {value}.",
+  "onePoint": "Na de volgende keer zie je hier een lijn.",
+  "repsUnit": "herhalingen",
+  "chartAria": "{name}: van {from} naar {to} in {count} trainingen",
+  "weeksTitle": "Trainingen per week",
+  "weeksAria": "Trainingen per week, oudste eerst: {list}",
+  "perMuscle": "Sets per spier",
+  "perMuscleText": "Gemiddeld per week over de laatste vier volle weken.",
+  "records": "Records",
+  "noRecords": "Je eerste keer is het vertrekpunt. Daarna verschijnen hier je records.",
+  "record": {
+    "kg": "{value} kg, was {before} kg",
+    "max": "geschat max {value} kg, was {before} kg",
+    "reps": "{value} keer, was {before}",
+    "seconds": "{value}, was {before}",
+    "help": "{value} kg hulp, was {before} kg"
+  },
+  "wellDone": "Goed gedaan",
+  "suuntoLater": "Je hartslag verschijnt hier zodra je horloge is gesynchroniseerd.",
+  "duration": "Duur",
+  "effortShort": "Inspanning",
+  "outOfTen": "van 10",
+  "heart": "Hartslag",
+  "maxHr": "hoogste {bpm}",
+  "energy": "Energie",
+  "glucose": "Glucose",
+  "glucoseIn": "Glucose ({unit})",
+  "lowest": "Laagste {during}, 6 uur erna {after}",
+  "chartTitle": "Hartslag en glucose per set",
+  "chartSession": "Hartslag gemiddeld {hr}, laagste glucose {low}. Streepjes zijn afgeronde sets.",
+  "whatYouDid": "Wat je deed",
+  "planned": "Gepland {plan}",
+  "notPlanned": "Niet gepland",
+  "notDone": "Niet gedaan: {list}",
+  "watch": "Training van je horloge",
+  "linkedAuto": "Automatisch gekoppeld aan {name}, {when}.",
+  "linkedHand": "Door jou gekoppeld aan {name}, {when}.",
+  "toWorkout": "Bekijk training",
+  "linkWait": "Nog geen training gevonden op dit tijdstip. Koppelen gaat vanzelf na het synchroniseren.",
+  "linkNone": "Je hebt de koppeling uitgezet.",
+  "chooseWorkout": "Kies een training van je horloge",
+  "noWorkout": "Geen koppeling",
+  "editSession": "Sets wijzigen",
+  "finishFirst": "Rond eerst de training af die nog openstaat.",
+  "removeSession": "Training verwijderen",
+  "removeAsk": "Deze training met alle sets verwijderen? De training van je horloge blijft staan.",
+  "brief": {
+    "title": "Thuis en los",
+    "text": "Losse trainingen naast je programma, voor je home gym of een rustdag. Je programma schuift er niet door op.",
+    "start": "Start",
+    "add": "Toevoegen",
+    "own": "Zelf een training maken",
+    "name": "Training thuis",
+    "save": "Training opslaan",
+    "remove": "Training verwijderen",
+    "proposal": "{name}",
+    "today": "Losse training voor vandaag, {count} oefeningen",
+    "home": "Thuis",
+    "done": "{count} sets in {minutes} minuten.",
+    "gear": "Heb je een home gym? Zet aan wat er staat, dan krijg je trainingen die daarbij passen.",
+    "toGear": "Apparatuur thuis instellen",
+    "startNow": "Start nu",
+    "keep": "Bewaren",
+    "keepNote": "Bij Start nu bewaar je hem niet. Bewaren zet hem bij Thuis en los. Je programma blijft zoals het is."
+  },
+  "gearHome": "Apparatuur thuis",
+  "gearHomeText": "Zet aan wat je thuis hebt. Trainingen voor thuis, het filter Thuis en je coach houden zich daaraan.",
+  "notAtHome": "Staat thuis niet aan",
+  "where": "Waar",
+  "place": {
+    "gym": "Sportschool",
+    "home": "Thuis"
+  },
+  "toGo": "nog ± {minutes} min",
+  "getReady": "Start over {count}",
+  "sideOne": "Kant 1 klaar",
+  "sideTwo": "Kant 2 klaar en opslaan",
+  "thumb": {
+    "up": "Duim omhoog",
+    "down": "Duim omlaag",
+    "exercise": "Fijne oefening?",
+    "session": "Wat vond je van deze training?",
+    "whole": "hele training",
+    "liked": "duim omhoog",
+    "disliked": "duim omlaag"
+  },
+  "game": {
+    "title": "Jouw reeks",
+    "change": "Aanpassen",
+    "settings": "Doel en uitdaging",
+    "save": "Bewaren",
+    "hide": "Spelelementen verbergen",
+    "hidden": "Reeks, badges en uitdagingen staan uit.",
+    "show": "Weer aanzetten",
+    "streak": {
+      "one": "week op rij je doel gehaald",
+      "other": "weken op rij je doel gehaald"
+    },
+    "best": {
+      "one": "Langste reeks: {count} week",
+      "other": "Langste reeks: {count} weken"
+    },
+    "weekMet": "Weekdoel gehaald. Rusten mag nu ook.",
+    "weekOff": "Deze week telt niet mee. Je reeks blijft staan.",
+    "weekLeft": {
+      "one": "Nog {count} trainingsdag voor je weekdoel.",
+      "other": "Nog {count} trainingsdagen voor je weekdoel."
+    },
+    "weekOf": "Week van {date}",
+    "state": {
+      "met": "doel gehaald, {days} trainingsdagen",
+      "off": "pauze of ziek, telt niet mee",
+      "missed": "{days} van {goal} trainingsdagen",
+      "open": "loopt nog, {days} van {goal} trainingsdagen"
+    },
+    "goal": "Doel per week",
+    "goalDays": {
+      "one": "{count} trainingsdag",
+      "other": "{count} trainingsdagen"
+    },
+    "goalNote": "Vijf is het maximum: elke dag trainen levert niets extra op. Ziekte uit je dagboek breekt je reeks niet.",
+    "pause": "Deze week pauze",
+    "resume": "Pauze opheffen",
+    "pauseLast": "Vorige week was pauze",
+    "month": "Uitdaging deze maand",
+    "noChallenge": "Geen uitdaging",
+    "pickChallenge": "Kies een maanduitdaging",
+    "won": "Gehaald",
+    "challenge": {
+      "core4": "4 buikspiertrainingen",
+      "core6": "6 buikspiertrainingen",
+      "home4": "4 trainingen thuis",
+      "home8": "8 trainingen thuis",
+      "days6": "6 trainingsdagen",
+      "days10": "10 trainingsdagen",
+      "new3": "3 oefeningen die je nog nooit deed",
+      "new5": "5 oefeningen die je nog nooit deed"
+    },
+    "badges": "Badges",
+    "noBadges": "Je eerste badge krijg je na je eerste training.",
+    "next": "Hierna",
+    "newBadge": "Nieuwe badge: {name}",
+    "streakNow": {
+      "one": "Weekdoel gehaald: {count} week op rij.",
+      "other": "Weekdoel gehaald: {count} weken op rij."
+    },
+    "badge": {
+      "sessions": {
+        "one": "Eerste training",
+        "other": "{level} trainingen"
+      },
+      "kilos": {
+        "one": "{level} kg getild",
+        "other": "{level} kg getild"
+      },
+      "streak": {
+        "one": "{level} week op rij",
+        "other": "{level} weken op rij"
+      },
+      "home": {
+        "one": "{level} thuistraining",
+        "other": "{level} thuistrainingen"
+      },
+      "core": {
+        "one": "{level} buikspiertraining",
+        "other": "{level} buikspiertrainingen"
+      },
+      "variety": {
+        "one": "{level} oefening gedaan",
+        "other": "{level} verschillende oefeningen"
+      },
+      "pullup": "Eerste optrekbeurt",
+      "rest": "Slim gerust en terug",
+      "challenge": {
+        "one": "Eerste maanduitdaging",
+        "other": "{level} maanduitdagingen"
+      }
+    },
+    "lifted": "getild",
+    "total": "in totaal",
+    "like": "Ongeveer zo zwaar als {thing}.",
+    "tons": "Per week, in duizenden kilo's.",
+    "tonsAria": "Getild per week, in duizenden kilo's: {list}",
+    "thing": {
+      "cat": {
+        "one": "een kat",
+        "other": "{count} katten"
+      },
+      "bike": {
+        "one": "een fiets",
+        "other": "{count} fietsen"
+      },
+      "washer": {
+        "one": "een wasmachine",
+        "other": "{count} wasmachines"
+      },
+      "motor": {
+        "one": "een motor",
+        "other": "{count} motoren"
+      },
+      "horse": {
+        "one": "een paard",
+        "other": "{count} paarden"
+      },
+      "car": {
+        "one": "een kleine auto",
+        "other": "{count} kleine auto's"
+      },
+      "hippo": {
+        "one": "een nijlpaard",
+        "other": "{count} nijlpaarden"
+      },
+      "rhino": {
+        "one": "een neushoorn",
+        "other": "{count} neushoorns"
+      },
+      "elephant": {
+        "one": "een olifant",
+        "other": "{count} olifanten"
+      },
+      "trex": {
+        "one": "een T. rex",
+        "other": "{count} T. rexen"
+      },
+      "bus": {
+        "one": "een stadsbus",
+        "other": "{count} stadsbussen"
+      },
+      "plane": {
+        "one": "een Boeing 737",
+        "other": "{count} Boeings 737"
+      },
+      "whale": {
+        "one": "een blauwe vinvis",
+        "other": "{count} blauwe vinvissen"
+      }
+    }
+  }
+}

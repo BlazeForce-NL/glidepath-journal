@@ -1,0 +1,336 @@
+{
+  "rating": {
+    "title": "Hoe viel {name}?",
+    "meal": "deze maaltijd",
+    "label": "Hoe viel het?",
+    "good": "Goed",
+    "ok": "Gaat wel",
+    "bad": "Niet goed",
+    "complaints": "Had je ergens last van?",
+    "later": "Niet nu",
+    "done": "Klaar",
+    "clear": "Wissen",
+    "failed": "Opslaan mislukt. Probeer het opnieuw.",
+    "complaint": {
+      "full": "Te vol",
+      "bloated": "Opgeblazen",
+      "heartburn": "Maagzuur",
+      "nausea": "Misselijk",
+      "cramps": "Buikpijn",
+      "diarrhea": "Diarree",
+      "tired": "Moe",
+      "hungry": "Snel weer trek"
+    }
+  },
+  "timeline": {
+    "title": "Mijn tijdlijn",
+    "find": "Zoek in je logboek",
+    "all": "Alle soorten",
+    "type": "Soort registratie",
+    "options": "Meer opties",
+    "health": "Gezondheid over deze periode",
+    "day": "Open dag",
+    "d1": "Dag",
+    "d7": "7 dagen",
+    "d30": "30 dagen",
+    "d90": "90 dagen",
+    "d365": "1 jaar",
+    "empty": "Geen registraties in deze periode.",
+    "more": "Toon er nog {n}",
+    "partial": "Een deel van je gezondheidsgegevens kon niet worden geladen. De tijdlijn is onvolledig.",
+    "limited": "Op één dag zijn minstens 1.000 gezondheidsregistraties gevonden. Gegevens en samenvatting kunnen onvolledig zijn.",
+    "deletedHint": "Hier kun je verwijderde notities, gezondheidsmetingen en bevestigde voorstellen terugzetten."
+  },
+  "acceptMeal": "Dit voorstel gebruiken",
+  "reviewPause": "De numerieke rekenhulp is tijdelijk uitgeschakeld voor onafhankelijke beoordeling. Je kunt gewoon registreren.",
+  "kicker": "Logboek",
+  "lead": "Je eigen registraties, bevestigde voorstellen, Libre en je horloge staan op één tijdlijn. Gewicht, bloeddruk en welzijn krijgen geen glucosereactie.",
+  "pickDate": "Kies een dag",
+  "newMoment": "+ Moment loggen",
+  "empty": "Nog niets op deze dag. Importeer je LibreView-export of log een moment.",
+  "list": {
+    "title": "Momenten op deze dag",
+    "legend": "Per moment: wat er gebeurde, de bron, en rechts de reactie van je glucose.",
+    "aboutSource": "Bron",
+    "aboutComplement": "Aanvullen",
+    "aboutReaction": "Reactie"
+  },
+  "source": {
+    "libre": "Libre",
+    "journal": "Gezondheid",
+    "suunto": "Suunto",
+    "garmin": "Garmin",
+    "log": "Zelf ingevuld"
+  },
+  "workout": {
+    "question": "Dezelfde training?",
+    "watch": "Je horloge levert de starttijd en duur. Je eigen gegevens blijven staan.",
+    "manual": "Je eigen starttijd en duur blijven gelden.",
+    "linked": "Samengevoegde training",
+    "other": "Later gelogd of andere sportnaam in Libre?",
+    "check": "Het tijdstip of de sportnaam wijkt af. Voeg alleen samen als het om dezelfde training gaat. De tijd en duur van je horloge blijven gelden.",
+    "choose": "Eén registratie kiezen",
+    "effect": "Trainingseffect {value}",
+    "glucose": "Tijdens training {start} → {end}",
+    "lowest": "laagste {value}",
+    "chart": "Bekijk training en glucose",
+    "fixed": "Koppel de training los om tijd, duur of sport te wijzigen.",
+    "add": "Training van je horloge aanvullen",
+    "addNote": "Je aanvulling wordt bij deze training bewaard. Je horloge levert de tijd, duur en sport."
+  },
+  "merge": {
+    "question": "Dezelfde maaltijd?",
+    "keep": "Je invoer van {time} blijft staan. De KH tellen één keer.",
+    "action": "Samenvoegen",
+    "undo": "Loskoppelen",
+    "linked": "Samengevoegd met {source}",
+    "ignored": "{carbs} (niet meegeteld)",
+    "closeEditor": "Sla eerst je openstaande invoer op of annuleer die.",
+    "busy": "Logboek bijwerken…",
+    "stale": "Dit moment is inmiddels gewijzigd. Vernieuw het logboek.",
+    "failed": "De wijziging kon niet worden gecontroleerd. Vernieuw het logboek.",
+    "fixed": "Maak de koppeling met Libre los om de tijd te wijzigen.",
+    "remove": "Maak de koppeling met Libre los voordat je de maaltijd en KH weghaalt."
+  },
+  "complemented": "aangevuld",
+  "complement": "Aanvullen",
+  "noDescription": "(geen omschrijving)",
+  "suggestedMeal": "Voorstel maaltijd: {name} ({carbs} g KH)",
+  "react": {
+    "start": "start",
+    "peak": "piek",
+    "rise": "hoogste verschil {value}",
+    "after2h": "na 2 u {value}",
+    "excluded": "niet meegeteld: {reason}",
+    "noSensor": "geen sensordata"
+  },
+  "detail": {
+    "lunchWalk": "Lunchwandeling · {minutes} min (geschat)",
+    "carbs": "{value} g KH",
+    "carbsAtLeast": "minstens {value} g KH",
+    "carbsSuggested": "{value} g KH (voorstel, niet bevestigd)",
+    "carbsUnknown": "KH onbekend",
+    "unverified": "Libre-regel type 3: betekenis niet geverifieerd, controleer en vul aan",
+    "bolus": "{value} EH snel",
+    "basal": "{value} EH basaal",
+    "otherInsulin": "{value} EH insuline",
+    "fingerPrick": "vingerprik {value}",
+    "glucose2h": "2 u later {value}"
+  },
+  "moment": {
+    "fasting": "Nuchter",
+    "beforeBreakfast": "Voor ontbijt",
+    "afterBreakfast": "Na ontbijt",
+    "beforeLunch": "Voor lunch",
+    "afterLunch": "Na lunch",
+    "beforeDinner": "Voor avondeten",
+    "afterDinner": "Na avondeten",
+    "snack": "Tussendoor",
+    "bedtime": "Voor slapen",
+    "night": "Nacht",
+    "exercise": "Sport",
+    "correction": "Correctie",
+    "hypo": "Hypo"
+  },
+  "sportPhase": {
+    "before": "Vóór sport",
+    "during": "Tijdens sport",
+    "after": "Na sport"
+  },
+  "field": {
+    "date": "Datum",
+    "time": "Tijd",
+    "moment": "Moment",
+    "glucose": "Glucose (vingerprik)",
+    "meal": "Maaltijd",
+    "portion": "Portie (×)",
+    "carbsExtra": "KH extra (g)",
+    "sportPhase": "Rond sport",
+    "insulin": "Insuline",
+    "units": "Eenheden (EH)",
+    "exerciseMin": "Beweging (min)",
+    "exerciseType": "Soort beweging",
+    "factor": "Factor",
+    "glucose2h": "Glucose 2 uur later",
+    "note": "Opmerking"
+  },
+  "manage": {
+    "actions": "Moment aanpassen",
+    "edit": "Moment bewerken",
+    "delete": "Moment verwijderen?",
+    "extra": "Meer velden",
+    "own": "Je verwijdert deze registratie uit je logboek.",
+    "meal": "Je verwijdert deze registratie uit je logboek. Het recept blijft in je bibliotheek.",
+    "linked": "Je verwijdert alleen je eigen registratie. De oorspronkelijke gegevens van Libre en je horloge blijven staan.",
+    "journal": "Je kunt deze registratie ook later terugzetten via Logboek → Meer opties → Toon verwijderde regels.",
+    "basal": "Dit zet de geplande registratie voor deze dag op ‘niet genomen’. De app zet die niet automatisch terug.",
+    "undoTime": "Je kunt dit 30 seconden ongedaan maken.",
+    "undo": "Ongedaan maken",
+    "deleted": "Moment van {time} verwijderd",
+    "restored": "Moment teruggezet",
+    "saved": "Moment opgeslagen",
+    "changed": "Dit moment is inmiddels gewijzigd of verwijderd. Vernieuw het overzicht en probeer opnieuw.",
+    "failed": "De actie kon niet worden bevestigd. Controleer je verbinding en vernieuw het overzicht.",
+    "undoFailed": "Terugzetten is niet gelukt. Controleer eerst je logboek.",
+    "reload": "De wijziging is opgeslagen. Vernieuw het scherm om de nieuwste gegevens te zien.",
+    "draft": "Rond eerst de openstaande invoer af of annuleer die."
+  },
+  "editor": {
+    "titleNew": "Nieuw moment",
+    "titleEdit": "Moment bewerken",
+    "titleComplement": "Libre-moment aanvullen",
+    "libreUnchanged": "De Libre-regel zelf blijft ongewijzigd; jouw aanvulling wordt eraan gekoppeld.",
+    "fixedToLibre": "Vast: hoort bij het Libre-moment",
+    "mealSaved": "{name} (bewaard: {carbs} g)",
+    "mealSavedAtLeast": "{name} (bewaard: minstens {carbs} g)",
+    "mealOption": "{name} ({carbs} g)",
+    "mealOptionAtLeast": "{name} (≥ {carbs} g)",
+    "walkEstimate": "{minutes} min geschat",
+    "walkHelp": "We rekenen {minutes} minuten voor deze lunchwandeling. Vul de werkelijke duur in, laat het veld leeg voor de schatting of vul 0 in om deze wandeling over te slaan.",
+    "exerciseTypePlaceholder": "bijv. hardlopen",
+    "total": "KH totaal: {value}",
+    "grams": "{value} g",
+    "gramsAtLeast": "minstens {value} g",
+    "unknownItems": {
+      "one": " ({count} ingrediënt zonder KH-waarde; het echte totaal is hoger)",
+      "other": " ({count} ingrediënten zonder KH-waarde; het echte totaal is hoger)"
+    },
+    "fromSuggestion": " · voorstel, kies de maaltijd om te bevestigen",
+    "libreHad": " · Libre had {carbs} g; jouw invulling telt.",
+    "belowLow": "Onder je laaggrens van {value}.",
+    "invalid": "Geen geldig getal bij: {fields}. Gebruik alleen cijfers, eventueel met een komma.",
+    "confirmDelete": "Dit moment verwijderen? De Libre-regel zelf blijft bestaan.",
+    "composition": "Samenstelling zoals gelogd",
+    "compositionItem": "{ingredient}: {amount} {unit}, {carbs}",
+    "nevoLine": "NEVO {version} · {name} ({code})",
+    "nevoEdited": " · KH handmatig aangepast"
+  },
+  "dose": {
+    "title": "Rekenhulp dosis",
+    "foot": "Rekenhulp met jouw eigen instellingen; jij beslist. Actieve insuline, beweging, ziekte, alcohol en vet/eiwit zijn niet meegenomen.",
+    "belowLow": "Glucose {value} (vingerprik of sensor rond dit moment) ligt onder je laaggrens: geen voorstel.",
+    "needsGlucose": "Vul je glucose in (vingerprik). Zonder glucosewaarde rond dit moment geeft de rekenhulp geen voorstel, omdat een lage waarde niet uit te sluiten is.",
+    "missingSettings": "Vul eerst in bij Instellingen: {list}.",
+    "blocked": "Geen voorstel:",
+    "units": "{value} EH",
+    "breakdown": "KH {carbPart} (ratio 1:{ratio}) + correctie {correctionPart} ({glucose} naar {target} {unit}, factor {factor})",
+    "nevo": "De NEVO-proef is alleen voor het voedingslogboek. De rekenhulp gebruikt deze maaltijd niet.",
+    "invalid": "Vul geldige getallen in; de rekenhulp rekent niet met onvolledige invoer."
+  },
+  "help": {
+    "intro": "Kies een dag of periode. Zoek op tekst of soort. Tik op Bewerken of de prullenbak bij je eigen registratie. Met Aanvullen voeg je iets toe aan Libre of je horloge.",
+    "screen": {
+      "title": "Logboek",
+      "what": "Je eigen registraties, bevestigde voorstellen, Libre en je horloge staan op één tijdlijn. Gewicht, bloeddruk en welzijn krijgen geen glucosereactie.",
+      "read": "Kies een dag of periode. Zoek op tekst of soort. Tik op Bewerken of de prullenbak bij je eigen registratie. Met Aanvullen voeg je iets toe aan Libre of je horloge.",
+      "watch": "Mist er iets bij een maaltijd, zoals de koolhydraten? Kies ‘Aanvullen’. Een grijze regel ‘niet meegeteld’ telt niet mee in gemiddelden.",
+      "calc": "Elke registratie staat één keer op de tijdlijn. Alleen een bevestigde koppeling groepeert afzonderlijke momenten uit Libre, je horloge en je eigen invoer. De bron blijft bewaard. Bij een aanvulling gelden je eigen koolhydraten en insuline.",
+      "limits": "Bij een gezondheidsregistratie met eerdere versies kun je de geschiedenis openen. Voor een verwijderde maaltijd of training uit het logboek heb je 30 seconden om die terug te zetten.",
+      "source": "LibreView, LibreLinkUp, Suunto, Garmin, eigen invoer en bevestigde voorstellen."
+    },
+    "dayList": {
+      "title": "Mijn tijdlijn",
+      "what": "Je eigen registraties, bevestigde voorstellen, Libre en je horloge staan op één tijdlijn. Gewicht, bloeddruk en welzijn krijgen geen glucosereactie.",
+      "read": "Onder de omschrijving staan de details: koolhydraten, insuline, vingerprik. Rechts zie je de glucosereactie na het moment.",
+      "watch": "‘KH onbekend’ bij een maaltijd betekent dat er geen koolhydraten bekend zijn. Vul ze aan, anders telt de maaltijd niet mee in je KH-totalen.",
+      "calc": "De soort volgt uit de Libre-regel of uit wat je invult: met KH of een maaltijd = maaltijd, anders met beweging = beweging, anders met insuline = insuline, alleen een glucosewaarde = meting, anders notitie. Libre-notities worden ingedeeld op trefwoorden in het Nederlands en Engels, aan het begin van een woord.",
+      "limits": "Een Libre-insulineregel van type 3 heeft geen geverifieerde betekenis; die staat gemarkeerd tot je hem controleert."
+    },
+    "source": {
+      "title": "Bron van een moment",
+      "what": "Het label toont wie een moment heeft vastgelegd. Je ziet of je zelf iets hebt ingevuld, een voorstel hebt bevestigd of gegevens uit Libre of je horloge bekijkt.",
+      "read": "‘aangevuld’ naast Libre betekent dat jij er iets aan hebt toegevoegd.",
+      "watch": "Dubbel gelogd? Kies ‘Samenvoegen’ bij je eigen maaltijd. Je tijd, portie en KH blijven gelden. Met ‘Loskoppelen’ krijg je beide momenten terug. Je ziet dit voorstel voor losse Libre-maaltijden zonder insuline op dezelfde dag, maximaal 15 minuten eerder of later.",
+      "calc": "Bron = libre (LibreView-bronregel), log (eigen invoer, ook na samenvoegen), journal (journal_entry, niet verwijderd, niet gewicht of welzijn), suunto (training). GlidePath vergelijkt sportsoort, tijd en duur op dezelfde dag. Bij een passende training van je horloge binnen een uur tellen je eigen sportminuten één keer. Met ‘Samenvoegen’ toon je de training, je eigen regel en een Libre-sportnotitie als één moment. ‘Loskoppelen’ toont de losse regels weer. Voeding en insuline behouden hun eigen tijd."
+    },
+    "complement": {
+      "title": "Aanvullen",
+      "what": "Met ‘Aanvullen’ voeg je aan een Libre-moment toe wat de Libre-app niet weet: de maaltijd uit je lijst, portie, extra koolhydraten, insuline, beweging, een factor en een opmerking.",
+      "read": "Datum en tijd liggen vast: ze horen bij het Libre-moment. De Libre-regel zelf blijft ongewijzigd.",
+      "watch": "Na aanvullen tellen jouw koolhydraten en insuline, niet die uit Libre. Zo tel je niets dubbel.",
+      "calc": "De aanvulling is een log_entry met libreRecordId = id van de Libre-bronregel (uniek), dus een nieuwe import verschuift niets. Maaltijdnaam, KH, ingrediënten en insulinenaam worden als snapshot bewaard op het moment van loggen (GP-004).",
+      "limits": "Staat ‘KH en insuline uit de Libre-app meetellen’ aan en log je alles dubbel, dan kan het dubbel tellen; zie Instellingen."
+    },
+    "reaction": {
+      "title": "Glucosereactie",
+      "what": "Hoe je sensorglucose reageerde na het moment: de start, de hoogste waarde (piek), het hoogste verschil en de waarde na ongeveer 2 uur.",
+      "read": "Het label vat het samen, bijvoorbeeld ‘flinke piek’ of ‘rustig’. Bij beweging zie je of je glucose daalde, steeg of allebei.",
+      "watch": "‘niet meegeteld’ betekent dat dit moment niet in gemiddelden en ranglijsten telt, bijvoorbeeld door te weinig metingen of een andere maaltijd vlak ervoor of erna.",
+      "calc": "Start = gemiddelde van de sensorwaarden van 20 min vóór tot 5 min na het moment. Piek en laagste = binnen het analysevenster (standaard 3 uur, instelbaar 1–6 u). Hoogste verschil = piek − start. Na 2 u = gemiddelde van 110–130 min erna. Maaltijd: flinke piek bij een stijging ≥ de grens ‘flinke stijging’ (standaard 4 mmol/L, 72 mg/dL), matige stijging bij ≥ de helft daarvan, anders rustig; een andere maaltijd binnen de overlaptijd (standaard 1,5 uur) ervoor of erna geeft ‘overlapt’. Beweging: daling en/of stijging van ≥ 2 mmol/L (36 mg/dL). Onvoldoende metingen: minder dan 4 waarden na het moment of minder dan 90 minuten (of het venster, als dat korter is) waargenomen.",
+      "limits": "Sensorglucose loopt achter op bloedglucose, zeker tijdens sport. De reactie beschrijft, maar verklaart niets: insuline, beweging en andere factoren lopen door elkaar.",
+      "source": "Vaste rekenregels van Glidepath (zie Uitleg → Hoe Glidepath rekent), aangescherpt na de review van 17 december 2026."
+    },
+    "moment": {
+      "title": "Moment",
+      "what": "Bij welk moment van de dag deze regel hoort, zoals ‘Voor ontbijt’ of ‘Voor slapen’.",
+      "read": "Bij het aanvullen van een maaltijd wordt het moment vooraf ingevuld op basis van het tijdstip.",
+      "calc": "Dagdeel op tijd: vóór 05:00 tussendoor, vóór 10:30 ontbijt, vóór 15:00 lunch, 16:30–20:30 avondeten, anders tussendoor. Opgeslagen als vaste waarde (Nederlands) in log_entry.moment."
+    },
+    "glucose": {
+      "title": "Glucose (vingerprik)",
+      "what": "Een glucosewaarde die je zelf meet met een vingerprik, in de eenheid die je bij Instellingen kiest.",
+      "read": "Ligt de waarde onder je laaggrens, dan zie je meteen een waarschuwing.",
+      "watch": "Zonder sensordata in een periode rekent het dashboard met je vingerprikken uit het logboek.",
+      "calc": "Opgeslagen in mmol/L (1–35). In mg/dL-modus wordt omgerekend met 18,016, behalve de consensusgrenzen (3,0 ↔ 54, 3,9 ↔ 70, 7,8 ↔ 140, 10,0 ↔ 180, 13,9 ↔ 250)."
+    },
+    "meal": {
+      "title": "Maaltijd",
+      "what": "Kies een maaltijd uit je eigen lijst. De koolhydraten van die maaltijd worden bij dit moment vastgelegd.",
+      "read": "‘bewaard’ is de waarde van toen je logde. Pas je de maaltijd later aan, dan verandert dit moment niet mee.",
+      "watch": "Een maaltijd met ingrediënten zonder KH-waarde geeft ‘minstens’: het echte totaal is hoger.",
+      "calc": "KH totaal = KH van de maaltijd × portie + KH extra. Is ‘Standaardmaaltijd automatisch invullen’ aan, dan krijgt een Libre-maaltijd zonder KH een voorstel (maaltijdnaam in de notitie, anders de standaardmaaltijd voor dat dagdeel); dat voorstel telt pas als bevestigd als jij de maaltijd kiest."
+    },
+    "portion": {
+      "title": "Portie",
+      "what": "Hoeveel van de maaltijd je at, als factor. 1 is een hele portie, 0,5 een halve, 2 een dubbele.",
+      "calc": "Toegestaan 0,1 tot 10; leeg telt als 1."
+    },
+    "carbsExtra": {
+      "title": "KH extra",
+      "what": "Koolhydraten in grammen die niet in de gekozen maaltijd zitten, bijvoorbeeld een extra stuk fruit. Ook zonder maaltijd te gebruiken.",
+      "calc": "Toegestaan 0 tot 500 g; wordt opgeteld bij maaltijd × portie."
+    },
+    "sportPhase": {
+      "title": "Rond sport",
+      "what": "Of je dit at of dronk vóór, tijdens of na het sporten. Laat leeg als het niet met sport te maken heeft.",
+      "limits": "Wordt nu alleen bewaard en getoond; het verandert geen berekening."
+    },
+    "insulin": {
+      "title": "Insuline",
+      "what": "Welke insuline je spoot en hoeveel eenheden. Kies het soort uit je eigen lijst.",
+      "read": "Of het als snelwerkend of basaal telt, volgt uit het gebruik dat bij het insulinetype staat.",
+      "calc": "Insulinenaam en gebruik worden als snapshot bewaard (GP-004). Eenheden 0–100; eenheden zonder gekozen type worden geweigerd."
+    },
+    "exercise": {
+      "title": "Beweging",
+      "what": "Hoeveel minuten je bewoog en wat je deed, bijvoorbeeld hardlopen.",
+      "watch": "Komt dezelfde training ook van je horloge (start binnen een uur), dan telt hij één keer.",
+      "calc": "Minuten 0–1440."
+    },
+    "factor": {
+      "title": "Factor",
+      "what": "Iets dat je glucose kan beïnvloeden, zoals stress, ziekte of alcohol. Kies uit je lijst Factoren.",
+      "read": "De factor staat daarna bij de omschrijving van het moment."
+    },
+    "glucose2h": {
+      "title": "Glucose 2 uur later",
+      "what": "Een vingerprik ongeveer 2 uur na het moment, als je die meet.",
+      "calc": "Opgeslagen in mmol/L (1–35). Los van de sensorwaarde ‘na 2 u’ (gemiddelde 110–130 min) rechts bij de reactie."
+    },
+    "dose": {
+      "title": "Rekenhulp dosis",
+      "what": "Een rekenhulp die je zelf aanzet bij Instellingen. Hij rekent met je eigen KH-ratio, correctiefactor en streefwaarde, die je met je diabetesteam hebt afgesproken.",
+      "read": "Je ziet het getal altijd met de berekening erbij. Staat er ‘Geen voorstel’, dan noemt hij de reden en geeft hij bewust geen getal.",
+      "watch": "Het is geen advies: jij beslist. Actieve insuline, beweging, ziekte, alcohol en vet/eiwit zijn niet meegenomen. Bij twijfel volg je de afspraken met je diabetesteam.",
+      "calc": "Eenheden = KH ÷ KH-ratio + (glucose − streefwaarde) ÷ correctiefactor, met de ratio en correctie van het tijdblok van het moment. Een negatieve correctie alleen als je die aanzet. Afgerond op je pen-stap (standaard 0,5 EH). Glucose = je vingerprik, anders de laatste sensorwaarde tot 20 min vóór het moment (dan met een melding).",
+      "limits": "Geen getal (fail closed) als: de rekenhulp uit staat; je vingerprik, de gebruikte sensorwaarde of een sensorwaarde van 30 min vóór tot 5 min na het moment onder je laaggrens ligt (nooit lager dan 3,9 mmol/L, 70 mg/dL); er geen glucosewaarde is; KH-ratio, correctiefactor of streefwaarde ontbreekt; het moment meer dan 30 minuten van nu af ligt; de KH niet als compleet bevestigd zijn (voorstel of ingrediënt zonder KH-waarde); de maaltijd, portie en KH niet kloppen met de gekozen maaltijd; de maaltijd NEVO-ingrediënten bevat; een onbevestigde Libre-insulineregel (type 3) in de werkingsduur valt; of de uitkomst boven je ingestelde maximum per keer ligt. Snelwerkende insuline binnen de werkingsduur (standaard 4 uur) wordt niet afgetrokken maar als waarschuwing getoond. Invoer wordt eerst gecontroleerd: glucose 1–35 mmol/L, KH 0–500 g.",
+      "source": "src/dose.ts en POST /api/v1/logbook/dose (waarden nooit in een URL). Besluit van de eigenaar, 2026-12-17; review 2026-12-17 (GP-001/002/003/005)."
+    }
+  },
+  "versions": {
+    "title": "Eerdere versies",
+    "none": "Deze maaltijd is niet aangepast.",
+    "note": "Zo stond de maaltijd er vóór elke wijziging. De grafieken rekenen met de huidige versie.",
+    "line": "Tot {when}: {name}, {portion}×, {carbs} g KH"
+  }
+}

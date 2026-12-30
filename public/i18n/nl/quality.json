@@ -1,0 +1,197 @@
+{
+  "intro": "Hoe goed zijn de voedingswaarden waar je mee rekent? Hier zie je wat er niet klopt en keur je verbeteringen goed.",
+  "check": "Nu controleren",
+  "checking": "Bezig met controleren…",
+  "checked": {
+    "one": "Controle klaar. {count} nieuwe bevinding die aandacht vraagt.",
+    "other": "Controle klaar. {count} nieuwe bevindingen die aandacht vragen."
+  },
+  "notice": {
+    "one": "De controle vond {count} nieuwe bevinding die aandacht vraagt.",
+    "other": "De controle vond {count} nieuwe bevindingen die aandacht vragen."
+  },
+  "noticeBatch": "Bekijk de voorstellen",
+  "of": "{value} van {total}",
+  "tile": {
+    "score": "Datakwaliteit",
+    "scoreAll": "{score} voor alle producten",
+    "products": "Producten",
+    "inUse": {
+      "one": "{count} in gebruik",
+      "other": "{count} in gebruik"
+    },
+    "verified": "Met bron",
+    "verifiedSub": "NEVO of etiket",
+    "nevo": "Gekoppeld aan NEVO",
+    "label": "Van het etiket",
+    "withoutCarbs": "Zonder koolhydraten",
+    "missing": "Voedingswaarden missen",
+    "duplicates": "Mogelijk dubbel",
+    "recipes": "Recepten",
+    "recipesSub": "{incomplete} onvolledig, {totals} zonder totalen"
+  },
+  "scoreNote": "De datakwaliteit telt mee hoe volledig de waarden zijn, waar ze vandaan komen en of er iets niet klopt. Een goed etiket telt even zwaar als NEVO.",
+  "lastAudit": "Laatste controle: {when}.",
+  "noAudit": "Er is nog geen controle gedaan.",
+  "autoOn": "Glidepath controleert zelf elke dag wat veranderd is en elke week alles.",
+  "autoOff": "De automatische controle staat uit.",
+  "findings": "Bevindingen",
+  "findingsNote": "Kies wat je wilt verbeteren en maak er één lijst van. Daarin zie je elke wijziging voordat je iets goedkeurt.",
+  "filter": {
+    "all": "Alles",
+    "q": "Zoek",
+    "severity": "Ernst",
+    "rule": "Wat",
+    "type": "Soort",
+    "confidence": "Zekerheid",
+    "impact": "Gebruik"
+  },
+  "severity": {
+    "error": "Klopt waarschijnlijk niet",
+    "check": "Nakijken",
+    "info": "Kan beter"
+  },
+  "type": {
+    "product": "Producten",
+    "recipe": "Recepten",
+    "meal": "Gelogde maaltijden"
+  },
+  "confidence": {
+    "high": "Zeker",
+    "medium": "Redelijk zeker",
+    "low": "Onzeker"
+  },
+  "impact": {
+    "used": "In gebruik",
+    "many": "5 keer of vaker"
+  },
+  "rule": {
+    "duplicate": "Dubbel",
+    "missing_carbs": "Koolhydraten onbekend",
+    "nevo_suggestion": "Past bij NEVO",
+    "nevo_edited": "Wijkt af van koppeling",
+    "nevo_outdated": "Oude NEVO-versie",
+    "raw_cooked": "Rauw of bereid",
+    "per_serving": "Per portie in plaats van 100 g",
+    "kj_as_kcal": "kJ als kcal",
+    "energy_mismatch": "Energie past niet",
+    "impossible_values": "Onmogelijke waarden",
+    "source_difference": "Bronnen verschillen",
+    "branded_generic": "Merk met gemiddelde waarde",
+    "portion_weight": "Gewicht van portie",
+    "duplicate_exact": "Zeker dubbel",
+    "duplicate_possible": "Misschien dubbel",
+    "no_source": "Zonder bron",
+    "label_missing": "Etiket ontbreekt",
+    "missing_nutrients": "Voedingswaarden missen",
+    "recipe_empty": "Leeg recept",
+    "recipe_missing_carbs": "Recept onvolledig",
+    "recipe_ingredient_missing": "Ingrediënt vergeten",
+    "recipe_portion_weight": "Portie te zwaar",
+    "recipe_yield": "Gewicht van gerecht",
+    "recipe_low_carb": "Koolhydraatarm",
+    "recipe_differs_from_meals": "Anders dan gelogd",
+    "meal_missing_carbs": "Maaltijd onvolledig",
+    "meal_weight": "Maaltijd te zwaar",
+    "meal_outdated_value": "Rekent met oude waarde"
+  },
+  "now": "Nu",
+  "proposal": "Voorstel",
+  "inRecipes": {
+    "one": "in {count} recept",
+    "other": "in {count} recepten"
+  },
+  "inMeals": {
+    "one": "in {count} gelogde maaltijd",
+    "other": "in {count} gelogde maaltijden"
+  },
+  "byHand": "Hier is jouw keuze nodig. Open het onderdeel om het aan te passen.",
+  "evidence": "Waar dit op rust",
+  "dismiss": "Laat maar",
+  "bringBack": "Weer tonen",
+  "showDismissed": {
+    "one": "Toon wat je opzij hebt gezet ({count})",
+    "other": "Toon wat je opzij hebt gezet ({count})"
+  },
+  "found": {
+    "one": "{count} bevinding",
+    "other": "{count} bevindingen"
+  },
+  "none": "Niets gevonden met deze keuze.",
+  "more": "Toon meer ({count})",
+  "select": "Kies {name}",
+  "selectHigh": "Kies alle zekere ({count})",
+  "selectAll": "Kies alles ({count})",
+  "selectNone": "Kies niets",
+  "batch": {
+    "make": "Maak lijst ({count})",
+    "title": "Naam van de lijst",
+    "titleHint": "Mag leeg blijven",
+    "defaultTitle": "Verbeteringen van {date}",
+    "waiting": "Wacht op jou",
+    "history": "Eerdere lijsten",
+    "open": {
+      "one": "{count} open",
+      "other": "{count} open"
+    },
+    "accepted": {
+      "one": "{count} toegepast",
+      "other": "{count} toegepast"
+    },
+    "rejected": {
+      "one": "{count} afgewezen",
+      "other": "{count} afgewezen"
+    },
+    "undone": {
+      "one": "{count} teruggedraaid",
+      "other": "{count} teruggedraaid"
+    },
+    "intro": "Er verandert niets tot je hier op toepassen drukt. Elke wijziging is daarna terug te draaien.",
+    "nevoDose": "Voor maaltijden met een product dat NEVO volgt, geeft de doseerhulp geen uitkomst.",
+    "skipped": {
+      "one": "{count} bevinding staat niet in deze lijst:",
+      "other": "{count} bevindingen staan niet in deze lijst:"
+    }
+  },
+  "status": {
+    "pending": "Open",
+    "outdated": "Verouderd",
+    "failed": "Niet gelukt",
+    "accepted": "Toegepast",
+    "rejected": "Afgewezen",
+    "undone": "Teruggedraaid"
+  },
+  "apply": "Toepassen ({count})",
+  "reject": "Afwijzen ({count})",
+  "undoAll": "Alles terugdraaien ({count})",
+  "undoSure": "Zeker weten? Tik nog een keer",
+  "undoOne": "Terugdraaien",
+  "discardOne": "Weghalen",
+  "outdatedNote": "Dit is intussen veranderd, dus het voorstel past niet meer. Haal het weg. Een nieuwe controle kijkt opnieuw.",
+  "result": {
+    "apply": {
+      "one": "{count} wijziging toegepast.",
+      "other": "{count} wijzigingen toegepast."
+    },
+    "reject": {
+      "one": "{count} voorstel afgewezen.",
+      "other": "{count} voorstellen afgewezen."
+    },
+    "undo": {
+      "one": "{count} wijziging teruggedraaid.",
+      "other": "{count} wijzigingen teruggedraaid."
+    },
+    "skipped": {
+      "one": "{count} was al verwerkt.",
+      "other": "{count} waren al verwerkt."
+    },
+    "failed": {
+      "one": "{count} is niet gelukt:",
+      "other": "{count} zijn niet gelukt:"
+    },
+    "unknown": "Er ging iets mis ({error}). Hieronder staat hoe de lijst er nu voor staat."
+  },
+  "help": {
+    "intro": "Glidepath vergelijkt je producten, recepten en gelogde maaltijden met NEVO en met zichzelf. Een ontbrekende waarde telt als onbekend, nooit als nul.\n\nEen etiket gaat voor op NEVO, want NEVO geeft gemiddelden. Je oude maaltijden veranderen alleen als je dat per maaltijd goedkeurt. De eerdere versie blijft bewaard."
+  }
+}

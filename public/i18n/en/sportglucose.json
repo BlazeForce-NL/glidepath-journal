@@ -1,0 +1,340 @@
+{
+  "timeline": {
+    "trainingTitle": "Glucose and heart rate around your workout",
+    "following": "View the night after training →",
+    "open": "Glucose, heart rate and sleep",
+    "title": "Glucose, heart rate and sleep",
+    "range": "Select timeline",
+    "prev": "Previous period",
+    "next": "Next period",
+    "night": "Night",
+    "day": "Day",
+    "training": "Training",
+    "date": "Date",
+    "wake": "Woke up on",
+    "choose": "Choose a workout",
+    "glucose": "Glucose",
+    "hr": "Heart rate",
+    "sleep": "Sleep",
+    "nap": "Nap",
+    "watch": "Watch",
+    "workout": "Minute average",
+    "hour": "Hourly average",
+    "measured": "Measured",
+    "noHr": "No heart rate received",
+    "noGlucose": "No glucose received",
+    "noReading": "No nearby reading",
+    "noSleep": "No sleep record received for this night.",
+    "aria": "Glucose and heart rate share a time axis with recorded sleep and workouts. Drag or use the arrow keys to inspect a time.",
+    "inspect": "Time on chart",
+    "sync": "Last watch import {time}",
+    "noSync": "No watch import yet",
+    "disclaimer": "Simultaneous changes do not establish cause.",
+    "stale": "Refresh failed. Showing previous data.",
+    "failed": "Could not load timeline.",
+    "retry": "Retry"
+  },
+  "selection": "Comparison across {used} days. Excluded {excluded} incomplete and {repeated} additional same-day sessions. First complete session per day, at least 80% coverage and no gap longer than 45 minutes.",
+  "clockNight": "00:00–06:00 · fixed clock window",
+  "observed": "Sensor coverage around the workout {pct}% · longest gap {gap} min",
+  "nextDayLabel": "Time in your target range",
+  "nextDayDate": "Next day · {date}",
+  "noDayData": "Insufficient sensor data",
+  "intake": {
+    "carbs": "Carbohydrates",
+    "insulin": "Rapid-acting insulin",
+    "before": "3 hours before the start",
+    "during": "During the workout",
+    "after": "First 2 hours after",
+    "bolus": "Bolus in the 3 hours before",
+    "carbsTotal": "Carbohydrates · {value}",
+    "bolusTotal": "Bolus · {value}",
+    "unknownBolus": "Unknown",
+    "notLogged": "No entry",
+    "missing": {
+      "one": "{count} entry without an amount in grams",
+      "other": "{count} entries without an amount in grams"
+    },
+    "incomplete": {
+      "one": "{count} incomplete entry",
+      "other": "{count} incomplete entries"
+    },
+    "estimated": "{value} (estimated)",
+    "partial": "At least {value}"
+  },
+  "kicker": "Sport & glucose",
+  "title": "What does exercise do to your glucose?",
+  "intro": "Your watch workouts next to your sensor glucose: per session and as patterns over time. Descriptive only, with the number of observations and how certain a pattern is.",
+  "range": {
+    "from": "From",
+    "to": "To (inclusive)"
+  },
+  "min": "{n} min",
+  "unitU": "U",
+  "tile": {
+    "sessions": "Sessions",
+    "sessionsSub": "from {workouts} workouts (back to back = one session)",
+    "withGlucose": "Comparable days",
+    "withGlucoseSub": "{complete} complete · sensor data since {since}",
+    "medianDrop": "Typical drop",
+    "medianDropSub": "lowest point vs start, median (n={n})",
+    "nadirTime": "Lowest point after",
+    "nadirTimeSub": "median, counted from the start",
+    "belowLow": "Below your limit",
+    "belowLowSub": "of {n} sessions the sensor went below {low}",
+    "recover": "Back to starting value",
+    "recoverSub": "median; {a} of {b} sessions with a drop of {v} or more"
+  },
+  "conf": {
+    "insufficient": "too little data",
+    "indication": "indication",
+    "pattern": "exploratory pattern"
+  },
+  "intensity": {
+    "low": "easy",
+    "moderate": "moderate",
+    "high": "hard"
+  },
+  "quality": {
+    "complete": "complete",
+    "partial": "partial",
+    "insufficient": "insufficient"
+  },
+  "status": {
+    "available": "available",
+    "building": "growing",
+    "needsLogging": "logging needed",
+    "needsData": "data missing"
+  },
+  "needMore": "About {n} more session(s) per group needed for a pattern.",
+  "proToggle": "Show method",
+  "noAdvice": "Glidepath describes what happened in your own data. It gives no insulin, correction or carbohydrate advice and does not replace sensor alarms or your care team.",
+  "noSessions": "No workouts with glucose in this period yet.",
+  "afterStart": "after {m} min",
+  "notBack": "not within window",
+  "alsoTraining": "Also a workout day",
+  "zonesAria": "Time per heart-rate zone: {z}",
+  "chartLink": "Chart",
+  "chartLinkAria": "Chart of {label} on {when}",
+  "catProgress": "{have} of {need} observations",
+  "catalogIntro": "Which questions your data can already answer. A bar fills with every workout that has sensor data.",
+  "sessionsTitle": "Sessions ({n})",
+  "sessionsNote": "Glucose in {unit}. The starting value is the average from 20 minutes before to 5 minutes after the start. Arrows show the trend over the preceding half hour. The lowest value includes readings up to 4 hours after the workout. Night covers 00:00–06:00. The percentage covers the entire next calendar day. Carbohydrates and rapid-acting insulin (bolus) cover the 3 hours before the start.",
+  "about": "Glucose comes from your Libre sensor (15-minute values); workouts, heart-rate zones and training effect from your watch. During exercise, sensor glucose lags blood glucose even more, so a drop starts in your blood earlier than shown here. Patterns show association, not cause; food, insulin and starting value are mixed in. With few sessions a difference says little yet: mind the label.",
+  "col": {
+    "when": "Date and time",
+    "sport": "Sport",
+    "duration": "Duration",
+    "intensity": "Intensity",
+    "zones": "Zones",
+    "start": "Start",
+    "nadir": "Lowest",
+    "drop": "Lowest − start",
+    "recover": "Back",
+    "below": "Below limit",
+    "night": "Night",
+    "nextDay": "Next day in target range",
+    "before": "Food and insulin before",
+    "quality": "Data",
+    "chart": "Chart",
+    "fall": "Fastest fall"
+  },
+  "legend": {
+    "median": "median",
+    "band": "middle half",
+    "target": "target range",
+    "latest": "latest session"
+  },
+  "chart": {
+    "insights": "What your data shows",
+    "curve": "Glucose course around the workout",
+    "curveAria": "Glucose change from the start for {label}, {n} sessions",
+    "curveNote": "Each thin line is one session (colour = intensity), the thick line the median of {n} sessions. Change from your starting value; 0 = start of the workout.",
+    "groupChoice": "Choose group",
+    "start": "start",
+    "hourShort": "h",
+    "offset": "{m} min",
+    "readout": "{at}: median {median} · middle half {range} · n={n}",
+    "readoutHint": "Move or tap in the chart for the values per quarter hour.",
+    "scatter": "Starting value and drop",
+    "scatterAria": "Starting value against drop, {n} sessions",
+    "scatterX": "starting value ({unit})",
+    "scatterY": "drop to lowest point",
+    "scatterNote": "One dot per session. Tap a dot for the chart of that workout.",
+    "catalog": "What can Glidepath already tell?",
+    "about": "About this analysis",
+    "end": "end",
+    "alignChoice": "Align on",
+    "align": {
+      "start": "from start",
+      "end": "from end"
+    },
+    "curveNoteEnd": "Aligned on the end of each session (0 = end), still as change from your starting value. This shows what happens after the workout, whatever its length. Median of {n} sessions."
+  },
+  "help": {
+    "timeline": {
+      "title": "Glucose, heart rate and sleep",
+      "what": "Glucose is at the top and heart rate below. The coloured strip between them marks the sleep periods and workouts recorded by your watch.",
+      "read": "Choose Night or Day to see glucose, heart rate and sleep together. The night is labelled by the date you woke up. The figures above cover the full selected period. Sport & glucose shows the workout, the hour before it and the two hours after. Tap a line for the measurement time.",
+      "calc": "The glucose line uses a five-minute rolling mean when available, as on Today. The dot shows the measured value. Heart rate comes from workout minutes or individual watch samples. Separate dashes indicate whole-hour averages. The slider shows glucose within 7½ minutes and watch samples within 5 minutes of the selected time.",
+      "limits": "Sleep periods can include time awake. Watches do not supply timestamps for sleep stages. Separate periods stay distinct. Watch data appears after sync. The timeline cannot establish cause.",
+      "source": "Libre glucose and heart rate and sleep of your watch."
+    },
+    "intro": "For each workout you see what your glucose did: from an hour before to four hours after, the night and the next day. Below are patterns across all your workouts, each with the number of observations and a label for how certain it is.",
+    "screen": {
+      "title": "Sport & glucose",
+      "what": "An analysis of your workouts next to your sensor glucose.",
+      "read": "Read the label alongside the number of independent days, spread and exclusions.",
+      "watch": "A pattern does not mean it will happen the same way next time. When in doubt, rely on your sensor, a finger prick and your care team.",
+      "calc": "Workouts within 30 min of each other are one session. Curve: every 15 min the nearest sensor value within 8 min, minus the starting value; no interpolation. Lowest point: until 4 hours after the end. Comparisons: difference of medians with a 90% bootstrap interval. Correlations: Spearman.",
+      "limits": "Few sessions, no adjustment for confounders (food, insulin, starting value, time of day), no correction for sensor lag. Food and insulin only count on days on which you logged something.",
+      "source": "Libre (LibreView, LibreLinkUp), your watch (workouts, heart-rate zones, training effect, sleep), logbook and health entries."
+    },
+    "sessions": {
+      "title": "Sessions",
+      "what": "Number of training sessions in the period. A run followed straight away by CrossFit counts as one session."
+    },
+    "withGlucose": {
+      "title": "With glucose",
+      "what": "First complete session per day, with at least 80% coverage from an hour before start to four hours after finish and no gaps over 45 minutes."
+    },
+    "medianDrop": {
+      "title": "Typical drop",
+      "what": "How much lower your lowest sensor value was than your starting value, the median over all sessions.",
+      "calc": "Lowest value between the start and 4 hours after the end, minus the mean from 20 min before to 5 min after the start."
+    },
+    "nadirTime": {
+      "title": "Lowest point after",
+      "what": "How many minutes after the start your lowest point usually came.",
+      "limits": "Sensor glucose lags; your blood glucose probably reached its lowest point earlier."
+    },
+    "belowLow": {
+      "title": "Below your limit",
+      "what": "In how many sessions at least one sensor value was below your lower limit, from the start to 4 hours after the end."
+    },
+    "recover": {
+      "title": "Back to starting value",
+      "what": "How long it took after the lowest point until your sensor was back at your starting value.",
+      "calc": "Only sessions with a drop of at least 1 mmol/L; 'not within window' if that did not happen within 4 hours after the end."
+    },
+    "insights": {
+      "title": "What your data shows",
+      "what": "Statements about your own workouts, with n (number of sessions or nights) and a label.",
+      "read": "Too little data: under 3 per group. Indication: there are observations, but the difference may be chance. Pattern: 6+ per group and the interval lies on one side of zero. Reliable: 10+ per group.",
+      "calc": "See 'Show method' per statement.",
+      "limits": "No cause, only association. Groups also differ in other ways (food, insulin, time of day)."
+    },
+    "curve": {
+      "title": "Glucose course",
+      "what": "How your glucose changed from the start, from an hour before to four hours after.",
+      "read": "Thin lines = single sessions, thick line = median, band = middle half (from 3 sessions). Choose a sport or intensity above the chart."
+    },
+    "scatter": {
+      "title": "Starting value and drop",
+      "what": "Whether your drop goes with how high you started.",
+      "read": "Right = started higher, lower = dropped more. Colour = intensity."
+    },
+    "catalog": {
+      "title": "What can Glidepath already tell?",
+      "what": "Per question, how many observations there are and how many are needed for a pattern.",
+      "read": "'Logging needed' means food or insulin around your workouts is not logged; without a log it is unknown, not zero."
+    },
+    "sessionsTable": {
+      "title": "Sessions",
+      "what": "Choose a workout for glucose and heart rate. Open All details for one session or All columns to compare sessions. The following night is under Sleep."
+    },
+    "about": {
+      "title": "About this analysis",
+      "what": "Where the figures come from and where they stop."
+    },
+    "intensity": {
+      "title": "Intensity",
+      "what": "Easy, moderate or hard according to your watch's training effect (TE).",
+      "calc": "TE under 2 = easy, 2 to 3 = moderate, from 3 = hard. Without TE: share of time in zones 4-5 (under 10%, 10-30%, from 30%)."
+    },
+    "zones": {
+      "title": "Heart-rate zones",
+      "what": "How the time was spread over zones 1 to 5 according to your watch."
+    },
+    "nadir": {
+      "title": "Lowest",
+      "what": "Lowest sensor value from the start to 4 hours after the end, and how many minutes after the start."
+    },
+    "drop": {
+      "title": "Lowest − start",
+      "what": "The difference between your lowest sensor reading during or after the workout and your starting average. A plus sign means even the lowest reading was above that average."
+    },
+    "night": {
+      "title": "Night",
+      "what": "Lowest sensor value between 00:00 and 06:00 in the night after the workout."
+    },
+    "nextDay": {
+      "title": "Time in your target range",
+      "what": "TIR stands for Time in Range. The percentage shows how often your glucose was within your chosen limits on the calendar day after your workout ended.",
+      "read": "If a workout ends on Tuesday, all of Wednesday counts, from midnight to midnight. Workouts ending on the same day share the same percentage. This does not tell you what effect an individual workout had.",
+      "calc": "GlidePath divides the number of 15-minute readings within your limits by the number available. Both limits are inclusive. Missing readings are excluded.",
+      "limits": "A percentage is shown when at least 80% of the 15-minute intervals have a reading and no gap exceeds 45 minutes."
+    },
+    "before": {
+      "title": "Carbohydrates and insulin around a workout",
+      "what": "Carbs are carbohydrates, measured in grams. A bolus here is a recorded dose of rapid-acting insulin, in units (U). Long-acting insulin is excluded.",
+      "read": "The table covers the 3 hours before the start. The workout page also shows carbohydrates during the workout and in the first 2 hours afterwards. Adjusting the chart leaves these windows unchanged.",
+      "limits": "An incomplete entry is missing an amount or has only a partial amount. Estimated and incomplete totals are excluded from carbohydrate comparisons. An unknown bolus means the entry is missing or unclear. Only a recorded zero appears as zero."
+    },
+    "quality": {
+      "title": "Data",
+      "what": "How complete the glucose data around the session is: complete, partial or insufficient."
+    },
+    "start": {
+      "title": "Start",
+      "what": "Your sensor glucose at the start: mean from 20 min before to 5 min after, with the course in the half hour before (falling, flat, rising)."
+    },
+    "below": {
+      "title": "Below limit",
+      "what": "Number of sensor values below your lower limit from the start to 4 hours after the end."
+    },
+    "teaser": {
+      "title": "Sport & glucose",
+      "what": "The strongest statements about what workouts did to your glucose in this period, with their label. The full analysis is under Sport & glucose."
+    },
+    "latest": {
+      "title": "Latest workout",
+      "what": "Your most recent session with glucose: the course relative to the start (the line marks the start), and how it compares with earlier sessions of the same kind."
+    },
+    "fall": {
+      "title": "Fastest fall",
+      "what": "How fast your sensor value fell at its steepest: the largest drop over 30 minutes between the start and 2 hours after the end, expressed per hour.",
+      "read": "A fast fall means your blood glucose was probably already lower than the sensor showed.",
+      "limits": "Descriptive, not a forecast. Based on 15-minute values, so shorter bursts are not visible."
+    }
+  },
+  "detail": {
+    "title": "This session in figures",
+    "partOf": "Part of session: {label}.",
+    "none": "No session analysis for this workout (no glucose around the start).",
+    "more": "All sessions and patterns",
+    "startTrend": "Start",
+    "trend": {
+      "down": "falling",
+      "up": "rising",
+      "flat": "flat"
+    }
+  },
+  "notYet": "Not yet possible to say ({n})",
+  "teaser": {
+    "title": "Sport & glucose",
+    "open": "Open analysis",
+    "sub": "{sessions} sessions in this period, {withGlucose} used for comparisons.",
+    "tooFew": "Not enough sessions with glucose for a statement yet. Every workout with your sensor on counts."
+  },
+  "latest": {
+    "title": "Latest workout with glucose",
+    "noCompare": "Not enough earlier sessions of this kind to compare with yet.",
+    "compare": "In earlier {label} sessions your lowest point was usually {usual} from the start (median, n={n}). A single session can differ a lot from that."
+  },
+  "perHour": "{v} {unit}/h",
+  "filter": {
+    "showAll": "Show all {n} sessions",
+    "onlyGlucose": "Included in comparisons ({n})"
+  }
+}

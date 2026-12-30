@@ -1,0 +1,197 @@
+{
+  "intro": "How good are the nutritional values you count with? See what looks wrong and approve improvements here.",
+  "check": "Check now",
+  "checking": "Checking…",
+  "checked": {
+    "one": "Check done. {count} new finding needs attention.",
+    "other": "Check done. {count} new findings need attention."
+  },
+  "notice": {
+    "one": "The check found {count} new finding that needs attention.",
+    "other": "The check found {count} new findings that need attention."
+  },
+  "noticeBatch": "See the proposals",
+  "of": "{value} of {total}",
+  "tile": {
+    "score": "Data quality",
+    "scoreAll": "{score} for all products",
+    "products": "Products",
+    "inUse": {
+      "one": "{count} in use",
+      "other": "{count} in use"
+    },
+    "verified": "With a source",
+    "verifiedSub": "NEVO or label",
+    "nevo": "Linked to NEVO",
+    "label": "From the label",
+    "withoutCarbs": "Without carbs",
+    "missing": "Nutrients missing",
+    "duplicates": "Possible duplicates",
+    "recipes": "Recipes",
+    "recipesSub": "{incomplete} incomplete, {totals} without totals"
+  },
+  "scoreNote": "Data quality counts how complete the values are, where they come from and whether anything looks wrong. A good label counts as much as NEVO.",
+  "lastAudit": "Last check: {when}.",
+  "noAudit": "No check has been done yet.",
+  "autoOn": "Glidepath checks what changed every day and everything every week.",
+  "autoOff": "The automatic check is off.",
+  "findings": "Findings",
+  "findingsNote": "Choose what you want to improve and put it in one list. There you see every change before you approve anything.",
+  "filter": {
+    "all": "All",
+    "q": "Search",
+    "severity": "Severity",
+    "rule": "What",
+    "type": "Kind",
+    "confidence": "Confidence",
+    "impact": "Use"
+  },
+  "severity": {
+    "error": "Probably wrong",
+    "check": "Have a look",
+    "info": "Could be better"
+  },
+  "type": {
+    "product": "Products",
+    "recipe": "Recipes",
+    "meal": "Logged meals"
+  },
+  "confidence": {
+    "high": "Certain",
+    "medium": "Fairly certain",
+    "low": "Uncertain"
+  },
+  "impact": {
+    "used": "In use",
+    "many": "5 times or more"
+  },
+  "rule": {
+    "duplicate": "Duplicate",
+    "missing_carbs": "Carbs unknown",
+    "nevo_suggestion": "Fits NEVO",
+    "nevo_edited": "Differs from its link",
+    "nevo_outdated": "Old NEVO version",
+    "raw_cooked": "Raw or cooked",
+    "per_serving": "Per serving, not per 100 g",
+    "kj_as_kcal": "kJ as kcal",
+    "energy_mismatch": "Energy does not fit",
+    "impossible_values": "Impossible values",
+    "source_difference": "Sources differ",
+    "branded_generic": "Brand with average value",
+    "portion_weight": "Portion weight",
+    "duplicate_exact": "Certain duplicate",
+    "duplicate_possible": "Possible duplicate",
+    "no_source": "Without a source",
+    "label_missing": "Label missing",
+    "missing_nutrients": "Nutrients missing",
+    "recipe_empty": "Empty recipe",
+    "recipe_missing_carbs": "Recipe incomplete",
+    "recipe_ingredient_missing": "Ingredient forgotten",
+    "recipe_portion_weight": "Portion too heavy",
+    "recipe_yield": "Weight of the dish",
+    "recipe_low_carb": "Low carb",
+    "recipe_differs_from_meals": "Differs from logged meals",
+    "meal_missing_carbs": "Meal incomplete",
+    "meal_weight": "Meal too heavy",
+    "meal_outdated_value": "Counts with an old value"
+  },
+  "now": "Now",
+  "proposal": "Proposal",
+  "inRecipes": {
+    "one": "in {count} recipe",
+    "other": "in {count} recipes"
+  },
+  "inMeals": {
+    "one": "in {count} logged meal",
+    "other": "in {count} logged meals"
+  },
+  "byHand": "This needs your choice. Open the item to change it.",
+  "evidence": "What this is based on",
+  "dismiss": "Never mind",
+  "bringBack": "Show again",
+  "showDismissed": {
+    "one": "Show what you set aside ({count})",
+    "other": "Show what you set aside ({count})"
+  },
+  "found": {
+    "one": "{count} finding",
+    "other": "{count} findings"
+  },
+  "none": "Nothing found with this choice.",
+  "more": "Show more ({count})",
+  "select": "Choose {name}",
+  "selectHigh": "Choose all certain ({count})",
+  "selectAll": "Choose all ({count})",
+  "selectNone": "Choose none",
+  "batch": {
+    "make": "Make a list ({count})",
+    "title": "Name of the list",
+    "titleHint": "Can stay empty",
+    "defaultTitle": "Improvements of {date}",
+    "waiting": "Waiting for you",
+    "history": "Earlier lists",
+    "open": {
+      "one": "{count} open",
+      "other": "{count} open"
+    },
+    "accepted": {
+      "one": "{count} applied",
+      "other": "{count} applied"
+    },
+    "rejected": {
+      "one": "{count} rejected",
+      "other": "{count} rejected"
+    },
+    "undone": {
+      "one": "{count} undone",
+      "other": "{count} undone"
+    },
+    "intro": "Nothing changes until you press apply here. Every change can be undone afterwards.",
+    "nevoDose": "The dose helper gives no result for meals with a product that follows NEVO.",
+    "skipped": {
+      "one": "{count} finding is not in this list:",
+      "other": "{count} findings are not in this list:"
+    }
+  },
+  "status": {
+    "pending": "Open",
+    "outdated": "Outdated",
+    "failed": "Failed",
+    "accepted": "Applied",
+    "rejected": "Rejected",
+    "undone": "Undone"
+  },
+  "apply": "Apply ({count})",
+  "reject": "Reject ({count})",
+  "undoAll": "Undo all ({count})",
+  "undoSure": "Are you sure? Tap again",
+  "undoOne": "Undo",
+  "discardOne": "Remove",
+  "outdatedNote": "This changed in the meantime, so the proposal no longer fits. Remove it. A new check looks at it again.",
+  "result": {
+    "apply": {
+      "one": "{count} change applied.",
+      "other": "{count} changes applied."
+    },
+    "reject": {
+      "one": "{count} proposal rejected.",
+      "other": "{count} proposals rejected."
+    },
+    "undo": {
+      "one": "{count} change undone.",
+      "other": "{count} changes undone."
+    },
+    "skipped": {
+      "one": "{count} was already handled.",
+      "other": "{count} were already handled."
+    },
+    "failed": {
+      "one": "{count} failed:",
+      "other": "{count} failed:"
+    },
+    "unknown": "Something went wrong ({error}). This is how the list stands now."
+  },
+  "help": {
+    "intro": "Glidepath compares your products, recipes and logged meals with NEVO and with each other. A missing value counts as unknown, never as zero.\n\nA label comes before NEVO, because NEVO holds averages. Your old meals only change when you approve that per meal. The earlier version is kept."
+  }
+}

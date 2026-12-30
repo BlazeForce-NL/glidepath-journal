@@ -1,0 +1,531 @@
+{
+  "help": {
+    "glucose": {
+      "title": "Glucose",
+      "what": "Je tijd in bereik, gemiddelde en tijd onder je ondergrens over volledig gemeten dagen.",
+      "calc": "28 dagen tegen de 28 dagen ervoor. Een dag telt met minstens 80% van de kwartieren en geen gat langer dan 45 minuten. Vanaf 5 dagen tonen we een getal.",
+      "limits": "Ziektedagen tellen niet mee. Een verschil zegt niets over de oorzaak."
+    },
+    "heart": {
+      "title": "Hart en vaten",
+      "what": "Het gemiddelde van je bloeddrukmetingen en je laatste LDL-cholesterol.",
+      "read": "Kijk naar het gemiddelde van meerdere metingen, niet naar één losse waarde.",
+      "limits": "Glidepath beoordeelt deze waarden niet. Bespreek ze met je zorgteam."
+    },
+    "fitness": {
+      "title": "Conditie",
+      "what": "Je trainingsminuten per week en het deel in de hoogste hartslagzones.",
+      "calc": "Gemiddelde over vier weken. Het zware deel is de tijd in zone 4 en 5, vanaf drie trainingen met genoeg hartslaggegevens.",
+      "source": "Voor volwassenen geldt als algemene richtlijn minstens 150 minuten matig intensief bewegen per week."
+    },
+    "strength": {
+      "title": "Kracht",
+      "what": "Het aantal dagen per week met krachttraining en de sets die je vastlegt.",
+      "calc": "Dagen met een kracht- of CrossFit-training van je horloge of met zelf vastgelegde sets. Eén dag telt één keer.",
+      "source": "Als algemene richtlijn geldt spierversterkend bewegen op minstens twee dagen per week."
+    },
+    "body": {
+      "title": "Gewicht en taille",
+      "what": "Je recente gewicht tegen het begin van de periode, en je laatste twee taillematen.",
+      "calc": "De middelste waarde van de laatste zeven dagen tegen de eerste zeven dagen van de periode."
+    },
+    "sleep": {
+      "title": "Slaap",
+      "what": "Je gebruikelijke slaapduur en hoeveel je bedtijd wisselt.",
+      "calc": "De middelste nacht van de periode. Wisseling is de middelste afstand tot je gebruikelijke bedtijd, vanaf vijf nachten. Dutjes tellen niet mee."
+    },
+    "checks": {
+      "title": "Controles",
+      "what": "Wanneer je voor het laatst bent gecontroleerd en wanneer de volgende keer is afgesproken.",
+      "watch": "Glidepath stelt zelf geen termijn voor. Vraag je zorgteam wanneer een controle weer nodig is."
+    },
+    "hba1c": {
+      "title": "HbA1c",
+      "what": "Een laboratoriumwaarde die je gemiddelde glucose over ongeveer 8 tot 12 weken weergeeft.",
+      "limits": "Kan afwijken van de geschatte GMI van je sensor. Bespreek een groot verschil."
+    },
+    "ldl": {
+      "title": "LDL-cholesterol",
+      "what": "Cholesterol dat meetelt voor de gezondheid van je bloedvaten. Welke streefwaarde bij je past, bepaalt je arts."
+    },
+    "nonHdl": {
+      "title": "Non-HDL-cholesterol",
+      "what": "Je totale cholesterol min het HDL-cholesterol."
+    },
+    "egfr": {
+      "title": "eGFR",
+      "what": "Een schatting van hoe goed je nieren filteren, op basis van bloedonderzoek."
+    },
+    "acr": {
+      "title": "Albumine-creatinineratio",
+      "what": "Laat zien of er eiwit in je urine zit. Dit hoort bij de controle van je nieren."
+    },
+    "b12": {
+      "title": "Vitamine B12",
+      "what": "Je vitamine B12 in het bloed. Vraag je arts of controle bij jouw medicatie zinvol is."
+    },
+    "trial": {
+      "title": "Proef met jezelf",
+      "what": "Je doet hetzelfde op twee manieren, elk minstens vijf keer, en vergelijkt je glucose.",
+      "read": "Volg de volgorde die Glidepath aangeeft. Zo komen goede en slechte dagen bij beide varianten terecht.",
+      "calc": "De maat is de stijging: de hoogste waarde binnen vier uur min de waarde vlak voor het eten. We vergelijken de middelste stijging per variant met een 90%-marge uit 2.000 herhaalde trekkingen.",
+      "limits": "Een keer telt niet bij ander eten binnen vier uur, snelwerkende insuline, ziekte, onverwachte beweging, een andere dosis langwerkende insuline of ontbrekende metingen. Vijf keer is weinig, dus een uitkomst blijft een aanwijzing voor jou alleen."
+    },
+    "cards": {
+      "title": "Jouw maaltijden op volgorde",
+      "what": "Je opgeslagen maaltijden, van de kleinste naar de grootste middelste stijging in vier uur.",
+      "read": "Bij ‘Hoe het viel’ staat bovenaan wat jij goed vond vallen. Dat staat los van je glucose. Maaltijden die je samen telt, delen één regel.",
+      "limits": "Vanaf drie bruikbare keren. Portie, tijdstip en activiteit kunnen verschillen. Een lage stijging maakt een maaltijd niet vanzelf gezonder. Een klacht na het eten kan ook een andere oorzaak hebben. Komt een klacht steeds terug, bespreek het dan met je zorgteam."
+    }
+  },
+  "compass": {
+    "thisWeek": "Deze week",
+    "makeGoal": "Maak er mijn doel van",
+    "open": "Openen",
+    "alternatives": "Iets anders kiezen",
+    "pausedTitle": "Eerst beter worden",
+    "paused": "Je hebt ziekte vastgelegd. Deze week geen doel. Volg je afspraken voor ziektedagen en neem bij twijfel contact op met je zorgteam.",
+    "running": "Je lopende doel tot en met {date}.",
+    "goalOpen": "Bijhouden bij Coach",
+    "injured": "Je hebt een open blessure, dus we stellen geen extra training voor.",
+    "noTreatment": "Een gewoonte of meting, geen behandeladvies. Verander insuline en medicatie alleen met je zorgteam.",
+    "goalTitle": "Doel",
+    "goalPlan": "Wanneer en hoe",
+    "goalFallback": "Als het niet lukt",
+    "fallbackHint": "Bijvoorbeeld een kortere versie",
+    "goalLength": "Hoe lang",
+    "weeks": {
+      "one": "{count} week",
+      "other": "{count} weken"
+    },
+    "goalFailed": "Opslaan mislukt. Controleer je invoer en probeer het opnieuw.",
+    "target": {
+      "habit": "{value} keer per week, je vinkt het af bij Coach.",
+      "minutes": "{value} trainingsminuten per week, gemeten door je horloge."
+    },
+    "illness": {
+      "one": "{count} ziektedag telt niet mee in de vergelijking.",
+      "other": "{count} ziektedagen tellen niet mee in de vergelijking."
+    },
+    "method": "Elk onderdeel vergelijkt de laatste {days} dagen met de {days} dagen ervoor. Zekerheid gaat over het aantal metingen, niet over hoe goed een waarde is.",
+    "previous": "eerder {value}",
+    "noPrevious": "nog geen vergelijking",
+    "fresh": {
+      "one": "Laatste gegevens: gisteren",
+      "other": "Laatste gegevens: {date}, {count} dagen geleden"
+    },
+    "availableThrough": "Gegevens t/m {date}",
+    "includedThrough": "Meegeteld t/m {date}",
+    "noEligible": "Geen bruikbare dag in deze periode",
+    "whyExcluded": "Waarom telt niet alles mee?",
+    "excluded": {
+      "illness": "Ziekte geregistreerd",
+      "missing": "Geen metingen",
+      "open_day": "Deze dag loopt nog",
+      "coverage": "Minder dan 80% meetdekking of een onderbreking langer dan 45 minuten"
+    },
+    "freshToday": "Laatste gegevens: vandaag",
+    "details": "Bekijk details",
+    "never": {
+      "glucose": "Nog geen volledig gemeten dag.",
+      "heart": "Nog geen bloeddruk of LDL in deze periode.",
+      "fitness": "Geen trainingen in deze periode.",
+      "strength": "Nog geen krachttraining vastgelegd.",
+      "body": "Nog geen gewicht of taille in deze periode.",
+      "sleep": "Nog geen slaapgegevens in deze periode."
+    },
+    "certainty": {
+      "good": "genoeg gegevens",
+      "limited": "eerste indruk",
+      "few": "te weinig",
+      "none": "ontbreekt"
+    },
+    "domain": {
+      "glucose": "Glucose",
+      "heart": "Hart en vaten",
+      "fitness": "Conditie",
+      "strength": "Kracht",
+      "body": "Gewicht en taille",
+      "sleep": "Slaap"
+    },
+    "metric": {
+      "tir": "Tijd in bereik",
+      "mean": "Gemiddelde",
+      "low": "Onder je ondergrens",
+      "pressure": "Bloeddruk gemiddeld",
+      "ldl": "LDL, laatste",
+      "minutes": "Training per week",
+      "hard": "Deel zwaar",
+      "days": "Dagen per week",
+      "sets": "Sets per week",
+      "weight": "Gewicht",
+      "waist": "Taille",
+      "hours": "Slaap per nacht",
+      "bedtime": "Wisseling bedtijd"
+    },
+    "unit": {
+      "minutes": "{value} min",
+      "days": "{value}×",
+      "hours": "{value} uur",
+      "spread": "±{value} min"
+    },
+    "action": {
+      "checkup": {
+        "title": "Plan je controle",
+        "why": {
+          "one": "Bij {count} controle is de afgesproken datum voorbij.",
+          "other": "Bij {count} controles is de afgesproken datum voorbij."
+        },
+        "plan": "Bellen voor een afspraak"
+      },
+      "bloodPressure": {
+        "title": "Meet 3 keer je bloeddruk",
+        "why": "De afgelopen {days} dagen is geen bloeddruk vastgelegd. Zonder metingen blijft dit onderdeel leeg.",
+        "plan": "Rustig zitten, vijf minuten wachten, dan meten en vastleggen"
+      },
+      "sleep": {
+        "title": "Ga vier avonden een half uur eerder naar bed",
+        "why": "Je slaapt meestal {hours} uur, over {nights} nachten. Voor volwassenen is zeven uur of meer het algemene advies.",
+        "plan": "Telefoon weg en lichten uit op een vaste tijd"
+      },
+      "strength": {
+        "title": "Doe deze week krachttraining",
+        "why": "Je zit nu gemiddeld op {days} dagen per week. De algemene richtlijn is twee.",
+        "plan": "Een korte sessie met oefeningen die je al kent"
+      },
+      "minutes": {
+        "title": "Beweeg deze week iets meer",
+        "why": "Je zit gemiddeld op {minutes} trainingsminuten per week. Een stap van ongeveer 15% is goed te doen.",
+        "plan": "Eén rustige training iets langer maken"
+      },
+      "easy": {
+        "title": "Doe twee trainingen echt rustig",
+        "why": "{share} van je trainingstijd zit in de zwaarste zones. Rustige uren helpen je conditie op te bouwen en te herstellen.",
+        "plan": "Een tempo waarbij je nog kunt praten"
+      },
+      "bedtime": {
+        "title": "Houd vijf avonden dezelfde bedtijd aan",
+        "why": "Je bedtijd wisselt meestal {minutes} minuten.",
+        "plan": "Een vaste tijd kiezen en een herinnering zetten"
+      },
+      "trial": {
+        "title": "Start een proef met je lunch",
+        "why": "Je hebt genoeg glucosegegevens om twee lunches eerlijk te vergelijken.",
+        "plan": "Twee lunches kiezen"
+      },
+      "waist": {
+        "title": "Meet één keer je taille",
+        "why": "Taille zegt iets anders dan gewicht en ontbreekt nog.",
+        "plan": "Meten ter hoogte van je navel"
+      },
+      "keep": {
+        "title": "Houd vast wat je doet",
+        "why": "Er springt deze week niets uit. Blijf vastleggen en kies zelf wat je belangrijk vindt.",
+        "plan": "Doorgaan zoals nu"
+      }
+    },
+    "allDomains": "Alle zes onderdelen van je gezondheid, laatste {days} dagen"
+  },
+  "quick": {
+    "medication": "Medicatie vandaag",
+    "taken": "Genomen",
+    "skip": "Overgeslagen",
+    "takenLabel": "{name} genomen",
+    "skippedLabel": "{name} overgeslagen",
+    "confirmed": "{name}: genomen vastgelegd",
+    "skipped": "{name}: overgeslagen vastgelegd",
+    "today": {
+      "confirmed": "Vandaag al als genomen vastgelegd",
+      "skipped": "Vandaag als overgeslagen vastgelegd"
+    },
+    "notToday": "Vandaag nog niets vastgelegd",
+    "failed": "Opslaan mislukt. Probeer het opnieuw.",
+    "strength": "Kracht herhalen",
+    "set": "{sets} × {reps} · {kg} kg",
+    "doneToday": "vandaag gedaan",
+    "noStrength": "Leg je eerste oefening vast bij Coach. Daarna herhaal je hem hier in twee tikken.",
+    "newExercise": "Nieuwe oefening",
+    "sets": "Sets",
+    "reps": "Herhalingen",
+    "kg": "Kilo",
+    "saveSet": "Vastleggen voor vandaag"
+  },
+  "care": {
+    "kicker": "Zorg",
+    "intro": "Je labwaarden, controles en vragen voor je zorgteam bij elkaar.",
+    "test": {
+      "hba1c": "HbA1c",
+      "ldl": "LDL-cholesterol",
+      "nonHdl": "Non-HDL-cholesterol",
+      "egfr": "Nierfunctie (eGFR)",
+      "acr": "Eiwit in urine (ACR)",
+      "b12": "Vitamine B12"
+    },
+    "check": {
+      "bloodUrine": "Bloed en urine",
+      "eyes": "Ogen",
+      "feet": "Voeten",
+      "review": "Gesprek met je zorgteam"
+    },
+    "state": {
+      "unknown": "onbekend",
+      "ask": "vraag wanneer",
+      "overdue": "datum voorbij",
+      "soon": "binnenkort",
+      "planned": "gepland"
+    },
+    "checks": "Controles",
+    "record": "Vastleggen",
+    "lastOn": "Laatst op {date}",
+    "nextOn": "volgende {date}",
+    "neverChecked": "Nog niet vastgelegd",
+    "lastDate": "Laatste controle",
+    "nextDate": "Volgende afspraak of controle (optioneel)",
+    "nextHelp": "Vul alleen een datum in die je hebt afgesproken.",
+    "addLab": "Waarde toevoegen",
+    "editLab": "Waarde verbeteren",
+    "which": "Bepaling",
+    "value": "Waarde",
+    "date": "Datum van afname",
+    "note": "Opmerking (optioneel)",
+    "remove": "Verwijderen",
+    "confirmRemove": "Dit gegeven uit het overzicht halen? Het origineel blijft in je export staan.",
+    "noResult": "Nog geen waarde",
+    "before": "eerder {value}",
+    "history": {
+      "one": "{count} meting",
+      "other": "{count} metingen"
+    },
+    "corrected": "verbeterd",
+    "chart": "Verloop van {test}",
+    "noTarget": "Geen streefwaarde vastgelegd",
+    "atMost": "Afgesproken: hoogstens {value}",
+    "atLeast": "Afgesproken: minstens {value}",
+    "atMostLabel": "Hoogstens",
+    "atLeastLabel": "Minstens",
+    "setTarget": "Streefwaarde",
+    "targetTitle": "Streefwaarde {test}",
+    "targetHelp": "Vul alleen in wat je met je arts of verpleegkundige hebt afgesproken. Glidepath stelt zelf geen streefwaarde voor.",
+    "withWhom": "Bijvoorbeeld: afgesproken met huisarts",
+    "agreedOn": "Afgesproken op",
+    "within": "binnen afspraak",
+    "outside": "buiten afspraak",
+    "questions": "Vragen voor je volgende afspraak",
+    "question": "Nieuwe vraag",
+    "questionHint": "Schrijf een vraag op zodra je hem bedenkt",
+    "add": "Toevoegen",
+    "answered": "Beantwoord",
+    "failed": "Opslaan mislukt. Probeer het opnieuw.",
+    "disclaimer": "Glidepath beoordeelt je labwaarden niet en vergelijkt alleen met wat jij als afspraak hebt ingevuld.",
+    "empty": {
+      "one": "Nog {count} bepaling zonder waarde",
+      "other": "Nog {count} bepalingen zonder waarde"
+    }
+  },
+  "trial": {
+    "kicker": "Ontdekken",
+    "intro": "Vergelijk twee manieren van eten of bewegen op je eigen glucose.",
+    "startTitle": "Nieuwe proef",
+    "startHelp": "Kies een voorbeeld en pas het aan. Verander alleen dit ene ding en houd de rest zo gelijk mogelijk.",
+    "question": "Wat wil je weten?",
+    "howOften": "Hoe vaak per variant",
+    "times": "{count} keer",
+    "start": "Proef starten",
+    "template": {
+      "lunch": {
+        "name": "Twee lunches",
+        "title": "Welke lunch geeft een kleinere stijging?",
+        "a": "Mijn gewone lunch",
+        "b": "Lunch met meer eiwit en vezels"
+      },
+      "order": {
+        "name": "Volgorde van eten",
+        "title": "Maakt de volgorde van eten uit?",
+        "a": "Alles door elkaar",
+        "b": "Eerst groente en eiwit, daarna koolhydraten"
+      },
+      "walk": {
+        "name": "Wandelen na eten",
+        "title": "Helpt een korte wandeling na de lunch?",
+        "a": "Na de lunch blijven zitten",
+        "b": "Binnen 30 minuten 15 minuten wandelen"
+      }
+    },
+    "walkSafety": "Wandelen kan je glucose laten dalen, zeker als je insuline gebruikt. Volg je eigen afspraken over lage glucose en stop bij klachten.",
+    "lows": {
+      "one": "Bij {count} keer kwam je glucose onder je ondergrens. Bespreek dit met je zorgteam voordat je doorgaat.",
+      "other": "Bij {count} keer kwam je glucose onder je ondergrens. Bespreek dit met je zorgteam voordat je doorgaat."
+    },
+    "running": "Lopende proef",
+    "next": "Volgende keer:",
+    "enough": "Je hebt genoeg keren. Bekijk de uitkomst en rond de proef af.",
+    "count": "{n} van {total}",
+    "spread": "van {low} tot {high}, start rond {start}",
+    "collecting": "Nog geen uitkomst. Die komt pas als beide varianten vaak genoeg zijn gedaan, zodat toeval je niet op het verkeerde been zet.",
+    "unclear": "Geen duidelijk verschil gevonden. De marge loopt van {low} tot {high} {unit}.",
+    "clear": "Bij jou gaf ‘{name}’ een ongeveer {value} {unit} kleinere stijging. Verschil B min A, marge {low} tot {high}. Een aanwijzing, geen bewijs.",
+    "link": "Maaltijd koppelen",
+    "meal": "Maaltijd",
+    "done": "Zo heb ik het gedaan",
+    "linkButton": "Koppelen",
+    "noMeals": "Nog geen maaltijd sinds de start.",
+    "logMeal": "Maaltijd loggen",
+    "unnamed": "Maaltijd zonder naam",
+    "runs": {
+      "one": "{count} keer gekoppeld",
+      "other": "{count} keer gekoppeld"
+    },
+    "counted": "telt mee",
+    "noWalk": "geen beweging geregistreerd",
+    "swapped": "andere variant dan gepland",
+    "keepRun": "Meetellen",
+    "exclude": "Reden om niet mee te tellen",
+    "unlink": "Loskoppelen",
+    "reason": {
+      "pending": "vier uur nog niet voorbij",
+      "later_food": "ander eten binnen vier uur",
+      "prior_meal": "kort na een andere maaltijd",
+      "missing_glucose": "te weinig glucosemetingen",
+      "rapid_insulin": "snelwerkende insuline",
+      "illness": "ziek",
+      "basal_change": "andere dosis langwerkende insuline",
+      "activity": "beweging in de vier uur",
+      "unavailable": "maaltijd niet gevonden",
+      "manual_other_portion": "andere portie",
+      "manual_extra_food": "iets extra's gegeten",
+      "manual_ill": "niet fit",
+      "manual_stress": "veel stress",
+      "manual_sensor": "sensor klopte niet",
+      "manual_other": "andere reden"
+    },
+    "close": "Proef afronden",
+    "early": "Er zijn nog niet genoeg keren. Je kunt stoppen, maar er komt dan geen uitkomst.",
+    "closeNote": "Wat neem je mee? (optioneel)",
+    "confirmClose": "Proef afronden? Daarna ligt de uitkomst vast.",
+    "choose": {
+      "a": "Verder met A",
+      "b": "Verder met B",
+      "none": "Geen keuze"
+    },
+    "decision": {
+      "a": "verder met A",
+      "b": "verder met B",
+      "none": "geen keuze"
+    },
+    "finished": "Afgeronde proeven",
+    "failed": "Opslaan mislukt. Probeer het opnieuw.",
+    "cards": "Jouw maaltijden op volgorde",
+    "cardsHelp": "De middelste stijging in vier uur, van klein naar groot. Kies er twee om ze eerlijk te vergelijken.",
+    "cardDetail": "{count} keer, van {low} tot {high}, piek na {peak} min",
+    "compare": "Vergelijken",
+    "noCards": "Nog geen maaltijd met drie bruikbare keren. Log vaker met je opgeslagen maaltijden.",
+    "few": {
+      "one": "{count} maaltijd met te weinig gegevens",
+      "other": "{count} maaltijden met te weinig gegevens"
+    },
+    "sortGlucose": "Glucose",
+    "sortTolerance": "Hoe het viel",
+    "sortLabel": "Volgorde",
+    "toleranceHelp": "Op hoe jij zei dat het viel, los van je glucose. Weinig beoordelingen tellen minder zwaar.",
+    "noRatings": "Nog geen beoordelingen. Na een maaltijd vraagt Vandaag hoe het viel. In je Logboek kan het ook.",
+    "rated": "{good} goed, {ok} gaat wel, {bad} niet goed",
+    "carbsRange": "let op: van {low} tot {high} g koolhydraten",
+    "together": "Telt samen: {names}",
+    "group": "Maaltijden samen tellen",
+    "groupHelp": "Log je bijna hetzelfde onder verschillende namen? Tel ze samen, dan kom je sneller aan drie bruikbare keren. Je recepten blijven los bestaan.",
+    "suggest": "Lijken op elkaar",
+    "yes": "Samen tellen",
+    "no": "Niet samen",
+    "choose": "Zelf kiezen",
+    "groupName": "Naam van de groep",
+    "groupNeed": "Kies minstens twee maaltijden.",
+    "leave": "{name} eruit halen",
+    "carbs": "{grams} g KH",
+    "usable": "{n} van {times} bruikbaar",
+    "disclaimer": "Proeven gaan alleen over eten en bewegen. Verander niets aan insuline of medicatie voor een proef, en negeer nooit een alarm van je sensor."
+  },
+  "brief": {
+    "open": "Consult op één pagina",
+    "kicker": "Consult",
+    "title": "Jouw afspraak op één pagina",
+    "intro": "Gemaakt op {date}. Cijfers over de afgelopen {days} dagen.",
+    "edit": "Aanpassen",
+    "full": "Volledig rapport",
+    "questions": "Mijn vragen",
+    "noQuestions": "Geen vragen genoteerd.",
+    "labs": "Labwaarden",
+    "checks": "Controles",
+    "medication": "Medicatie, zelf vastgelegd",
+    "medicationNote": "Alleen wat de afgelopen 90 dagen in de app is vastgelegd. Insuline staat in het volledige rapport.",
+    "lastLogged": "laatst op {date}",
+    "trials": "Afgeronde vergelijkingen",
+    "none": "Niets vastgelegd.",
+    "footer": "Zelf verzamelde gegevens uit Glidepath, geen medisch dossier."
+  },
+  "speak": {
+    "title": "Vertel het",
+    "label": "Wat heb je gegeten, gedaan of gemeten?",
+    "placeholder": "Bijvoorbeeld: lunch, bagel zalm, twintig minuten gewandeld",
+    "hint": "Tik op de microfoon van je toetsenbord om te dicteren. Glidepath maakt zelf geen opname. Je controleert alles voordat het wordt bewaard.",
+    "make": "Maak voorstel",
+    "again": "Opnieuw voorstellen",
+    "nothing": "Hier kon ik niets uithalen. Probeer het korter, met komma’s ertussen.",
+    "save": {
+      "one": "Eén moment bewaren",
+      "other": "{count} momenten bewaren"
+    },
+    "saved": {
+      "one": "Eén moment bewaard",
+      "other": "{count} momenten bewaard"
+    },
+    "type": {
+      "meal": "Eten",
+      "exercise": "Beweging",
+      "weight": "Gewicht",
+      "blood_pressure": "Bloeddruk",
+      "feeling": "Gevoel",
+      "note": "Notitie",
+      "insulin": "Insuline",
+      "medication": "Medicatie"
+    },
+    "ownForm": "Dit neem ik niet over uit tekst of spraak, want een verkeerd verstaan getal is riskant. Na het bewaren opent het eigen formulier.",
+    "estimateNext": "Niet gevonden bij je maaltijden. Na het bewaren schat je de koolhydraten in de volgende stap.",
+    "watch": "Staat deze training al op je horloge? Vink hem dan uit.",
+    "food": "Wat je at",
+    "portion": "Porties",
+    "sport": "Activiteit",
+    "minutes": "Minuten",
+    "startTime": "Starttijd",
+    "kg": "Gewicht (kg)",
+    "systolic": "Bovendruk",
+    "diastolic": "Onderdruk",
+    "score": "Gevoel (1 tot 5)",
+    "energy": "Energie (1 tot 5)",
+    "note": "Notitie",
+    "range": "Vul een getal in van {min} tot {max}.",
+    "future": "Dit tijdstip ligt in de toekomst. Pas de tijd aan.",
+    "sports": {
+      "walking": "Wandelen",
+      "running": "Hardlopen",
+      "cycling": "Fietsen",
+      "strength": "Krachttraining",
+      "crossfit": "CrossFit",
+      "swimming": "Zwemmen",
+      "other": "Sport"
+    },
+    "next": "Verder"
+  },
+  "usage": {
+    "title": "Welke schermen je gebruikt",
+    "hint": "Telt per dag hoe vaak je een scherm opent. Alleen op je eigen server, zonder tijdstip of inhoud, en na 180 dagen gewist. Zo zie je wat weg kan.",
+    "enabled": "Bijhouden welke schermen ik open",
+    "screen": "Scherm",
+    "days": "Dagen",
+    "opens": "Geopend",
+    "last": "Laatst",
+    "empty": "Nog niets geteld in de afgelopen 28 dagen.",
+    "unused": "Niet geopend in 28 dagen:",
+    "since": "Geteld sinds {date}. De tabel gaat over de laatste 28 dagen.",
+    "clear": "Telling wissen"
+  }
+}

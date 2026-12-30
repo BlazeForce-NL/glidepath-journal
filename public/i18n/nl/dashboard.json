@@ -1,0 +1,531 @@
+{
+  "partialCount": "· onvolledige recepten {amount}",
+  "proposedCount": "· onbevestigde voorstellen {amount}",
+  "observations": "Alleen meetgegevens. Beoordeling vanaf één afgesloten dag en 70% dekking.",
+  "kicker": "Glucose",
+  "toolbar": {
+    "lastDay": "Laatste meetdag"
+  },
+  "source": {
+    "sensor": {
+      "one": "Libre-sensor, {n} meting. Data t/m {until}.",
+      "other": "Libre-sensor, {n} metingen. Data t/m {until}."
+    },
+    "logbook": {
+      "one": "Geen sensordata: berekend uit {n} meting in je logboek.",
+      "other": "Geen sensordata: berekend uit {n} metingen in je logboek."
+    },
+    "none": "Geen glucosedata in deze periode."
+  },
+  "tile": {
+    "coverage": "Sensordekking",
+    "coverageSub": "{measured} van {elapsed} kwartieren gemeten",
+    "periodOpen": " · periode loopt nog",
+    "conflicts": " · {n} tegenstrijdig",
+    "noSensor": "geen sensordata",
+    "sensorOnly": "alleen met sensordata",
+    "mean": "Gem. glucose",
+    "meanFinger": {
+      "one": "{n} vingerprik, geen sensor",
+      "other": "{n} vingerprikken, geen sensor"
+    },
+    "meanPrev": "vorige periode: {prev}",
+    "tir": "Tijd in bereik",
+    "tirSub": "doel > 70% · vorige: {prev}",
+    "tirTarget": "doel > 70%",
+    "notRepresentative": " · te weinig dekking voor oordeel",
+    "tbr": "Tijd onder bereik",
+    "tbrSub": "doel < 4% · < {veryLow} {unit}: {pct}",
+    "tar": "Tijd boven bereik",
+    "tarSub": "doel < 25% · > {veryHigh} {unit}: {pct}",
+    "cv": "Variatie (CV)",
+    "cvSub": "consensus ≤ 36% · SD {sd} {unit}",
+    "carbs": "Koolhydraten",
+    "carbsConfirmed": "{g} g bevestigd",
+    "carbsEstimated": " · {g} g geschat",
+    "carbsMissing": " · bij {n}× is de hoeveelheid KH onbekend",
+    "carbsNone": "log gram KH in Libre of logboek",
+    "insulin": "Insuline totaal",
+    "insulinSub": "snel {bolus} · basaal {basal} · gem./dag {perDay}",
+    "morning": "Ochtendwaarde",
+    "morningSub": {
+      "one": "{from}–{to}, vóór eten · {n} dag",
+      "other": "{from}–{to}, vóór eten · {n} dagen"
+    },
+    "titr": "Tijd in strak bereik",
+    "titrSub": "{low}–{high} {unit}",
+    "bigPeaks": "Flinke pieken",
+    "bigPeaksSub": {
+      "one": "van {assessed} beoordeelde ({n} eetmoment) · stijging ≥ {rise} {unit}",
+      "other": "van {assessed} beoordeelde ({n} eetmomenten) · stijging ≥ {rise} {unit}"
+    },
+    "exercise": "Beweging",
+    "exerciseEstimated": "Waarvan {minutes} min geschat voor lunchwandelingen"
+  },
+  "compare": {
+    "toggle": "Vergelijk met vorige periode",
+    "period": "Vorige periode: {from} – {to}",
+    "now": "nu",
+    "previous": "vorige",
+    "diff": "verschil {diff} {unit}",
+    "diffPoints": "verschil {diff} procentpunt",
+    "noData": "geen gegevens in de vorige periode",
+    "notComparable": "niet vergelijkbaar: andere bron of te weinig dekking"
+  },
+  "charts": "Grafieken",
+  "chart": {
+    "chart": "grafiek",
+    "dayMonth": "{day}-{month}",
+    "rightAxis": "{label} (rechteras)",
+    "targetRange": "doelbereik",
+    "targetRangeValues": "doelbereik {low}–{high} {unit}",
+    "tirBar": {
+      "title": "Tijd in bereik"
+    },
+    "tir": {
+      "veryHigh": "Zeer hoog",
+      "veryHighTarget": "< 5%",
+      "high": "Hoog",
+      "highTarget": "< 25% samen",
+      "inRange": "In bereik",
+      "inRangeTarget": "> 70%",
+      "low": "Laag",
+      "lowTarget": "< 4% samen",
+      "veryLow": "Zeer laag",
+      "veryLowTarget": "< 1%",
+      "rangeTarget": "{range} {unit} · doel {target}"
+    },
+    "profile": {
+      "title": "Glucoseprofiel per half uur (gemiddelde dag)",
+      "titleDay": "Glucoseverloop per half uur",
+      "aria": "Glucoseprofiel per half uur in {unit}",
+      "median": "mediaan",
+      "iqr": "25–75%",
+      "outer": "10–90%",
+      "tipMedian": "mediaan {median} · gem. {mean} {unit}",
+      "tipIqr": "25–75%: {lo}–{hi}",
+      "tipOuter": "10–90%: {lo}–{hi}",
+      "tipReadings": {
+        "one": "{n} meting",
+        "other": "{n} metingen"
+      },
+      "tipReadingsLow": {
+        "one": "{n} meting, {low} laag",
+        "other": "{n} metingen, {low} laag"
+      },
+      "tipNone": "geen metingen",
+      "mean": "gemiddelde",
+      "above": "spreiding boven {high}"
+    },
+    "perDay": {
+      "title": "Per dag: gemiddelde glucose en tijd in bereik",
+      "aria": "Gemiddelde glucose en tijd in bereik per dag",
+      "mean": "Gem. glucose ({unit})",
+      "tir": "Tijd in bereik"
+    },
+    "carbsInsulin": {
+      "title": "Per dag: koolhydraten en insuline",
+      "aria": "Koolhydraten en insuline per dag",
+      "carbs": "Koolhydraten",
+      "insulin": "Insuline"
+    },
+    "basalFasting": {
+      "title": "Basale insuline en ochtendwaarde",
+      "aria": "Basale insuline en ochtendwaarde per dag",
+      "basal": "Basaal",
+      "morning": "Ochtendwaarde ({unit})"
+    },
+    "mealCurves": {
+      "title": "Rond je maaltijden",
+      "lead": "De grootste stijging zie je na {part}: meestal {rise}.",
+      "intro": "Dunne lijn: één maaltijd. Dikke lijn: het midden van al die maaltijden. De getallen gaan van start naar hoogste punt, in {unit}.",
+      "count": "{n}×",
+      "few": "Te weinig maaltijden",
+      "none": "Geen maaltijden met genoeg metingen",
+      "food": "eten",
+      "hours": "{n}u",
+      "aria": "{part}, {n} maaltijden. Midden van start {start} naar hoogste punt {peak}.",
+      "ariaFew": "{part}, {n} maaltijden. Te weinig voor een middenlijn.",
+      "open": "Bekijk de maaltijden",
+      "parts": {
+        "breakfast": "het ontbijt",
+        "lunch": "de lunch",
+        "dinner": "het avondeten",
+        "snack": "tussendoor eten"
+      },
+      "note": "{assessed} van {total} eetmomenten tellen mee. Niet meegeteld: {overlapping} met ander eten ervoor of erna, {insufficient} met te weinig metingen."
+    }
+  },
+  "insights": {
+    "title": "Inzichten"
+  },
+  "topRises": {
+    "title": "Grootste stijgingen na eten",
+    "none": "Geen losse eetmomenten met sensordata in deze periode."
+  },
+  "events": {
+    "allKinds": "Alle momenten in deze periode",
+    "suggestion": "voorstel: {name}",
+    "excluded": "niet meegeteld: {reason}",
+    "col": {
+      "time": "Tijdstip",
+      "kind": "Soort",
+      "what": "Wat",
+      "start": "Start",
+      "startUnit": "Start ({unit})",
+      "peak": "Piek",
+      "peakUnit": "Piek ({unit})",
+      "rise": "Stijging",
+      "riseUnit": "Stijging ({unit})",
+      "drop": "Daling",
+      "dropUnit": "Daling ({unit})",
+      "assessment": "Beoordeling"
+    }
+  },
+  "status": {
+    "aria": "Actualiteit",
+    "sensor": "Sensor:",
+    "last": "laatste waarde {stamp} ({ago})",
+    "noSensor": "nog geen sensordata",
+    "period": "Deze periode:",
+    "measured": "{pct} gemeten",
+    "open": ", loopt nog",
+    "fingerOnly": "alleen vingerprikken",
+    "noGlucose": "geen glucosedata",
+    "stale": "De nieuwste sensorwaarde is {ago}. Tijd daarna telt als niet gemeten; nieuwe metingen komen via LibreLinkUp of een nieuwe LibreView-export."
+  },
+  "footer": "Doelwaarden: internationale consensus Time in Range (Battelino e.a., Diabetes Care 2019). GMI: Bergenstal e.a., Diabetes Care 2018. Hulpmiddel om patronen te zien, geen medisch advies.",
+  "help": {
+    "intro": "Je glucose, eten, insuline en beweging over een gekozen periode, in tegels en grafieken. Kies bovenaan één dag of de laatste 7, 28 of 90 dagen.",
+    "screen": {
+      "title": "Glucosecijfers",
+      "what": "Een overzicht van één periode: hoeveel tijd je glucose in bereik was, hoe hoog en laag, en wat er rond eten en sporten gebeurde.",
+      "read": "Begin bij de balk 'Actualiteit': die zegt hoe recent en hoe compleet de data is. Daarna de tegels, dan de inzichten en grafieken. Tik op een i-knop voor uitleg bij een tegel of grafiek.",
+      "watch": "Groen en rood krijg je alleen bij genoeg sensordata (minstens 70% gemeten). Bij weinig data zijn de getallen minder betrouwbaar. Je persoonlijke doelen spreek je af met je diabetesteam.",
+      "calc": "Periodes: één dag, of de laatste 7, 28 of 90 dagen tot en met de gekozen datum. De vorige periode is even lang en ligt direct ervoor. Bron: sensorwaarden (LibreView-historie per 15 minuten, aangevuld met LibreLinkUp in gaten). Zonder sensorwaarden in de periode rekent het dashboard met vingerprikken uit het logboek; dan worden geen tijd-in-bereikoordelen en geen GMI getoond.",
+      "limits": "Percentages zijn aandelen van metingen, gaten tellen niet mee. Oordelen (kleur, 'boven het doel') alleen bij minstens 70% sensordekking. Sensorglucose loopt enkele minuten achter op bloedglucose. Geen medisch hulpmiddel.",
+      "source": "Battelino T, et al. Clinical Targets for Continuous Glucose Monitoring Data Interpretation. Diabetes Care 2019;42:1593–1603 (doi 10.2337/dci19-0028). Bergenstal RM, et al. Glucose Management Indicator (GMI). Diabetes Care 2018;41:2275–2280 (doi 10.2337/dc18-1581)."
+    },
+    "status": {
+      "title": "Actualiteit",
+      "what": "Wanneer de laatste sensorwaarde binnenkwam en hoeveel van deze periode gemeten is.",
+      "read": "Is de laatste waarde lang geleden, dan ontbreken de uren daarna. Die tellen als niet gemeten.",
+      "watch": "Ouder dan 3 uur? Dan zie je een melding. Nieuwe waarden komen via LibreLinkUp of een nieuwe LibreView-export.",
+      "calc": "Laatste waarde = tijdstip van de nieuwste sensorwaarde in de database (alle bronnen). 'Gemeten' = sensordekking van de gekozen periode (zie Sensordekking). De melding verschijnt als de nieuwste waarde meer dan 3 uur oud is."
+    },
+    "coverage": {
+      "title": "Sensordekking",
+      "what": "Hoeveel van de tijd in deze periode je sensor een waarde gaf.",
+      "read": "100% is alles gemeten. Onder 70% zijn de andere getallen minder betrouwbaar; tegels krijgen dan geen groen of rood.",
+      "watch": "Een gat door een sensorwissel of een ontbrekende export verlaagt de dekking. 'Tegenstrijdig' betekent dat twee bronnen op hetzelfde moment iets anders zeggen.",
+      "calc": "Aantal verschillende kwartieren (15 min) met minstens één sensorwaarde, gedeeld door het aantal verstreken kwartieren van de periode. Toekomstige tijd telt niet mee; een dag met zomer-/wintertijdwissel heeft 92 of 100 kwartieren. Drempel voor een representatieve periode: ≥ 70%.",
+      "limits": "Historische waarden binnen 5 minuten van elkaar gelden als één kwartier. Verschillen ze meer dan 0,15 mmol/L (≈ 3 mg/dL), dan tellen ze niet mee en worden ze als tegenstrijdig gemeld. LibreLinkUp-waarden vullen alleen kwartieren zonder historische waarde (binnen 15 minuten).",
+      "source": "Battelino et al., Diabetes Care 2019: minstens 70% CGM-data over 14 dagen voor betrouwbare kengetallen."
+    },
+    "mean": {
+      "title": "Gemiddelde glucose",
+      "what": "Het gemiddelde van alle glucosewaarden in deze periode.",
+      "read": "Vergelijk het met de vorige periode. Een gemiddelde zegt niets over hoe vaak je laag of hoog was.",
+      "watch": "Daarom krijgt deze tegel geen kleur: een mooi gemiddelde kan lage en hoge waarden verbergen. Kijk ook naar tijd in bereik en variatie.",
+      "calc": "Rekenkundig gemiddelde van alle sensorwaarden in de periode. Zonder sensorwaarden: gemiddelde van de vingerprikken in het logboek. 'Vorige periode' gebruikt dezelfde berekening over de periode ervoor.",
+      "limits": "Vingerprikken zijn momentopnamen op zelfgekozen tijden en niet vergelijkbaar met een sensorgemiddelde."
+    },
+    "tir": {
+      "title": "Tijd in bereik (TIR)",
+      "what": "Welk deel van de tijd je glucose tussen je onder- en bovengrens lag (standaard 3,9–10,0 mmol/L, 70–180 mg/dL).",
+      "read": "Hoger is beter. De internationale richtlijn noemt meer dan 70% als doel voor de meeste volwassenen met type 1.",
+      "watch": "Een stijging van 5 procentpunt is ongeveer een uur per dag extra in bereik. Je persoonlijke doel spreek je af met je diabetesteam.",
+      "calc": "Aandeel sensorwaarden met ondergrens ≤ waarde ≤ bovengrens (grenzen uit Instellingen). Groen bij > 70% en representatieve dekking (≥ 70%), anders rood; geen kleur bij lage dekking.",
+      "limits": "Aandeel van metingen, niet van kloktijd: gaten tellen niet mee. Alleen met sensordata.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028): TIR 3,9–10,0 mmol/L (70–180 mg/dL), doel > 70%."
+    },
+    "tbr": {
+      "title": "Tijd onder bereik (TBR)",
+      "what": "Welk deel van de tijd je glucose onder je ondergrens lag. De subregel toont het deel onder de 'zeer laag'-grens.",
+      "read": "Lager is beter. Richtlijn: minder dan 4% onder 3,9 mmol/L (70 mg/dL) en minder dan 1% onder 3,0 mmol/L (54 mg/dL).",
+      "watch": "Dit getal is het belangrijkste voor veiligheid. Vaak laag? Bespreek het met je diabetesteam. Dit scherm vervangt de alarmen van je sensor niet.",
+      "calc": "Aandeel sensorwaarden < ondergrens (laag + zeer laag samen). Subregel: aandeel < 'zeer laag'-grens. Groen bij < 4% en representatieve dekking.",
+      "limits": "Alleen met sensordata. Aandeel van metingen: gaten tellen niet mee, ook niet bij een gemiste lage waarde.",
+      "source": "Battelino et al., Diabetes Care 2019: < 4% onder 70 mg/dL, < 1% onder 54 mg/dL."
+    },
+    "tar": {
+      "title": "Tijd boven bereik (TAR)",
+      "what": "Welk deel van de tijd je glucose boven je bovengrens lag. De subregel toont het deel boven de 'zeer hoog'-grens.",
+      "read": "Lager is beter. Richtlijn: minder dan 25% boven 10,0 mmol/L (180 mg/dL), waarvan minder dan 5% boven 13,9 mmol/L (250 mg/dL).",
+      "watch": "Kijk in het glucoseprofiel op welk moment van de dag het vaak hoog is.",
+      "calc": "Aandeel sensorwaarden > bovengrens (hoog + zeer hoog samen). Subregel: aandeel > 'zeer hoog'-grens. Groen bij < 25% en representatieve dekking.",
+      "source": "Battelino et al., Diabetes Care 2019: < 25% boven 180 mg/dL, < 5% boven 250 mg/dL."
+    },
+    "cv": {
+      "title": "Variatie (CV)",
+      "what": "Hoe sterk je glucose op en neer gaat, als percentage van het gemiddelde.",
+      "read": "Lager is rustiger. De consensus noemt 36% of minder als stabiel.",
+      "watch": "Een hoge variatie gaat vaak samen met meer lage waarden, ook als het gemiddelde goed is.",
+      "calc": "CV = SD / gemiddelde, met SD = populatie-standaarddeviatie van alle sensorwaarden in de periode. De subregel toont de SD in je glucose-eenheid.",
+      "limits": "Alleen met sensordata. Bij weinig dekking minder betrouwbaar.",
+      "source": "Battelino et al., Diabetes Care 2019: CV ≤ 36%."
+    },
+    "gmi": {
+      "title": "GMI (Glucose Management Indicator)",
+      "what": "Een schatting van je HbA1c, berekend uit je gemiddelde sensorglucose.",
+      "read": "De meter laat zien waar je zit ten opzichte van je streefwaarde. Zonder eigen streefwaarde zie je de gangbare grens van 53 mmol/mol (7,0%). GMI is geen HbA1c-meting, dus een verschil met het lab is normaal.",
+      "watch": "Lager is niet altijd beter: veel lage waarden geven ook een lage GMI. Daarom krijg je pas een compliment als ook je tijd in bereik (meer dan 70%) en je tijd onder bereik (minder dan 4%, en minder dan 1% onder 3,0 mmol/L) op orde zijn. Is de periode te kort of te weinig gemeten, dan zie je de laatste 28 of 14 afgesloten dagen.",
+      "calc": "GMI (mmol/mol) = 12,71 + 4,70587 × gemiddelde glucose (mmol/L). GMI (%) = 3,31 + 0,02392 × gemiddelde glucose (mg/dL). In mmol/L-weergave staat mmol/mol voorop, in mg/dL-weergave het percentage.",
+      "limits": "Alleen bij sensordata, minstens 14 dagen en minstens 70% dekking. HbA1c kan door rode-bloedcelfactoren afwijken van GMI.",
+      "source": "Bergenstal RM et al., Diabetes Care 2018;41:2275–2280 (doi 10.2337/dc18-1581)."
+    },
+    "carbs": {
+      "title": "Koolhydraten",
+      "what": "Alle gelogde koolhydraten in deze periode, in gram.",
+      "read": "'Bevestigd' komt van jou (logboek of Libre). 'Geschat' is een voorstel of ondergrens. 'Zonder KH' zijn eetmomenten zonder getal.",
+      "watch": "Veel eetmomenten zonder KH maken het totaal te laag.",
+      "calc": "Som van de koolhydraten van alle eetmomenten. Libre-waarden tellen mee als dat in Instellingen aan staat. Bij Libre-eten zonder getal kan de koolhydraatwaarde van een voorgestelde maaltijd worden ingevuld (instelling 'maaltijden voorinvullen'); die telt als geschat, nooit als bevestigd."
+    },
+    "insulin": {
+      "title": "Insuline totaal",
+      "what": "Alle gelogde insuline in deze periode, in eenheden (EH).",
+      "read": "'Snel' is maaltijd- en correctie-insuline, 'basaal' is langwerkende insuline. Gem./dag deelt het totaal door het aantal dagen van de periode.",
+      "watch": "Vergeten te loggen geeft een te laag totaal. Dit scherm geeft geen doseeradvies.",
+      "calc": "Som van bolus, basaal en overige insuline uit logboek en (als aan in Instellingen) Libre. Soort wordt bepaald via de insulinesoorten in de referentiedata, anders via trefwoorden in de naam. Gem./dag = totaal / aantal kalenderdagen van de periode."
+    },
+    "morning": {
+      "title": "Ochtendwaarde",
+      "what": "Je gemiddelde sensorglucose in het ochtendvenster, vóór je eerste gelogde eten.",
+      "read": "Een maat voor hoe je de nacht uitkomt. Vergelijk het verloop over dagen in de grafiek basale insuline en ochtendwaarde.",
+      "watch": "Dit is geen echte nuchtere meting: zonder gelogd eten weet de app niet of je al gegeten hebt.",
+      "calc": "Per dag: gemiddelde van de sensorwaarden in het ochtendvenster uit Instellingen (standaard 05:30–07:00), alleen vóór het eerste gelogde eetmoment van die dag. De tegel toont het gemiddelde van de daggemiddelden en het aantal dagen met een waarde.",
+      "limits": "Alleen sensordata, geen vingerprikken."
+    },
+    "titr": {
+      "title": "Tijd in strak bereik (TITR)",
+      "what": "Welk deel van de tijd je glucose in een smaller bereik lag (standaard 3,9–7,8 mmol/L, 70–140 mg/dL).",
+      "read": "Hoger is beter. Dit is een strengere maat dan tijd in bereik.",
+      "watch": "Er is nog geen algemeen afgesproken doel in de consensus van 2019. Bespreek met je diabetesteam of en welk doel bij jou past.",
+      "calc": "Aandeel sensorwaarden met ondergrens ≤ waarde ≤ bovengrens strak bereik (beide uit Instellingen).",
+      "limits": "Geen kleuroordeel; niet opgenomen in Battelino et al. 2019."
+    },
+    "bigPeaks": {
+      "title": "Flinke pieken",
+      "what": "Hoe vaak je glucose na eten flink steeg.",
+      "read": "Telt alleen eetmomenten die goed te beoordelen zijn. De subregel noemt de grens voor 'flink'.",
+      "watch": "Kijk bij 'Grootste stijgingen na eten' welke maaltijden het waren.",
+      "calc": "Aantal beoordeelde eetmomenten met stijging ≥ de grens 'flinke stijging' uit Instellingen (standaard 4,0 mmol/L ≈ 72 mg/dL). Stijging = piek binnen het venster na eten (standaard 3 uur) min startwaarde (gemiddelde van 20 min vóór tot 5 min na). Beoordeeld = met startwaarde, minstens 4 metingen en 90 minuten (of het hele venster als dat korter is) na het eten, en geen ander eten binnen de overlaptijd (standaard 1,5 uur) ervoor of erna.",
+      "limits": "Eten dat niet gelogd is, kan een piek van ander eten laten lijken."
+    },
+    "exercise": {
+      "title": "Beweging",
+      "what": "Alle minuten beweging in de gekozen periode, inclusief lunchwandelingen.",
+      "calc": "De geschatte minuten tellen mee in dit totaal. Onder Trainingen staan alleen de gegevens van je horloge."
+    },
+    "compare": {
+      "title": "Vergelijk met vorige periode",
+      "what": "Zet de vorige periode naast deze, voor gemiddelde glucose en tijd in bereik.",
+      "read": "Links 'nu', rechts 'vorige'. Eronder staat het verschil.",
+      "watch": "Alleen vergelijkbaar als beide periodes uit dezelfde bron komen en, bij sensordata, allebei minstens 70% gemeten zijn.",
+      "calc": "Vorige periode = even lange periode direct ervoor. Verschil gemiddelde in je glucose-eenheid; verschil TIR in procentpunten.",
+      "limits": "De server levert voor de vorige periode alleen gemiddelde en tijd in bereik."
+    },
+    "tirBar": {
+      "title": "Tijd in bereik",
+      "what": "Hoe je glucosewaarden verdeeld zijn over vijf zones, van zeer laag tot zeer hoog.",
+      "read": "De balk is de hele periode, met naast elke zone het doel uit de internationale richtlijn. Daaronder is elke kolom één dag, met dezelfde kleuren. Tik op een dag voor de cijfers.",
+      "watch": "De rode zones onderaan (laag en zeer laag) zijn het belangrijkst. Doelen spreek je af met je diabetesteam.",
+      "calc": "Aandelen van sensorwaarden: zeer laag < 'zeer laag'-grens; laag tussen 'zeer laag' en ondergrens; in bereik tussen onder- en bovengrens (inclusief); hoog tussen bovengrens en 'zeer hoog' (inclusief); zeer hoog > 'zeer hoog'-grens. Standaard 3,0 / 3,9 / 10,0 / 13,9 mmol/L (54 / 70 / 180 / 250 mg/dL).",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "profile": {
+      "title": "Glucoseprofiel (AGP)",
+      "what": "Al je dagen over elkaar gelegd tot één 'gemiddelde dag', per half uur.",
+      "read": "De lijn is het gemiddelde; in het rapport is het de mediaan, de middelste waarde. Het donkere band bevat de helft van je waarden, het lichte band 80%. Het groene vlak is je doelbereik. Bovenaan staat het gemiddelde per drie uur; het hoogste is gemarkeerd. Oranje is het deel van de spreiding boven je bovengrens.",
+      "watch": "Een breed band betekent dat het op dat uur vaak anders loopt. Zakt het lichte band onder het groene vlak, dan was je op dat uur soms laag.",
+      "calc": "Sensorwaarden gegroepeerd per half uur van de lokale klok (48 blokken). Per blok: 10e, 25e, 50e, 75e en 90e percentiel (inclusieve methode met lineaire interpolatie) en gemiddelde. Bij de periode 'Dag' is het het verloop van die ene dag.",
+      "limits": "Blokken zonder waarden worden niet getekend. Bij weinig dagen zijn de percentielen onrustig.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028): het AGP als standaardweergave van CGM-data."
+    },
+    "perDay": {
+      "title": "Per dag: gemiddelde glucose en tijd in bereik",
+      "what": "Per dag je gemiddelde glucose (staaf) en je tijd in bereik (lijn).",
+      "read": "Groene staaf = gemiddelde binnen bereik, oranje = erboven, rood = eronder. De lijn hoort bij de rechteras (0–100%).",
+      "watch": "Dagen met weinig metingen kunnen afwijken.",
+      "calc": "Per kalenderdag: gemiddelde en aandeel in bereik van de sensorwaarden van die dag."
+    },
+    "carbsInsulin": {
+      "title": "Per dag: koolhydraten en insuline",
+      "what": "Per dag hoeveel koolhydraten je logde (staaf) en hoeveel insuline in totaal (lijn).",
+      "read": "Staven horen bij de linkeras (gram), de lijn bij de rechteras (EH).",
+      "watch": "Een dag zonder staaf kan ook betekenen dat er niets gelogd is.",
+      "calc": "Som per kalenderdag van alle koolhydraten (bevestigd en geschat) en van alle insuline (snel, basaal, overig)."
+    },
+    "basalFasting": {
+      "title": "Basale insuline en ochtendwaarde",
+      "what": "Per dag je basale insuline (staaf) en je ochtendwaarde (lijn).",
+      "read": "Staven horen bij de linkeras (EH), de lijn bij de rechteras (glucose).",
+      "watch": "Dit laat alleen zien wat er gebeurde. Wijzig je dosis alleen in overleg met je diabetesteam.",
+      "calc": "Basaal = som van de basale insuline per kalenderdag. Ochtendwaarde = gemiddelde sensorwaarde in het ochtendvenster vóór het eerste gelogde eten (zie Ochtendwaarde)."
+    },
+    "mealCurves": {
+      "title": "Rond je maaltijden",
+      "what": "Hoe je glucose liep rond elk eetmoment, per dagdeel. Elke dunne lijn is één maaltijd, vanaf een half uur ervoor.",
+      "read": "De oranje streep is het moment van eten. De dikke lijn is per tijdstip de middelste waarde (mediaan). De twee getallen zijn het midden van je startwaarden en het midden van je hoogste punten.",
+      "watch": "Liggen de dunne lijnen ver uit elkaar, dan zegt het midden weinig over een losse maaltijd. Kijk ook naar het aantal achter de naam.",
+      "calc": "Alleen beoordeelde eetmomenten (zie Flinke pieken). Dagdelen op tijdstip: ontbijt 05:00–10:30, lunch 10:30–15:00, avondeten 16:30–20:30, de rest tussendoor. Startwaarde = gemiddelde van 20 min vóór tot 5 min na het eten. De dikke lijn begint bij drie maaltijden en stopt waar minder dan de helft een meting heeft. De zin bovenaan verschijnt als minstens twee dagdelen elk vijf maaltijden hebben.",
+      "limits": "Eetmomenten met ander eten binnen de overlaptijd of met te weinig metingen tellen niet mee. Hoeveelheid eten, insuline en beweging verschillen per maaltijd. Dit is geen behandeladvies."
+    },
+    "insights": {
+      "title": "Inzichten",
+      "what": "Korte zinnen over wat opvalt in deze periode, automatisch gemaakt uit dezelfde getallen.",
+      "read": "Elke zin zegt waar hij op gebaseerd is. Het zijn waarnemingen, geen adviezen.",
+      "watch": "Bij weinig sensordekking worden geen oordelen gegeven.",
+      "calc": "Regels: oordeel over TIR alleen bij ≥ 70% dekking; een laag-patroon per half uur pas vanaf 2 verschillende dagen; vergelijking met de vorige periode alleen bij dezelfde bron en beide representatief; beste/slechtste dag alleen uit afgesloten dagen met ≥ 70% dekking."
+    },
+    "topRises": {
+      "title": "Grootste stijgingen na eten",
+      "what": "De vijf eetmomenten met de grootste stijging in deze periode.",
+      "read": "Start is je glucose bij het eten, piek de hoogste waarde erna, stijging het verschil.",
+      "watch": "Een flinke stijging kan veel oorzaken hebben. Bespreek patronen met je diabetesteam.",
+      "calc": "Beoordeelde eetmomenten (zie Flinke pieken), gesorteerd op stijging, hoogste 5."
+    },
+    "colStart": {
+      "title": "Start",
+      "what": "Je glucose rond het moment.",
+      "calc": "Gemiddelde van de sensorwaarden van 20 minuten vóór tot 5 minuten na het moment."
+    },
+    "colPeak": {
+      "title": "Piek",
+      "what": "De hoogste glucose na het moment.",
+      "calc": "Hoogste sensorwaarde na het moment, binnen het venster uit Instellingen (standaard 3 uur)."
+    },
+    "colRise": {
+      "title": "Stijging",
+      "what": "Hoeveel je glucose steeg na het moment.",
+      "calc": "Piek min start."
+    },
+    "colDrop": {
+      "title": "Daling",
+      "what": "Hoeveel je glucose daalde na beweging.",
+      "calc": "Start min de laagste sensorwaarde binnen het venster uit Instellingen."
+    },
+    "colAssessment": {
+      "title": "Beoordeling",
+      "what": "Een korte typering van wat je glucose deed.",
+      "read": "Eten: flinke piek, matige stijging of rustig. Beweging: duidelijke daling, stijging, daling en stijging, of weinig verandering.",
+      "calc": "Eten: stijging ≥ grens 'flinke stijging' = flinke piek; ≥ de helft = matige stijging; anders rustig; ander eten binnen de overlaptijd = overlapt. Beweging: daling ≥ 2 mmol/L en/of stijging ≥ 2 mmol/L (≈ 36 mg/dL). Onvoldoende metingen: minder dan 4 metingen of minder dan 90 minuten data na het moment."
+    },
+    "lowHours": {
+      "title": "Hypo's over de dag",
+      "what": "Op welke uren van de dag je glucose onder je ondergrens zakte, opgeteld over de hele periode.",
+      "read": "De hoogte is het aantal hypo's dat in dat uur begon. Donkerrood ging onder de grens voor zeer laag.",
+      "watch": "Liggen op je sensor tijdens het slapen kan ook een lage waarde geven. Bespreek terugkerende hypo's met je diabetesteam. Dit scherm vervangt de alarmen van je sensor niet.",
+      "calc": "Opeenvolgende sensorwaarden onder de ondergrens, met hooguit 20 minuten ertussen, tellen als één hypo in het uur waarin die begon. Ook één losse lage waarde telt mee. De richtlijn telt pas vanaf 15 minuten.",
+      "limits": "Alleen sensorwaarden, geen vingerprikken. Een hypo tijdens een gat in de metingen ontbreekt."
+    }
+  },
+  "picture": {
+    "title": "Je glucose in deze periode",
+    "tir": {
+      "title": "Tijd in bereik",
+      "perDay": "Per dag",
+      "aria": "Tijd in bereik per dag, gestapeld. Kies een dag met de pijltjestoetsen.",
+      "target": "doel 70%",
+      "pick": "Tik op een dag voor de cijfers.",
+      "none": "geen metingen",
+      "partial": "{pct} van de dag gemeten",
+      "below": "onder",
+      "above": "boven",
+      "in": "in bereik",
+      "faded": "Lichte dagen zijn voor minder dan 70% gemeten.",
+      "timeline": "Bekijk deze dag"
+    },
+    "profile": {
+      "title": "Gemiddelde glucose over de dag",
+      "titleDay": "Glucose over de dag",
+      "extremes": "Gemiddeld het hoogst rond {hiTime} ({hi}) en het laagst rond {loTime} ({lo}).",
+      "blocks": "Bovenaan het gemiddelde per drie uur, in {unit}."
+    },
+    "lows": {
+      "title": "Hypo's over de dag",
+      "none": "Geen enkele waarde onder {limit} gemeten.",
+      "noneDays": {
+        "one": "Gemeten op {n} dag.",
+        "other": "Gemeten op {n} dagen."
+      },
+      "lowest": "Laagste waarde: {value} op {date} om {time}.",
+      "total": {
+        "one": "{n} hypo",
+        "other": "{n} hypo's"
+      },
+      "days": {
+        "one": "op {n} dag",
+        "other": "op {n} verschillende dagen"
+      },
+      "night": "Tussen 00:00 en 06:00: {n}. Zeer laag (onder {limit}): {veryLow}.",
+      "aria": "Aantal hypo's per uur van de dag. Kies een uur met de pijltjestoetsen.",
+      "low": "laag, {from}–{to}",
+      "veryLow": "zeer laag, onder {limit}",
+      "pick": "Tik op een uur voor de dagen.",
+      "hour": "{from}–{to} uur",
+      "hourNone": "geen hypo's"
+    }
+  },
+  "gmi": {
+    "title": "Jouw GMI",
+    "aria": "GMI {value}, {target}. Schaal van {from} tot {to}.",
+    "standardRange": "Schatting · standaardbereik {low}–{high}",
+    "span": "{days} dagen: {from} – {to}",
+    "why": "De gekozen periode zelf is te kort of te weinig gemeten.",
+    "target": {
+      "own": "jouw streefwaarde {value}",
+      "general": "gangbare grens {value}"
+    },
+    "setTarget": "Eigen streefwaarde instellen",
+    "changeTarget": "Streefwaarde aanpassen",
+    "head": {
+      "all": "Mooi, alle drie op orde",
+      "lows": "Eerst de lage waarden",
+      "swings": "Je GMI is goed, je bereik kan nog beter",
+      "above": "Nog {diff} boven {target}",
+      "wait": "Je GMI komt eraan"
+    },
+    "targetName": {
+      "own": "je streefwaarde",
+      "general": "de gangbare grens"
+    },
+    "text": {
+      "all": "Je GMI zit op of onder {target}, je bent genoeg in bereik en je hebt weinig lage waarden. Daar mag je blij mee zijn.",
+      "lowsReached": "Je GMI zit op of onder {target}, maar je was {below} van de tijd onder {low}. Lage waarden trekken je GMI omlaag, dus dit telt hier niet als winst. Bespreek het met je diabetesteam.",
+      "lowsAbove": "Je was {below} van de tijd onder bereik. Dat gaat voor op een lagere GMI. Bespreek het met je diabetesteam.",
+      "swings": "Je was {tir} van de tijd in bereik. Meer dan 70% is het gangbare doel.",
+      "aboveClose": "Je bent er bijna. Je was {tir} van de tijd in bereik.",
+      "above": "Je was {tir} van de tijd in bereik. Kijk bij Glucose op welk moment van de dag je het hoogst zit.",
+      "wait": "Van de laatste {need} dagen zijn er {have} goed gemeten. Voor een GMI moet minstens 70% van 14 dagen gemeten zijn."
+    },
+    "checks": {
+      "label": "Drie dingen samen",
+      "gmi": "GMI",
+      "tir": "In bereik",
+      "low": "Onder bereik",
+      "gmiGoal": "tot {value}",
+      "tirGoal": "meer dan 70%",
+      "lowGoal": "minder dan 4%",
+      "ok": "op orde",
+      "not": "nog niet"
+    },
+    "streak": "Al {n} dagen op rij alle drie op orde.",
+    "change": {
+      "down": "{diff} lager dan op {date}.",
+      "up": "{diff} hoger dan op {date}.",
+      "same": "Vrijwel gelijk aan {date}."
+    },
+    "trend": {
+      "title": "Verloop",
+      "note": "Elk punt is de GMI over de 14 dagen tot en met die dag.",
+      "aria": "Verloop van je GMI van {from} ({first}) tot {to} ({last}).",
+      "few": "Het verloop verschijnt zodra er een paar dagen meer gemeten zijn."
+    },
+    "lab": "Laatste HbA1c uit het lab: {value} op {date}.",
+    "note": "Schatting van je HbA1c uit je gemiddelde sensorglucose, geen labwaarde.",
+    "more": "Bekijk het verloop",
+    "points": "{value} procentpunt",
+    "noteShort": "Een schatting, geen labwaarde."
+  }
+}

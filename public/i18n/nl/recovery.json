@@ -1,0 +1,52 @@
+{
+  "title": "{label} en stress",
+  "layer": "Dagelijkse bronnen en stress",
+  "recovery": "Dagelijkse bronnen",
+  "bodyBattery": "Body Battery",
+  "state": {
+    "s1": "Ontspannen",
+    "s2": "Actief",
+    "s3": "Inactief",
+    "s4": "Stress"
+  },
+  "open": "{label} {value}% om {time}. Open de grafiek.",
+  "openState": "{label} {value}% om {time}, {state}. Open de grafiek.",
+  "openNone": "{label}: geen recente waarde. Open de grafiek.",
+  "chartAria": "{label} van 0 tot 100% en je toestand per half uur, van {from} tot {to}",
+  "measured": "gemeten om {time}",
+  "none": "Geen waarden in deze periode.",
+  "last24": "Afgelopen 24 uur",
+  "noStates": "Garmin levert geen toestand per half uur.",
+  "duration": "{h} u {m} min",
+  "source": "Schatting van je horloge. Stress is hier lichamelijke belasting, geen stemming.",
+  "short": "Je energie van nu. Niet je herstelstatus.",
+  "perDay": "Bekijk per dag",
+  "days": {
+    "title": "Dagelijkse bronnen en stress per dag",
+    "aria": "Dagelijkse bronnen per dag van laagste naar hoogste met het gemiddelde, en uren per toestand",
+    "range": "Laagste tot hoogste",
+    "mean": "Gemiddelde",
+    "hours": "Uren per toestand",
+    "tap": "Tik op een dag voor de waarden.",
+    "readout": "{date} · dagelijkse bronnen {min} tot {max}%, gemiddeld {avg}%"
+  },
+  "help": {
+    "now": {
+      "title": "Dagelijkse bronnen en stress",
+      "what": "De balk naast je glucosegrafiek toont je dagelijkse bronnen: hoeveel energie je nu hebt volgens je Suunto, van 0 tot 100%. Het werkt als een batterij. Rust en slaap laden op, inspanning en stress kosten energie.",
+      "read": "Onder de balk staat je toestand volgens het horloge, met de tijd van de meting. Tik op de balk voor het verloop en voor hoelang je ontspannen, actief, inactief of gestrest was. Tik je in de glucosegrafiek, dan zie je daar ook je bronnen van dat moment. Onder Registraties en lagen zet je de balk uit.",
+      "watch": "De herstelstatus in de Suunto-app is een ander getal. Die kijkt naar je HRV en slaap van de laatste zeven dagen en naar je trainingsbalans. Je batterij kan dus vol zijn terwijl je herstelstatus laag is. Glidepath krijgt de herstelstatus niet van Suunto en toont hem daarom niet. Het horloge meet je bronnen één keer per half uur en synchroniseert elk uur, dus de waarde loopt achter op de app. Is hij ouder dan 6 uur, dan blijft de balk leeg.",
+      "calc": "De waarden komen ongewijzigd uit het horloge. Elke meting telt als een half uur voor de tijd per toestand. Kies je een venster korter dan 12 uur, dan toont deze grafiek de afgelopen 24 uur.",
+      "limits": "Schatting uit hartslagvariatie en beweging, geen medische meting. Stress is lichamelijke belasting en zegt niets over je stemming. Body Battery van Garmin is een andere maat en wordt er nooit mee gemengd."
+    },
+    "days": {
+      "title": "Dagelijkse bronnen en stress per dag",
+      "what": "Boven per dag je dagelijkse bronnen, je energie volgens Suunto: de balk loopt van de laagste naar de hoogste waarde en de stip is het gemiddelde. Onder hoeveel uur je volgens het horloge ontspannen, actief, inactief of gestrest was.",
+      "read": "Een balk die hoog eindigt betekent dat je die dag goed oplaadde, meestal in de nacht. Vergelijk vooral met je eigen andere dagen.",
+      "watch": "Uren zonder horloge ontbreken. Een korte stapel is dus geen rustige dag, maar een dag met minder metingen.",
+      "calc": "Laagste, gemiddelde en hoogste waarde van de dag zoals Suunto die levert. Elke meting van de toestand telt als een half uur.",
+      "limits": "Schatting van je horloge, geen medische meting. Dit is niet de herstelstatus uit de Suunto-app. Vandaag is nog niet compleet."
+    }
+  },
+  "about": "Dagelijkse bronnen is je energie van nu, als een batterij: rust laadt op, inspanning en stress kosten energie. De herstelstatus in de Suunto-app is een ander getal, over de afgelopen zeven dagen."
+}

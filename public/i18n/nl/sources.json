@@ -1,0 +1,180 @@
+{
+  "intro": "Wat Libre en je horloge hebben geleverd, wat er niet klopt en welke analyses dat raakt. Een controle verandert nooit een meting.",
+  "run": "Nu controleren",
+  "running": "Bezig met controleren…",
+  "done": "Controle klaar: {found} bevindingen, waarvan {opened} nieuw of opnieuw. {resolved} opgelost.",
+  "failedRun": "De laatste controle is mislukt. De bevindingen hieronder komen van de controle ervoor.",
+  "last": "Laatste controle {when}, over {from} t/m {to}.",
+  "never": "Er is nog niet gecontroleerd.",
+  "autoOn": "Elke dag worden de laatste twee weken gecontroleerd, elke week alles.",
+  "autoOff": "Automatisch controleren staat uit.",
+  "all": "Alles",
+  "unknown": "onbekend",
+  "date": "Datum",
+  "tile": {
+    "error": "Fouten",
+    "errorSub": "klopt zeker niet",
+    "warning": "Nakijken",
+    "warningSub": "kan een analyse raken",
+    "info": "Ter info",
+    "infoSub": "goed om te weten",
+    "known": "Weggelegd",
+    "knownSub": "door jou bekeken"
+  },
+  "findings": "Bevindingen",
+  "findingsNote": "Een ontbrekende meting betekent niet dat er iets kapot is. Glidepath kan niet zien of je de sensor of het horloge droeg. Verbeter een fout in de bron zelf en importeer opnieuw.",
+  "filter": {
+    "state": "Status",
+    "source": "Bron",
+    "rule": "Soort"
+  },
+  "state": {
+    "open": "Open",
+    "known": "Weggelegd",
+    "resolved": "Opgelost"
+  },
+  "severity": {
+    "error": "Fout",
+    "warning": "Nakijken",
+    "info": "Ter info"
+  },
+  "count": {
+    "one": "{count} bevinding",
+    "other": "{count} bevindingen"
+  },
+  "more": "Nog {count} tonen",
+  "none": "Geen bevindingen.",
+  "aside": "Wegleggen",
+  "asideDo": "Leg weg",
+  "why": "Reden (optioneel)",
+  "whyHint": "Bijvoorbeeld: horloge lag aan de lader",
+  "reopen": "Weer openzetten",
+  "history": "Verloop",
+  "research": "Neem mee in onderzoek",
+  "event": {
+    "open": {
+      "audit": "gevonden bij de controle",
+      "owner": "door jou weer opengezet"
+    },
+    "known": {
+      "audit": "weggelegd",
+      "owner": "door jou weggelegd"
+    },
+    "resolved": {
+      "audit": "niet meer gevonden",
+      "owner": "opgelost"
+    }
+  },
+  "look": {
+    "suunto": "Bekijk training {id}",
+    "garmin": "Bekijk training {id}",
+    "day": "Bekijk {date}"
+  },
+  "affects": "Gebruikt in: {list}",
+  "rule": {
+    "glucose_absent": "Lang geen glucose",
+    "glucose_gaps": "Gaten in de glucose",
+    "glucose_conflict": "Bronnen spreken elkaar tegen",
+    "glucose_duplicate": "Dubbele meting",
+    "glucose_range": "Waarde buiten bereik",
+    "glucose_unit": "Eenheid klopt niet",
+    "glucose_time": "Tijd klopt niet",
+    "workout_overlap": "Trainingen overlappen",
+    "workout_without_hr": "Training zonder hartslag",
+    "workout_hr_partial": "Hartslag niet compleet",
+    "workout_hr_count": "Hartslagmetingen ontbreken",
+    "workout_hr_mismatch": "Hartslag wijkt af",
+    "workout_time": "Trainingstijd klopt niet",
+    "workout_distance": "Afstand wijkt af",
+    "sleep_missing": "Nacht zonder slaapmeting",
+    "sleep_overlap": "Slaap overlapt",
+    "sleep_time": "Slaaptijd klopt niet",
+    "import_problem": "Import niet volledig",
+    "source_stale": "Bron loopt achter"
+  },
+  "found": {
+    "glucose_absent": {
+      "text": "Van {start} tot {end} kwam er {hours} uur niets binnen. Niet gedragen, nog niet gestart of niet geïmporteerd.",
+      "ongoing": "Sinds {start} kwam er {hours} uur niets binnen, en dat duurt nog."
+    },
+    "glucose_gaps": "{missing} van {expected} kwartieren zonder meting, het langst {longestMin} minuten achter elkaar.",
+    "glucose_conflict": "Op {slots} momenten geven twee bronnen een andere waarde. Analyses gebruiken de vaste voorrangsregel.",
+    "glucose_duplicate": "{count} metingen staan er twee keer met dezelfde waarde. Ze tellen één keer mee.",
+    "glucose_range": "{count} metingen liggen buiten wat de Libre 2 kan meten.",
+    "glucose_unit": "Bij {count} metingen past de opgeslagen waarde niet bij de waarde en eenheid uit de bron.",
+    "glucose_time": "Bij {count} metingen klopt het tijdstip niet met de bron of ligt het in de toekomst.",
+    "workout_overlap": "{sport} op {start} valt {overlapMin} minuten samen met {otherSport}. Mogelijk is dezelfde training twee keer opgeslagen.",
+    "workout_without_hr": "{sport} op {start} ({minutes} minuten) heeft geen hartslag. De belasting is dan onbekend, niet nul.",
+    "workout_hr_partial": "{sport} op {start}: hartslag voor {share} van de tijd, langste gat {longestGapMin} minuten.",
+    "workout_hr_count": "{sport} op {start}: de training noemt {stated} hartslagmetingen, er staan er {stored}.",
+    "workout_hr_mismatch": "{sport} op {start}: gemiddeld {summary} volgens het horloge en {samples} volgens de losse metingen.",
+    "workout_time": {
+      "text": "{sport} op {start}: {activeMin} minuten actief binnen {elapsedMin} minuten totaal.",
+      "samples": "{sport} op {start}: hartslagmetingen van {samplesFrom} tot {samplesTo} vallen buiten de training."
+    },
+    "workout_distance": "{sport} op {start}: {summaryKm} km volgens het horloge en {streamKm} km volgens de losse metingen.",
+    "sleep_missing": "Geen slaap ontvangen voor deze nacht. Het horloge kan af zijn geweest.",
+    "sleep_overlap": "Twee slaapblokken vallen {overlapMin} minuten samen.",
+    "sleep_time": {
+      "text": "{sleptMin} minuten slaap en {stagesMin} minuten in slaapfasen, binnen {inBedMin} minuten in bed.",
+      "date": "Deze slaap staat bij {wakeDate}, maar eindigt op {endsOn}."
+    },
+    "import_problem": "{via}: {failed} mislukte imports, {rejected} geweigerde regels.",
+    "source_stale": "De nieuwste waarde is van {latest}. Normaal komt er binnen {limitHours} uur iets binnen."
+  },
+  "inventory": "Wat er is per bron",
+  "inventoryNote": "Over alles wat is opgeslagen. Vergelijk dagen met gegevens niet tussen bronnen: elke bron heeft een eigen ritme.",
+  "source": {
+    "libreview": "LibreView",
+    "librelinkup": "LibreLinkUp",
+    "libre_scan": "Zelf gescand",
+    "suunto_workout": "Trainingen (Suunto)",
+    "suunto_sleep": "Slaap (Suunto)",
+    "suunto_heart_rate": "Hartslag overdag (Suunto)",
+    "suunto_movement": "Beweging (Suunto)",
+    "suunto_recovery": "Dagelijkse bronnen en stress (Suunto)",
+    "suunto_hour": "Uurtotalen (Suunto)",
+    "garmin_workout": "Trainingen (Garmin)",
+    "garmin_sleep": "Slaap (Garmin)",
+    "garmin_heart_rate": "Hartslag overdag (Garmin)",
+    "garmin_body_battery": "Body Battery (Garmin)",
+    "garmin_hrv": "HRV (Garmin)",
+    "garmin_hour": "Uurtotalen (Garmin)",
+    "logbook": "Logboek",
+    "journal": "Gezondheid en notities"
+  },
+  "period": "Periode",
+  "records": "Metingen",
+  "days": "Dagen met gegevens",
+  "daysOf": "{days} van {total}",
+  "rhythm": "Ritme",
+  "every": "elke {minutes} min",
+  "noRhythm": "geen vast ritme",
+  "silence": "Langste stilte",
+  "silenceDays": {
+    "one": "{count} dag",
+    "other": "{count} dagen"
+  },
+  "nothing": "Nog niets ontvangen van: {list}.",
+  "limit": {
+    "history_import": "Alleen wat je uit LibreView hebt geïmporteerd.",
+    "live_only": "Alleen zolang de koppeling aanstond.",
+    "when_scanned": "Alleen als je zelf scande.",
+    "when_recorded": "Een dag zonder training is geen gat.",
+    "sleep_blocks": "Eén nacht kan uit meer blokken bestaan.",
+    "not_worn_unknown": "Of je het horloge droeg, is niet te zien.",
+    "missing_is_unknown": "Niets genoteerd betekent onbekend, niet nul."
+  },
+  "perDay": "Dekking per dag",
+  "perDayNote": "Een percentage is het deel van de verwachte momenten met een meting. Een getal is een aantal. * Deze dag loopt nog.",
+  "earlier": "Eerder",
+  "later": "Later",
+  "day": {
+    "future": "–",
+    "not_started": "nog niet gestart",
+    "nothing_received": "niets"
+  },
+  "help": {
+    "intro": "Glidepath controleert Libre- en horlogegegevens op gaten, dubbele of tegenstrijdige metingen, onmogelijke tijden en onvolledige trainingen en nachten.\n\nEen bevinding verdwijnt vanzelf als de bron klopt. Leg je iets weg, dan komt het alleen terug als de gegevens veranderen."
+  }
+}

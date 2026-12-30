@@ -1,0 +1,13 @@
+Voedingseenheden en matenbestand, Portie-online versie 2026/2.1 Rijksinstituut voor Volksgezondheid en Milieu.
+
+Bron: https://portie-online.rivm.nl/
+DOI: https://doi.org/10.21945/EA81B34B-5472-4DF1-B6E9-7F8A43337DBB
+Voorwaarden: https://www.rivm.nl/Voedingseenheden-en-maten/copyright-en-disclaimer
+Licentie: Creative Commons Naamsvermelding 4.0 Internationaal (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/deed.nl
+
+GlidePath heeft een selectie gemaakt, gekoppeld aan NEVO 2025/9.0, gefilterd
+op eenheid en bruikbaarheid van het gramgewicht, ontdubbeld, gesorteerd en
+omgezet naar JSON. Het programma berekent het gewicht van gekozen porties.
+De selectie en de berekeningen zijn van GlidePath. De maten zijn
+schattingen voor een gemiddeld product. Controleer het eetbare gewicht en de bereiding.

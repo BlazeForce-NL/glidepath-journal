@@ -1,0 +1,390 @@
+{
+  "title": "Overview",
+  "figuresTitle": "Key figures",
+  "findings": "What stands out",
+  "noFindings": "No findings to display. See which checks were possible below.",
+  "personal": "Personal range {low}–{high}",
+  "more": {
+    "one": "Show {count} more finding",
+    "other": "Show {count} more findings"
+  },
+  "less": "Show less",
+  "open": "View details",
+  "showDays": {
+    "one": "Show the day below",
+    "other": "Show the {count} days below"
+  },
+  "coverage": "sensor measured {value} of the time",
+  "ill": {
+    "one": "{count} sick day is left out of the comparisons",
+    "other": "{count} sick days are left out of the comparisons"
+  },
+  "empty": "There are no readings in this period yet.",
+  "emptyLink": "Go to data and upload",
+  "points": "{value} points",
+  "tooFew": "not enough data",
+  "noPrevious": "no earlier period yet",
+  "change": "{value} vs earlier",
+  "noChange": "same as earlier",
+  "times": "{count}×",
+  "dose": "The amount of long-acting insulin also differed on these days. That may explain the difference.",
+  "interval": "The difference is probably between {low} and {high} (90% interval).",
+  "intervalClear": "The difference is probably between {low} and {high} (99% interval).",
+  "method": "These are associations in your own data, not causes and not treatment advice. Only change insulin and medication with your care team.",
+  "hub": {
+    "fallback": "This view does not support {from} days. Showing {to} days through {date}.",
+    "period": "Period",
+    "daysWord": "days",
+    "until": "Up to and including",
+    "morning": "Morning of",
+    "custom": "Custom period",
+    "theme": {
+      "overview": "Overview",
+      "glucose": "Glucose",
+      "food": "Food",
+      "sleep": "Sleep",
+      "sport": "Sport",
+      "context": "Factors",
+      "report": "Report"
+    },
+    "view": {
+      "overview": "Overview",
+      "dashboard": "Figures",
+      "timeline": "Timeline",
+      "dagen": "Per day",
+      "momenten": "Moments",
+      "meals": "Per meal",
+      "vergelijken": "Compare",
+      "onderzoek": "Research",
+      "proeven": "Experiments",
+      "morning": "Morning",
+      "trend": "Trends",
+      "sport-glucose": "Patterns",
+      "sports": "Per workout",
+      "sport": "Sport & recovery",
+      "context": "Factors and context",
+      "experiment": "Forecasts",
+      "rapport": "Report"
+    },
+    "oneDay": "Day",
+    "months": "{n} mo"
+  },
+  "unit": {
+    "hours": "hours",
+    "week": "min per week",
+    "bpm": "bpm"
+  },
+  "figure": {
+    "tir": "Time in range",
+    "below": "Below range",
+    "mean": "Mean glucose",
+    "sleep": "Sleep per night",
+    "hrv": "HRV during sleep",
+    "training": "Training"
+  },
+  "summary": {
+    "none": "Too little glucose was measured to say anything about this period.",
+    "tir": "Over {days} days your glucose was in range for {value} of the measured time.",
+    "same": "Over {days} days your glucose was in range for {value} of the measured time, about the same as the period before.",
+    "better": "Over {days} days your glucose was in range for {value} of the measured time, {diff} points higher than the period before.",
+    "worse": "Over {days} days your glucose was in range for {value} of the measured time, {diff} points lower than the period before.",
+    "attention": {
+      "one": "{count} point deserves your attention.",
+      "other": "{count} points deserve your attention."
+    },
+    "partial": "Coverage is {value} over {days} days. There is too little data to assess the entire period.",
+    "calm": "There was enough data for {count} of {total} checks. These showed no additional points of attention."
+  },
+  "tone": {
+    "good": "Going well",
+    "attention": "Attention"
+  },
+  "certainty": {
+    "clear": "Clear difference",
+    "indication": "Indication",
+    "count": "Counted"
+  },
+  "bar": {
+    "before": "Three weeks before",
+    "recent": "Last 7 days",
+    "weekday": "Weekdays",
+    "weekend": "Weekend",
+    "still": "Without activity",
+    "moved": "With activity",
+    "longer": "After a longer night",
+    "shorter": "After a shorter night",
+    "later": "Ate late",
+    "earlier": "Ate earlier",
+    "easier": "Easy or moderate",
+    "hard": "Hard",
+    "otherNight": "Other nights",
+    "hardNight": "After hard training",
+    "without": "Comparable days",
+    "with": "With this factor",
+    "rest": "Other",
+    "meal": "Meal",
+    "variant": "Variant"
+  },
+  "factor": {
+    "training": "Training",
+    "intense": "Hard training",
+    "shortSleep": "Short night",
+    "change": "Medication change"
+  },
+  "finding": {
+    "lows": {
+      "block": {
+        "title": "Low values, mostly between {block}",
+        "body": "On {count} of {total} measured days there was a value below {lowLimit}. On {block_days} of those days it fell between {block}."
+      },
+      "spread": {
+        "title": "Low values on {count} of {total} days",
+        "body": "They did not fall in the same part of the day each time."
+      },
+      "none": {
+        "title": "No low values",
+        "body": "On {total} measured days there was not a single value below {lowLimit}."
+      }
+    },
+    "highs": {
+      "block": {
+        "title": "Often high between {block}",
+        "body": "On {count} of {total} measured days your glucose was above {highLimit} for at least two of those three hours."
+      }
+    },
+    "changeTir": {
+      "up": {
+        "title": "More time in range than the weeks before",
+        "body": "The last seven days {b} of the time, against {a} in the three weeks before."
+      },
+      "down": {
+        "title": "Less time in range than the weeks before",
+        "body": "The last seven days {b} of the time, against {a} in the three weeks before."
+      }
+    },
+    "changeSleep": {
+      "up": {
+        "title": "You sleep longer than the weeks before",
+        "body": "The last seven nights usually {b}, against {a} in the three weeks before."
+      },
+      "down": {
+        "title": "You sleep less than the weeks before",
+        "body": "The last seven nights usually {b}, against {a} in the three weeks before."
+      }
+    },
+    "changeHrv": {
+      "up": {
+        "title": "Your HRV is higher than the weeks before",
+        "body": "The last seven nights usually {b}, against {a} in the three weeks before."
+      },
+      "down": {
+        "title": "Your HRV is lower than the weeks before",
+        "body": "The last seven nights usually {b}, against {a} in the three weeks before."
+      }
+    },
+    "changeHr": {
+      "up": {
+        "title": "Your night heart rate is higher than the weeks before",
+        "body": "The lowest heart rate was usually {b} over the last seven nights, against {a} in the three weeks before."
+      },
+      "down": {
+        "title": "Your night heart rate is lower than the weeks before",
+        "body": "The lowest heart rate was usually {b} over the last seven nights, against {a} in the three weeks before."
+      }
+    },
+    "weekend": {
+      "up": {
+        "title": "More time in range at the weekend",
+        "body": "Usually {b} of the day at the weekend, {a} on weekdays."
+      },
+      "down": {
+        "title": "Less time in range at the weekend",
+        "body": "Usually {b} of the day at the weekend, {a} on weekdays."
+      }
+    },
+    "mealMove": {
+      "up": {
+        "title": "Higher rise with activity around meals",
+        "body": "With activity around the meal your glucose usually rose {b}, without it {a}."
+      },
+      "down": {
+        "title": "Lower rise with activity around meals",
+        "body": "With activity around the meal your glucose usually rose {b}, without it {a}."
+      }
+    },
+    "mealPart": {
+      "title": "You rise most after: {part}",
+      "body": "How far your glucose usually rose within two hours, per part of the day."
+    },
+    "mealRank": {
+      "title": "Big difference between your own meals",
+      "body": "After ‘{high}’ your glucose usually rose {b}, after ‘{low}’ {a}. Every time you logged counts."
+    },
+    "shortNight": {
+      "up": {
+        "title": "Higher glucose after a short night",
+        "body": "After your shorter nights the daily mean was usually {b}, after the longer ones {a}."
+      },
+      "down": {
+        "title": "Lower glucose after a short night",
+        "body": "After your shorter nights the daily mean was usually {b}, after the longer ones {a}."
+      }
+    },
+    "lateMeal": {
+      "up": {
+        "title": "Higher glucose in the night after eating late",
+        "body": "After eating late your glucose during sleep was usually {b}, after eating earlier {a}."
+      },
+      "down": {
+        "title": "Lower glucose in the night after eating late",
+        "body": "After eating late your glucose during sleep was usually {b}, after eating earlier {a}."
+      }
+    },
+    "morningRise": {
+      "title": "Your glucose usually rises after getting up",
+      "body": "On {count} of {total} mornings the mean after waking was higher, usually by {median}."
+    },
+    "earlyRise": {
+      "title": "Your glucose rises before you wake up",
+      "body": "This happened in {count} of {total} measured nights, usually by {median}."
+    },
+    "sportDrop": {
+      "lows": {
+        "title": "Glucose falls around sport, sometimes below range",
+        "body": "In {total} sessions your glucose usually fell {median}, with the lowest point after about {minutes} minutes. In {count} sessions you went below {lowLimit}."
+      },
+      "plain": {
+        "title": "Your glucose falls around sport",
+        "body": "In {total} sessions your glucose usually fell {median}, with the lowest point after about {minutes} minutes. Never below {lowLimit}."
+      }
+    },
+    "sportHard": {
+      "up": {
+        "title": "Smaller fall with hard training",
+        "body": "In hard sessions your glucose usually fell {b}, in easy or moderate ones {a}."
+      },
+      "down": {
+        "title": "Bigger fall with hard training",
+        "body": "In hard sessions your glucose usually fell {b}, in easy or moderate ones {a}."
+      }
+    },
+    "hardNight": {
+      "up": {
+        "title": "Higher HRV after hard training",
+        "body": "Usually {b} in the night after hard training, {a} in other nights."
+      },
+      "down": {
+        "title": "Lower HRV after hard training",
+        "body": "Usually {b} in the night after hard training, {a} in other nights."
+      }
+    },
+    "factor": {
+      "up": {
+        "title": "More time in range on days with: {name}",
+        "body": "Usually {b} of the day, against {a} on comparable days without."
+      },
+      "down": {
+        "title": "Less time in range on days with: {name}",
+        "body": "Usually {b} of the day, against {a} on comparable days without."
+      }
+    },
+    "trial": {
+      "running": {
+        "title": "Your experiment ‘{title}’ is running",
+        "body": "{count} of {total} times logged. You only see the outcome once everything is in."
+      },
+      "done": {
+        "title": "Outcome of your experiment ‘{title}’",
+        "body": "The rise was lowest with ‘{name}’, usually by {diff}."
+      }
+    }
+  },
+  "check": {
+    "lows": "Low values and their time",
+    "highs": "High values and their time",
+    "changeTir": "Time in range: last week against the weeks before",
+    "changeSleep": "Sleep: last week against the weeks before",
+    "changeHrv": "HRV: last week against the weeks before",
+    "changeHr": "Night heart rate: last week against the weeks before",
+    "weekend": "Weekend against weekdays",
+    "mealMove": "Activity around meals",
+    "mealPart": "Rise per part of the day",
+    "mealRank": "Difference between own meals",
+    "shortNight": "Short night and glucose the next day",
+    "lateMeal": "Eating late and the night after",
+    "morningRise": "Rise after getting up",
+    "earlyRise": "Rise before waking",
+    "sportDrop": "Fall around sport",
+    "sportHard": "Hard against easy training",
+    "hardNight": "Hard training and HRV after it",
+    "factor": "Factor: {name}"
+  },
+  "checked": {
+    "title": "What was checked? {count} associations, {found} stood out",
+    "intro": "An association only appears with at least {min} observations per group. ‘Clear’ needs {clear} and a stricter test. With this many comparisons one can still be a coincidence.",
+    "found": "stands out",
+    "none": "no clear difference",
+    "few": "not enough: {have} of {need}"
+  },
+  "gaps": {
+    "title": "Still missing",
+    "intro": "These data would make the comparisons more reliable.",
+    "glucose": "{count} of {total} days not fully measured",
+    "sleep": "{count} of {total} nights without sleep data",
+    "meals": "{count} of {total} days without a logged meal",
+    "carbs": "{count} of {total} meals without carbohydrates"
+  },
+  "grid": {
+    "title": "Your days in one picture",
+    "intro": "Each column is a day, from midnight at the top to midnight at the bottom. Tap a day for its figures.",
+    "pick": "Choose a day",
+    "low": "Low",
+    "in": "In range",
+    "high": "High",
+    "vhigh": "Very high",
+    "none": "No reading",
+    "sleep": "Sleep",
+    "training": "Training",
+    "carbs": "Carbohydrates",
+    "factors": "Factors",
+    "max": "highest {value}",
+    "marked": "Marked: {title}",
+    "clear": "Clear",
+    "inRange": "{value} in range",
+    "best": "Most time in range",
+    "hardest": "Least time in range",
+    "open": "in progress",
+    "partial": "not fully measured",
+    "below": "{value} below range",
+    "range": "{min} to {max}",
+    "noTraining": "none",
+    "drop": "biggest fall {value}",
+    "meals": {
+      "one": "{count} meal",
+      "other": "{count} meals"
+    },
+    "noFactors": "none"
+  },
+  "help": {
+    "period": {
+      "title": "Period",
+      "what": "The chosen period runs up to and including the chosen date and applies to every screen under Insights.",
+      "read": "The comparison uses an equally long period right before it. It only shows when at least 70% of that time was measured, or at least five days for sleep and training.",
+      "calc": "Time in range and mean come from all quarter hours together, as under Glucose, Figures."
+    },
+    "findings": {
+      "title": "What stands out",
+      "what": "The app puts your glucose, food, sleep, sport and factors side by side and lists the most striking differences first. Low values always come first.",
+      "read": "‘Counted’ is a simple count. ‘Indication’ is a difference that can still change. ‘Clear difference’ held up under a stricter test.",
+      "watch": "An association does not prove a cause. On days with little sleep your food may differ too, for example.",
+      "calc": "Difference of medians with a bootstrap interval (2000 repeats, fixed seed). Indication: at least 5 per group and a 90% interval without zero. Clear: at least 8 per group and a 99% interval without zero. Factors are paired per day with comparable days.",
+      "limits": "There is no correction for the number of comparisons. Sick days are left out of the day comparisons."
+    },
+    "grid": {
+      "title": "Your days in one picture",
+      "what": "Glucose per hour, with the sleep, training, carbohydrates and factors of the same day below it.",
+      "read": "An hour is low as soon as one reading is below your lower limit. Otherwise the mean of that hour counts. A triangle marks the days behind a finding.",
+      "watch": "An empty cell means no reading, not a good value. The same figures are in a table under Glucose, Per day."
+    }
+  }
+}

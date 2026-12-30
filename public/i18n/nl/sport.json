@@ -1,0 +1,339 @@
+{
+  "measured": "Begin en eind gemeten",
+  "day_unknown": "Geen daggegevens van je horloge",
+  "day_noTrainingLogged": "Geen training gelogd",
+  "day_other": "Beweging zonder horloge",
+  "splitRule": "Een training over middernacht verschijnt op beide dagen. Actieve minuten worden naar verstreken tijd verdeeld, bij pauzes is dit een schatting. Energie en afstand tellen één keer op de startdag.",
+  "kicker": "Sport & herstel",
+  "title": "Sport & herstel",
+  "intro": "Van je horloge, naast je glucose en wat je logt.",
+  "lastSync": "Laatste horloge-import: {when}.",
+  "noSync": "Nog geen horloge-import.",
+  "range": {
+    "from": "Van",
+    "to": "Tot en met"
+  },
+  "stale": "Je horlogegegevens zijn niet actueel ({status}). Recente trainingen kunnen nog ontbreken; dat is geen dataverlies.",
+  "staleLast": "laatste sync {ago}",
+  "staleNone": "nog geen sync",
+  "tile": {
+    "workouts": "Trainingen",
+    "workoutsSub": "op {days} van {total} dagen",
+    "time": "Trainingstijd",
+    "timeSub": "{n} min per trainingsdag",
+    "hoursUnit": "uur",
+    "distance": "Afstand",
+    "energy": "Energie trainingen"
+  },
+  "insightsTitle": "Wat opvalt",
+  "aboutTitle": "Over deze data",
+  "about": "Waarden komen van je horloge en zijn schattingen, geen medische metingen. Vergelijkingen tonen samenhang in je eigen data, geen oorzaak. Glidepath geeft geen behandel- of insulineadvies.",
+  "chart": {
+    "trainingTir": "Training en tijd in bereik",
+    "trainingTirAria": "Trainingsminuten en tijd in bereik per dag",
+    "training": "Training",
+    "tir": "Tijd in bereik",
+    "sleepLow": "Slaap en laagste glucose in de slaap",
+    "sleepLowAria": "Slaapduur en laagste glucose tijdens de slaap per nacht",
+    "sleep": "Slaap",
+    "sleepLowLine": "Laagste glucose in slaap",
+    "bySport": "Per sport"
+  },
+  "minutes": "{n} min",
+  "hours": "{n} uur",
+  "iqrRange": "{a} tot {b}",
+  "ofN": "{a} dagen · {b} trainingen",
+  "noWorkouts": "Geen trainingen in deze periode.",
+  "workoutsTitle": "Trainingen ({n})",
+  "workoutsNote": "Start = gemiddelde sensorwaarde van 20 min voor tot 5 min na de start, eind = 10 min voor tot 5 min na het einde. Verschil alleen als er ook tijdens de training gemeten is. Laagste 6 u na begint pas bij het einde. Effect = Peak Training Effect van je horloge (1–5). Sensorglucose loopt bij inspanning extra achter op bloedglucose. Glucose in {unit}.",
+  "chartLink": "grafiek",
+  "chartLinkAria": "Grafiek van {label} op {when}",
+  "daysTitle": "Per dag",
+  "daysNote": "Slaap per ochtend van wakker worden; een nacht die je horloge in delen splitst, telt samen. Dutjes tellen niet mee. Dagelijkse bronnen = je energie volgens Suunto (0–100%), niet de herstelstatus uit de Suunto-app; Garmin heeft hiervoor Body Battery in een eigen kaart. Gestrest = deel van de metingen (ongeveer elke 30 min) met status gestrest. Rustpols dag = laagste 24/7-hartslag van de dag. Glucose in {unit}.",
+  "parts": {
+    "one": "{count} deel",
+    "other": "{count} delen"
+  },
+  "emptyData": "Nog geen horlogegegevens in deze periode. Koppel Suunto of Garmin bij Instellingen, of upload een Suunto-bestand bij Gegevens.",
+  "feeling": {
+    "f1": "slecht",
+    "f2": "matig",
+    "f3": "goed",
+    "f4": "zeer goed",
+    "f5": "uitstekend"
+  },
+  "col": {
+    "sportName": "Sport",
+    "count": "Aantal",
+    "hours": "Uren",
+    "changeMedian": "Verschil glucose (mediaan)",
+    "iqr": "Middelste helft",
+    "complete": "Bruikbare dagen",
+    "when": "Wanneer",
+    "duration": "Duur",
+    "distance": "Afstand",
+    "hr": "Hartslag gem./max",
+    "kcal": "kcal",
+    "pte": "Effect",
+    "feeling": "Gevoel",
+    "gStart": "Glucose start",
+    "gEnd": "Eind",
+    "gChange": "Verschil",
+    "gLowDuring": "Laagste tijdens",
+    "gLowAfter": "Laagste 6 u na",
+    "gAfter2h": "Na 2 u",
+    "chartLink": "Grafiek",
+    "d_date": "Datum",
+    "d_steps": "Stappen",
+    "d_dayKcal": "kcal (dag)",
+    "d_training": "Training",
+    "d_sleep": "Slaap",
+    "d_deep": "Diep",
+    "d_sleepHr": "Hartslag slaap",
+    "d_hrv": "HRV",
+    "d_quality": "Kwaliteit",
+    "d_sleepGlucoseMean": "Glucose slaap gem.",
+    "d_sleepGlucoseMin": "Laagste in slaap",
+    "d_recoveryAvg": "Dagelijkse bronnen gem.",
+    "d_recoveryMin": "Dagelijkse bronnen laagst",
+    "d_stressed": "Gestrest",
+    "d_restHr": "Rustpols dag",
+    "d_glucoseMean": "Gem. glucose",
+    "d_inRange": "In bereik"
+  },
+  "help": {
+    "intro": "Vier tabs over dezelfde periode: je trainingen, je voortgang, je herstel en je dag. Zo zie je ook wat er samen voorkomt met je glucose.",
+    "screen": {
+      "title": "Sport & herstel",
+      "what": "Trainingen, 24/7-waarden (stappen, hartslag, dagelijkse bronnen, stress) en slaap van je horloge, gecombineerd met je sensorglucose in dezelfde periode.",
+      "read": "Training toont je trainingen naast je glucose. Voortgang toont conditie, vorm en VO2max. Herstel toont herstelstatus, slaap, HRV, vermoeidheid en gevoel. Dagelijks toont hartslag, stappen en calorieën. De periode bovenaan geldt voor alle vier.",
+      "watch": "Als de horlogegegevens niet actueel zijn, kunnen recente dagen nog ontbreken. Dat is geen dataverlies. Een dag zonder horlogegegevens is onbekend, geen rustdag.",
+      "calc": "Suunto en Garmin komen binnen via hun eigen koppeling bij Instellingen, of met een geüpload Suunto-bestand. Glucose: LibreView-historie per 15 min, aangevuld met LibreLinkUp. Dagen zijn lokale kalenderdagen; slaap hoort bij de datum van wakker worden. Een training over middernacht wordt over beide dagen verdeeld.",
+      "limits": "Stappen, slaap, HRV, dagelijkse bronnen, stress en VO2max zijn schattingen van het horloge, geen medische metingen. Vergelijkingen tonen samenhang, geen oorzaak. Sensorglucose loopt enkele minuten achter op bloedglucose; bij inspanning, als je glucose snel verandert, meer.",
+      "source": "Suunto Cloud API via de Suunto-connector (docs/suunto.md), Garmin Connect Personal API (docs/garmin.md), LibreView, LibreLinkUp."
+    },
+    "workouts": {
+      "title": "Trainingen",
+      "what": "Aantal trainingen van je horloge in de periode, op hoeveel dagen, en hoeveel uur in totaal."
+    },
+    "energy": {
+      "title": "Energie trainingen",
+      "what": "Verbruikte energie tijdens trainingen volgens je horloge, in kcal, opgeteld over de periode.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "insights": {
+      "title": "Wat opvalt",
+      "what": "Korte vergelijkingen binnen je eigen data, bijvoorbeeld tijd in bereik op trainingsdagen tegenover dagen zonder gelogde training.",
+      "read": "Elke zin noemt de groepen en hoeveel dagen erin zitten. Het zegt niets over oorzaak.",
+      "calc": "Minstens drie dagen per groep met 80% dekking en geen meetgat boven 45 minuten. Voor slaap tellen alleen de gemeten slaapperiodes met voldoende dekking mee.",
+      "limits": "Beschrijvend, met kleine aantallen; geen statistische toets."
+    },
+    "about": {
+      "title": "Over deze data",
+      "what": "Waar deze waarden vandaan komen en wat ze wel en niet zeggen."
+    },
+    "trainingTir": {
+      "title": "Training en tijd in bereik",
+      "what": "Per dag de trainingsminuten (staven) en het deel van de dag in bereik (lijn).",
+      "calc": "Trainingsminuten per lokale dag; een training over middernacht wordt verdeeld. Tijd in bereik = aandeel sensorwaarden binnen je grenzen uit Instellingen.",
+      "limits": "Samen voorkomen is geen oorzaak."
+    },
+    "sleepLow": {
+      "title": "Slaap en laagste glucose in de slaap",
+      "what": "Per nacht de slaapduur (staven) en je laagste sensorglucose tijdens de slaap (lijn).",
+      "watch": "Een lage lijn na een trainingsdag kan een patroon zijn om met je diabetesteam te bespreken.",
+      "calc": "Laagste sensorwaarde binnen de slaapperiodes zelf, niet de wakkere tijd ertussen. Toegewezen aan de datum van wakker worden.",
+      "limits": "Een lage sensorwaarde in de slaap kan ook door druk op de sensor komen. Schatting van je horloge, geen medische meting."
+    },
+    "bySport": {
+      "title": "Per sport",
+      "what": "Per soort training: hoe vaak, hoeveel uur, en hoe je glucose van start tot eind meestal veranderde.",
+      "read": "De mediaan is de middelste waarde. ‘Middelste helft’ laat zien waar de helft van je trainingen tussen viel.",
+      "calc": "Over trainingen met volledige glucose (start, eind, en metingen tijdens als de training langer is dan 20 min): mediaan en 25e–75e percentiel (inclusief) van eind − start. Middelste helft pas vanaf 3 trainingen.",
+      "limits": "Sensorglucose loopt enkele minuten achter op bloedglucose; bij inspanning, als je glucose snel verandert, meer."
+    },
+    "sportName": {
+      "title": "Sport",
+      "what": "De soort training volgens je horloge."
+    },
+    "changeMedian": {
+      "title": "Verschil glucose (mediaan)",
+      "what": "De middelste waarde van het glucoseverschil (eind min start) over je trainingen van deze soort."
+    },
+    "iqr": {
+      "title": "Middelste helft",
+      "what": "Tussen deze twee waarden lag de helft van de glucoseverschillen.",
+      "calc": "25e tot 75e percentiel (interkwartielafstand)."
+    },
+    "complete": {
+      "title": "Volledig gemeten",
+      "what": "Bij hoeveel van de trainingen er genoeg glucosemetingen waren voor een verschil."
+    },
+    "workoutsTable": {
+      "title": "Trainingen",
+      "what": "Alle trainingen van je horloge in de periode, met hartslag, effect, gevoel en je sensorglucose rond de training.",
+      "read": "Tik op ‘grafiek’ voor glucose en hartslag rond die training.",
+      "calc": "Zie de uitleg per kolom.",
+      "limits": "Sensorglucose loopt enkele minuten achter op bloedglucose; bij inspanning, als je glucose snel verandert, meer."
+    },
+    "duration": {
+      "title": "Duur",
+      "what": "Hoe lang de training duurde, in minuten."
+    },
+    "hr": {
+      "title": "Hartslag",
+      "what": "Gemiddelde en maximale hartslag tijdens de training.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "pte": {
+      "title": "Effect",
+      "what": "Peak Training Effect van je horloge, van 1 tot 5: hoe zwaar de training volgens je horloge was.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "feeling": {
+      "title": "Gevoel",
+      "what": "Hoe je je voelde bij deze training, zoals vastgelegd in de app van je horloge (schaal 1–5, van slecht tot uitstekend)."
+    },
+    "gStart": {
+      "title": "Glucose start",
+      "what": "Je sensorglucose rond de start van de training.",
+      "calc": "Gemiddelde van de sensorwaarden van 20 min vóór tot 5 min na de start."
+    },
+    "gEnd": {
+      "title": "Glucose eind",
+      "what": "Je sensorglucose rond het einde van de training.",
+      "calc": "Gemiddelde van de sensorwaarden van 10 min vóór tot 5 min na het einde."
+    },
+    "gChange": {
+      "title": "Verschil",
+      "what": "Eind min start.",
+      "watch": "Leeg met een reden eronder als er geen start, geen eind of geen meting tijdens de training was.",
+      "calc": "Alleen als start en eind bestaan en, bij een training langer dan 20 min, er minstens één sensorwaarde tijdens de training is.",
+      "limits": "Sensorglucose loopt enkele minuten achter op bloedglucose; bij inspanning, als je glucose snel verandert, meer."
+    },
+    "gLowDuring": {
+      "title": "Laagste tijdens",
+      "what": "De laagste sensorwaarde tussen start en einde van de training.",
+      "limits": "Sensorglucose loopt enkele minuten achter op bloedglucose; bij inspanning, als je glucose snel verandert, meer."
+    },
+    "gLowAfter": {
+      "title": "Laagste 6 uur na",
+      "what": "De laagste sensorwaarde in de 6 uur na het einde van de training.",
+      "watch": "Glucose kan uren na inspanning nog dalen. Bespreek terugkerende lage waarden na sporten met je diabetesteam.",
+      "calc": "Minimum van de sensorwaarden na het einde tot en met 6 uur erna."
+    },
+    "gAfter2h": {
+      "title": "Na 2 uur",
+      "what": "Je sensorglucose ongeveer twee uur na het einde.",
+      "calc": "Gemiddelde van de sensorwaarden van 110 tot 130 min na het einde."
+    },
+    "daysTable": {
+      "title": "Per dag",
+      "what": "Per dag je stappen, energie, training, slaap van de nacht ervoor, dagelijkse bronnen, stress en glucose.",
+      "calc": "Slaap per datum van wakker worden; een nacht in delen telt samen, dutjes niet.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "d_steps": {
+      "title": "Stappen",
+      "what": "Stappen die dag.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "d_dayKcal": {
+      "title": "kcal (dag)",
+      "what": "Energieverbruik van de hele dag volgens je horloge.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "d_training": {
+      "title": "Training",
+      "what": "Trainingsminuten die dag, met de soorten training.",
+      "calc": "Een training over middernacht wordt over beide dagen verdeeld."
+    },
+    "d_sleep": {
+      "title": "Slaap",
+      "what": "Slaapduur van de nacht die op deze dag eindigde (uren:minuten).",
+      "read": "‘2 delen’: je horloge splitste de nacht; ze tellen samen.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "d_deep": {
+      "title": "Diepe slaap",
+      "what": "Tijd in diepe slaap (uren:minuten).",
+      "limits": "Niet elk horloge meet lichte en REM-slaap; dan toont Glidepath alleen diepe slaap. Schatting van je horloge, geen medische meting."
+    },
+    "d_sleepHr": {
+      "title": "Hartslag slaap",
+      "what": "Gemiddelde hartslag in de slaap, met tussen haakjes de laagste.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "d_hrv": {
+      "title": "HRV",
+      "what": "Hartslagvariabiliteit in de slaap, in ms.",
+      "read": "Vergelijk vooral met je eigen eerdere waarden.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "d_quality": {
+      "title": "Kwaliteit",
+      "what": "Slaapkwaliteit volgens je horloge, 0–100.",
+      "calc": "Gewogen naar de duur van elk slaapdeel.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "d_sleepGlucoseMean": {
+      "title": "Glucose slaap gemiddeld",
+      "what": "Je gemiddelde sensorglucose tijdens de slaap.",
+      "calc": "Alleen sensorwaarden binnen de slaapperiodes, niet de wakkere tijd ertussen."
+    },
+    "d_sleepGlucoseMin": {
+      "title": "Laagste in slaap",
+      "what": "Je laagste sensorglucose tijdens de slaap.",
+      "watch": "Een gemarkeerde waarde ligt onder je laaggrens.",
+      "calc": "Minimum van de sensorwaarden binnen de slaapperiodes.",
+      "limits": "Een lage sensorwaarde in de slaap kan ook door druk op de sensor komen."
+    },
+    "d_recoveryAvg": {
+      "title": "Dagelijkse bronnen gemiddeld",
+      "what": "Daggemiddelde van je energie volgens Suunto, 0–100%. Niet de herstelstatus uit de Suunto-app.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "d_recoveryMin": {
+      "title": "Dagelijkse bronnen laagst",
+      "what": "De laagste waarde van je energie volgens Suunto die dag.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "d_stressed": {
+      "title": "Gestrest",
+      "what": "Welk deel van de dag je horloge je als ‘gestrest’ inschatte.",
+      "calc": "Aandeel van de stress-statusmetingen (ongeveer elke 30 min) met status gestrest, van ontspannen + actief + passief + gestrest.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "d_restHr": {
+      "title": "Rustpols dag",
+      "what": "De laagste 24/7-hartslag van de dag.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "d_glucoseMean": {
+      "title": "Gemiddelde glucose",
+      "what": "Je gemiddelde sensorglucose die dag."
+    },
+    "d_inRange": {
+      "title": "In bereik",
+      "what": "Welk deel van de dag je sensorglucose binnen je doelbereik lag.",
+      "read": "De richtlijn noemt meer dan 70% als doel voor de meeste mensen met diabetes type 1; je persoonlijke doel spreek je af met je diabetesteam.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "time": {
+      "title": "Trainingstijd",
+      "what": "Actieve trainingstijd in de periode, zonder pauzes.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "distance": {
+      "title": "Afstand",
+      "what": "Afstand van alle trainingen in de periode waarvoor je horloge afstand meet.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    }
+  },
+  "tab": {
+    "training": "Training",
+    "progress": "Voortgang",
+    "recovery": "Herstel",
+    "daily": "Dagelijks"
+  }
+}

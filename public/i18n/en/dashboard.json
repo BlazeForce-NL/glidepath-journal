@@ -1,0 +1,531 @@
+{
+  "partialCount": "· incomplete recipes {amount}",
+  "proposedCount": "· unconfirmed suggestions {amount}",
+  "observations": "Observations only. Assessment requires a complete day and 70% coverage.",
+  "kicker": "Glucose",
+  "toolbar": {
+    "lastDay": "Last day with data"
+  },
+  "source": {
+    "sensor": {
+      "one": "Libre sensor, {n} reading. Data up to {until}.",
+      "other": "Libre sensor, {n} readings. Data up to {until}."
+    },
+    "logbook": {
+      "one": "No sensor data: calculated from {n} reading in your log.",
+      "other": "No sensor data: calculated from {n} readings in your log."
+    },
+    "none": "No glucose data in this period."
+  },
+  "tile": {
+    "coverage": "Sensor coverage",
+    "coverageSub": "{measured} of {elapsed} quarter-hours measured",
+    "periodOpen": " · period still running",
+    "conflicts": " · {n} conflicting",
+    "noSensor": "no sensor data",
+    "sensorOnly": "sensor data only",
+    "mean": "Mean glucose",
+    "meanFinger": {
+      "one": "{n} finger-prick reading, no sensor",
+      "other": "{n} finger-prick readings, no sensor"
+    },
+    "meanPrev": "previous period: {prev}",
+    "tir": "Time in Range",
+    "tirSub": "target > 70% · previous: {prev}",
+    "tirTarget": "target > 70%",
+    "notRepresentative": " · too little coverage to judge",
+    "tbr": "Time Below Range",
+    "tbrSub": "target < 4% · < {veryLow} {unit}: {pct}",
+    "tar": "Time Above Range",
+    "tarSub": "target < 25% · > {veryHigh} {unit}: {pct}",
+    "cv": "Variability (CV)",
+    "cvSub": "consensus ≤ 36% · SD {sd} {unit}",
+    "carbs": "Carbohydrates",
+    "carbsConfirmed": "{g} g confirmed",
+    "carbsEstimated": " · {g} g estimated",
+    "carbsMissing": " · {n}× without carbs",
+    "carbsNone": "log grams of carbs in Libre or the log",
+    "insulin": "Total insulin",
+    "insulinSub": "rapid {bolus} · basal {basal} · avg/day {perDay}",
+    "morning": "Morning value",
+    "morningSub": {
+      "one": "{from}–{to}, before food · {n} day",
+      "other": "{from}–{to}, before food · {n} days"
+    },
+    "titr": "Time in Tight Range",
+    "titrSub": "{low}–{high} {unit}",
+    "bigPeaks": "Big peaks",
+    "bigPeaksSub": {
+      "one": "of {assessed} assessed ({n} meal) · rise ≥ {rise} {unit}",
+      "other": "of {assessed} assessed ({n} meals) · rise ≥ {rise} {unit}"
+    },
+    "exercise": "Exercise",
+    "exerciseEstimated": "Includes {minutes} min estimated for lunch walks"
+  },
+  "compare": {
+    "toggle": "Compare with previous period",
+    "period": "Previous period: {from} – {to}",
+    "now": "now",
+    "previous": "previous",
+    "diff": "difference {diff} {unit}",
+    "diffPoints": "difference {diff} percentage points",
+    "noData": "no data in the previous period",
+    "notComparable": "not comparable: different source or too little coverage"
+  },
+  "charts": "Charts",
+  "chart": {
+    "chart": "chart",
+    "dayMonth": "{day}/{month}",
+    "rightAxis": "{label} (right axis)",
+    "targetRange": "target range",
+    "targetRangeValues": "target range {low}–{high} {unit}",
+    "tirBar": {
+      "title": "Time in Range"
+    },
+    "tir": {
+      "veryHigh": "Very high",
+      "veryHighTarget": "< 5%",
+      "high": "High",
+      "highTarget": "< 25% combined",
+      "inRange": "In range",
+      "inRangeTarget": "> 70%",
+      "low": "Low",
+      "lowTarget": "< 4% combined",
+      "veryLow": "Very low",
+      "veryLowTarget": "< 1%",
+      "rangeTarget": "{range} {unit} · target {target}"
+    },
+    "profile": {
+      "title": "Glucose profile per half hour (average day)",
+      "titleDay": "Glucose per half hour",
+      "aria": "Glucose profile per half hour in {unit}",
+      "median": "median",
+      "iqr": "25–75%",
+      "outer": "10–90%",
+      "tipMedian": "median {median} · mean {mean} {unit}",
+      "tipIqr": "25–75%: {lo}–{hi}",
+      "tipOuter": "10–90%: {lo}–{hi}",
+      "tipReadings": {
+        "one": "{n} reading",
+        "other": "{n} readings"
+      },
+      "tipReadingsLow": {
+        "one": "{n} reading, {low} low",
+        "other": "{n} readings, {low} low"
+      },
+      "tipNone": "no readings",
+      "mean": "mean",
+      "above": "spread above {high}"
+    },
+    "perDay": {
+      "title": "Per day: mean glucose and Time in Range",
+      "aria": "Mean glucose and Time in Range per day",
+      "mean": "Mean glucose ({unit})",
+      "tir": "Time in Range"
+    },
+    "carbsInsulin": {
+      "title": "Per day: carbohydrates and insulin",
+      "aria": "Carbohydrates and insulin per day",
+      "carbs": "Carbohydrates",
+      "insulin": "Insulin"
+    },
+    "basalFasting": {
+      "title": "Basal insulin and morning value",
+      "aria": "Basal insulin and morning value per day",
+      "basal": "Basal",
+      "morning": "Morning value ({unit})"
+    },
+    "mealCurves": {
+      "title": "Around your meals",
+      "lead": "The largest rise follows {part}: usually {rise}.",
+      "intro": "Thin line: one meal. Thick line: the middle of all those meals. The numbers go from start to highest point, in {unit}.",
+      "count": "{n}×",
+      "few": "Too few meals",
+      "none": "No meals with enough readings",
+      "food": "food",
+      "hours": "{n}h",
+      "aria": "{part}, {n} meals. Middle from start {start} to highest point {peak}.",
+      "ariaFew": "{part}, {n} meals. Too few for a middle line.",
+      "open": "View the meals",
+      "parts": {
+        "breakfast": "breakfast",
+        "lunch": "lunch",
+        "dinner": "dinner",
+        "snack": "snacks"
+      },
+      "note": "{assessed} of {total} meals count. Not counted: {overlapping} with other food before or after, {insufficient} with too few readings."
+    }
+  },
+  "insights": {
+    "title": "Insights"
+  },
+  "topRises": {
+    "title": "Largest rises after food",
+    "none": "No separate meals with sensor data in this period."
+  },
+  "events": {
+    "allKinds": "All moments in this period",
+    "suggestion": "suggestion: {name}",
+    "excluded": "not counted: {reason}",
+    "col": {
+      "time": "Time",
+      "kind": "Kind",
+      "what": "What",
+      "start": "Start",
+      "startUnit": "Start ({unit})",
+      "peak": "Peak",
+      "peakUnit": "Peak ({unit})",
+      "rise": "Rise",
+      "riseUnit": "Rise ({unit})",
+      "drop": "Drop",
+      "dropUnit": "Drop ({unit})",
+      "assessment": "Assessment"
+    }
+  },
+  "status": {
+    "aria": "Data status",
+    "sensor": "Sensor:",
+    "last": "last value {stamp} ({ago})",
+    "noSensor": "no sensor data yet",
+    "period": "This period:",
+    "measured": "{pct} measured",
+    "open": ", still running",
+    "fingerOnly": "finger-prick readings only",
+    "noGlucose": "no glucose data",
+    "stale": "The latest sensor value is from {ago}. Time after that counts as not measured; new readings arrive via LibreLinkUp or a new LibreView export."
+  },
+  "footer": "Targets: international consensus on Time in Range (Battelino et al., Diabetes Care 2019). GMI: Bergenstal et al., Diabetes Care 2018. A tool for spotting patterns, not medical advice.",
+  "help": {
+    "intro": "Your glucose, food, insulin and exercise over a chosen period, in tiles and charts. Choose one day or the last 7, 28 or 90 days at the top, and step through with the arrows.",
+    "screen": {
+      "title": "Glucose figures",
+      "what": "An overview of one period: how much of the time your glucose was in range, how high and low it went, and what happened around food and exercise.",
+      "read": "Start with the 'Data status' strip: it tells you how recent and complete the data is. Then the tiles, then the insights and charts. Tap an i button for an explanation of a tile or chart.",
+      "watch": "Green and red only appear with enough sensor data (at least 70% measured). With little data the numbers are less reliable. Agree your personal targets with your diabetes team.",
+      "calc": "Periods: one day, or the last 7, 28 or 90 days up to and including the chosen date. The previous period has the same length and lies directly before it. Source: sensor values (LibreView history per 15 minutes, gaps filled from LibreLinkUp). Without sensor values in the period the dashboard uses finger-prick readings from the log; then no time-in-range verdicts and no GMI are shown.",
+      "limits": "Percentages are shares of readings; gaps do not count. Verdicts (colour, 'above target') only with at least 70% sensor coverage. Sensor glucose lags blood glucose by a few minutes. Not a medical device.",
+      "source": "Battelino T, et al. Clinical Targets for Continuous Glucose Monitoring Data Interpretation. Diabetes Care 2019;42:1593–1603 (doi 10.2337/dci19-0028). Bergenstal RM, et al. Glucose Management Indicator (GMI). Diabetes Care 2018;41:2275–2280 (doi 10.2337/dc18-1581)."
+    },
+    "status": {
+      "title": "Data status",
+      "what": "When the latest sensor value arrived and how much of this period was measured.",
+      "read": "If the latest value is long ago, the hours after it are missing. They count as not measured.",
+      "watch": "Older than 3 hours? Then you see a notice. New values arrive via LibreLinkUp or a new LibreView export.",
+      "calc": "Last value = time of the newest sensor value in the database (all sources). 'Measured' = sensor coverage of the chosen period (see Sensor coverage). The notice appears when the newest value is more than 3 hours old."
+    },
+    "coverage": {
+      "title": "Sensor coverage",
+      "what": "How much of the time in this period your sensor gave a value.",
+      "read": "100% means everything was measured. Below 70% the other numbers are less reliable; tiles then get no green or red.",
+      "watch": "A gap from a sensor change or a missing export lowers coverage. 'Conflicting' means two sources say something different at the same moment.",
+      "calc": "Number of distinct quarter-hours (15 min) with at least one sensor value, divided by the number of elapsed quarter-hours in the period. Future time does not count; a day with a daylight-saving change has 92 or 100 quarter-hours. Threshold for a representative period: ≥ 70%.",
+      "limits": "Historic values within 5 minutes of each other count as one quarter-hour. If they differ by more than 0.15 mmol/L (≈ 3 mg/dL) they are left out and reported as conflicting. LibreLinkUp values only fill quarter-hours without a historic value (within 15 minutes).",
+      "source": "Battelino et al., Diabetes Care 2019: at least 70% CGM data over 14 days for reliable metrics."
+    },
+    "mean": {
+      "title": "Mean glucose",
+      "what": "The average of all glucose values in this period.",
+      "read": "Compare it with the previous period. An average says nothing about how often you were low or high.",
+      "watch": "That is why this tile has no colour: a good average can hide lows and highs. Look at Time in Range and variability too.",
+      "calc": "Arithmetic mean of all sensor values in the period. Without sensor values: mean of the finger-prick readings in the log. 'Previous period' uses the same calculation over the period before.",
+      "limits": "Finger-prick readings are snapshots at self-chosen times and not comparable with a sensor mean."
+    },
+    "tir": {
+      "title": "Time in Range (TIR)",
+      "what": "The share of the time your glucose was between your lower and upper limit (by default 3.9–10.0 mmol/L, 70–180 mg/dL).",
+      "read": "Higher is better. The international consensus gives more than 70% as the target for most adults with type 1.",
+      "watch": "An increase of 5 percentage points is roughly one extra hour in range per day. Agree your personal target with your diabetes team.",
+      "calc": "Share of sensor values with lower limit ≤ value ≤ upper limit (limits from Settings). Green at > 70% with representative coverage (≥ 70%), otherwise red; no colour with low coverage.",
+      "limits": "A share of readings, not of clock time: gaps do not count. Sensor data only.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028): TIR 3.9–10.0 mmol/L (70–180 mg/dL), target > 70%."
+    },
+    "tbr": {
+      "title": "Time Below Range (TBR)",
+      "what": "The share of the time your glucose was below your lower limit. The sub-line shows the share below the 'very low' limit.",
+      "read": "Lower is better. Consensus: less than 4% below 3.9 mmol/L (70 mg/dL) and less than 1% below 3.0 mmol/L (54 mg/dL).",
+      "watch": "This is the most important number for safety. Often low? Discuss it with your diabetes team. This screen does not replace your sensor's alarms.",
+      "calc": "Share of sensor values < lower limit (low and very low combined). Sub-line: share < 'very low' limit. Green at < 4% with representative coverage.",
+      "limits": "Sensor data only. A share of readings: gaps do not count, not even when a low value was missed.",
+      "source": "Battelino et al., Diabetes Care 2019: < 4% below 70 mg/dL, < 1% below 54 mg/dL."
+    },
+    "tar": {
+      "title": "Time Above Range (TAR)",
+      "what": "The share of the time your glucose was above your upper limit. The sub-line shows the share above the 'very high' limit.",
+      "read": "Lower is better. Consensus: less than 25% above 10.0 mmol/L (180 mg/dL), of which less than 5% above 13.9 mmol/L (250 mg/dL).",
+      "watch": "Check the glucose profile to see at which time of day it is often high.",
+      "calc": "Share of sensor values > upper limit (high and very high combined). Sub-line: share > 'very high' limit. Green at < 25% with representative coverage.",
+      "source": "Battelino et al., Diabetes Care 2019: < 25% above 180 mg/dL, < 5% above 250 mg/dL."
+    },
+    "cv": {
+      "title": "Variability (CV)",
+      "what": "How much your glucose goes up and down, as a percentage of the average.",
+      "read": "Lower is steadier. The consensus calls 36% or less stable.",
+      "watch": "High variability often goes with more lows, even when the average is good.",
+      "calc": "CV = SD / mean, with SD = population standard deviation of all sensor values in the period. The sub-line shows the SD in your glucose unit.",
+      "limits": "Sensor data only. Less reliable with low coverage.",
+      "source": "Battelino et al., Diabetes Care 2019: CV ≤ 36%."
+    },
+    "gmi": {
+      "title": "GMI (Glucose Management Indicator)",
+      "what": "An estimate of your HbA1c, calculated from your mean sensor glucose.",
+      "read": "The gauge shows where you are compared with your target. Without your own target you see the general limit of 53 mmol/mol (7.0%). GMI is not an HbA1c measurement, so a difference with the lab is normal.",
+      "watch": "Lower is not always better: many low values also give a low GMI. That is why you only get a compliment when time in range (more than 70%) and time below range (less than 4%, and less than 1% below 3.0 mmol/L) are in order too. If the period is too short or not measured enough, you see the last 28 or 14 finished days.",
+      "calc": "GMI (mmol/mol) = 12.71 + 4.70587 × mean glucose (mmol/L). GMI (%) = 3.31 + 0.02392 × mean glucose (mg/dL). In mmol/L mode mmol/mol comes first, in mg/dL mode the percentage.",
+      "limits": "Only with sensor data, at least 14 days and at least 70% coverage. Red blood cell factors can make HbA1c differ from GMI.",
+      "source": "Bergenstal RM et al., Diabetes Care 2018;41:2275–2280 (doi 10.2337/dc18-1581)."
+    },
+    "carbs": {
+      "title": "Carbohydrates",
+      "what": "All logged carbohydrates in this period, in grams.",
+      "read": "'Confirmed' comes from you (log or Libre). 'Estimated' is a suggestion or a lower bound. 'Without carbs' are meals without a number.",
+      "watch": "Many meals without carbs make the total too low.",
+      "calc": "Sum of the carbohydrates of all meals. Libre values count if that is switched on in Settings. For Libre food without a number, the carbs of a suggested meal can be filled in (setting 'prefill meals'); that counts as estimated, never as confirmed."
+    },
+    "insulin": {
+      "title": "Total insulin",
+      "what": "All logged insulin in this period, in units (U).",
+      "read": "'Rapid' is meal and correction insulin, 'basal' is long-acting insulin. Avg/day divides the total by the number of days in the period.",
+      "watch": "Forgetting to log gives a total that is too low. This screen gives no dosing advice.",
+      "calc": "Sum of bolus, basal and other insulin from the log and (if switched on in Settings) Libre. The kind comes from the insulin types in the reference data, otherwise from keywords in the name. Avg/day = total / number of calendar days in the period."
+    },
+    "morning": {
+      "title": "Morning value",
+      "what": "Your mean sensor glucose in the morning window, before your first logged food.",
+      "read": "A measure of how you come out of the night. Follow it over days in the chart basal insulin and morning value.",
+      "watch": "This is not a true fasting measurement: without logged food the app cannot know whether you have eaten.",
+      "calc": "Per day: mean of the sensor values in the morning window from Settings (default 05:30–07:00), only before the first logged meal of that day. The tile shows the mean of the daily means and the number of days with a value.",
+      "limits": "Sensor data only, no finger-prick readings."
+    },
+    "titr": {
+      "title": "Time in Tight Range (TITR)",
+      "what": "The share of the time your glucose was in a narrower range (by default 3.9–7.8 mmol/L, 70–140 mg/dL).",
+      "read": "Higher is better. This is a stricter measure than Time in Range.",
+      "watch": "The 2019 consensus has no agreed target for it yet. Discuss with your diabetes team whether a target suits you, and which.",
+      "calc": "Share of sensor values with lower limit ≤ value ≤ upper tight-range limit (both from Settings).",
+      "limits": "No colour verdict; not part of Battelino et al. 2019."
+    },
+    "bigPeaks": {
+      "title": "Big peaks",
+      "what": "How often your glucose rose sharply after food.",
+      "read": "Only counts meals that can be assessed properly. The sub-line gives the limit for 'big'.",
+      "watch": "See 'Largest rises after food' for which meals they were.",
+      "calc": "Number of assessed meals with a rise ≥ the 'big rise' limit from Settings (default 4.0 mmol/L ≈ 72 mg/dL). Rise = peak within the window after food (default 3 hours) minus starting value (mean from 20 min before to 5 min after). Assessed = with a starting value, at least 4 readings and 90 minutes (or the whole window if shorter) after the food, and no other food within the overlap time (default 1.5 hours) before or after.",
+      "limits": "Food that was not logged can make a peak look like it came from other food."
+    },
+    "exercise": {
+      "title": "Exercise",
+      "what": "All exercise minutes in the selected period, including lunch walks.",
+      "calc": "This total includes the estimated minutes. Workouts shows watch data only."
+    },
+    "compare": {
+      "title": "Compare with previous period",
+      "what": "Puts the previous period next to this one, for mean glucose and Time in Range.",
+      "read": "Left 'now', right 'previous'. The difference is shown below.",
+      "watch": "Only comparable when both periods come from the same source and, with sensor data, both are at least 70% measured.",
+      "calc": "Previous period = period of the same length directly before. Difference in mean in your glucose unit; difference in TIR in percentage points.",
+      "limits": "The server only provides the mean and Time in Range for the previous period."
+    },
+    "tirBar": {
+      "title": "Time in Range",
+      "what": "How your glucose values are spread over five zones, from very low to very high.",
+      "read": "The bar is the whole period, with the target from the international guideline next to each zone. Below it, each column is one day in the same colours. Tap a day for its figures.",
+      "watch": "The red zones at the bottom (low and very low) matter most. Agree targets with your diabetes team.",
+      "calc": "Shares of sensor values: very low < 'very low' limit; low between 'very low' and the lower limit; in range between the lower and upper limit (inclusive); high between the upper limit and 'very high' (inclusive); very high > 'very high' limit. Defaults 3.0 / 3.9 / 10.0 / 13.9 mmol/L (54 / 70 / 180 / 250 mg/dL).",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "profile": {
+      "title": "Glucose profile (AGP)",
+      "what": "All your days laid on top of each other as one 'average day', per half hour.",
+      "read": "The line is the mean; in the report it is the median, the middle value. The dark band holds half of your values, the light band 80%. The green area is your target range. At the top is the mean per three hours; the highest is marked. Orange is the part of the spread above your upper limit.",
+      "watch": "A wide band means that hour often goes differently. If the light band dips below the green area, you were sometimes low at that time.",
+      "calc": "Sensor values grouped per half hour of the local clock (48 blocks). Per block: 10th, 25th, 50th, 75th and 90th percentile (inclusive method with linear interpolation) and the mean. For the period 'Day' it shows the course of that one day.",
+      "limits": "Blocks without values are not drawn. With few days the percentiles are noisy.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028): the AGP as the standard presentation of CGM data."
+    },
+    "perDay": {
+      "title": "Per day: mean glucose and Time in Range",
+      "what": "Per day your mean glucose (bar) and your Time in Range (line).",
+      "read": "Green bar = mean within range, orange = above, red = below. The line belongs to the right axis (0–100%).",
+      "watch": "Days with few readings can be off.",
+      "calc": "Per calendar day: mean and share in range of that day's sensor values."
+    },
+    "carbsInsulin": {
+      "title": "Per day: carbohydrates and insulin",
+      "what": "Per day how many carbohydrates you logged (bar) and how much insulin in total (line).",
+      "read": "Bars belong to the left axis (grams), the line to the right axis (U).",
+      "watch": "A day without a bar can also mean nothing was logged.",
+      "calc": "Sum per calendar day of all carbohydrates (confirmed and estimated) and of all insulin (rapid, basal, other)."
+    },
+    "basalFasting": {
+      "title": "Basal insulin and morning value",
+      "what": "Per day your basal insulin (bar) and your morning value (line).",
+      "read": "Bars belong to the left axis (U), the line to the right axis (glucose).",
+      "watch": "This only shows what happened. Change your dose only in consultation with your diabetes team.",
+      "calc": "Basal = sum of basal insulin per calendar day. Morning value = mean sensor value in the morning window before the first logged food (see Morning value)."
+    },
+    "mealCurves": {
+      "title": "Around your meals",
+      "what": "How your glucose moved around each meal, per part of the day. Each thin line is one meal, from half an hour before.",
+      "read": "The orange line is the time of eating. The thick line is the middle value (median) at each time. The two numbers are the middle of your starting values and the middle of your highest points.",
+      "watch": "If the thin lines lie far apart, the middle says little about a single meal. Also check the count after the name.",
+      "calc": "Assessed meals only (see Big peaks). Parts of the day by time: breakfast 05:00–10:30, lunch 10:30–15:00, dinner 16:30–20:30, the rest snack. Starting value = mean from 20 min before to 5 min after the food. The thick line starts at three meals and stops where fewer than half have a reading. The sentence at the top appears when at least two parts of the day have five meals each.",
+      "limits": "Meals with other food within the overlap time or with too few readings are not counted. Amount of food, insulin and exercise differ per meal. This is not treatment advice."
+    },
+    "insights": {
+      "title": "Insights",
+      "what": "Short sentences on what stands out in this period, generated automatically from the same numbers.",
+      "read": "Each sentence says what it is based on. They are observations, not advice.",
+      "watch": "With little sensor coverage no verdicts are given.",
+      "calc": "Rules: TIR verdict only with ≥ 70% coverage; a low pattern per half hour only from 2 different days; comparison with the previous period only with the same source and both representative; best/worst day only from closed days with ≥ 70% coverage."
+    },
+    "topRises": {
+      "title": "Largest rises after food",
+      "what": "The five meals with the largest rise in this period.",
+      "read": "Start is your glucose at the meal, peak the highest value after it, rise the difference.",
+      "watch": "A big rise can have many causes. Discuss patterns with your diabetes team.",
+      "calc": "Assessed meals (see Big peaks), sorted by rise, top 5."
+    },
+    "colStart": {
+      "title": "Start",
+      "what": "Your glucose around the event.",
+      "calc": "Mean of the sensor values from 20 minutes before to 5 minutes after the event."
+    },
+    "colPeak": {
+      "title": "Peak",
+      "what": "The highest glucose after the event.",
+      "calc": "Highest sensor value after the event, within the window from Settings (default 3 hours)."
+    },
+    "colRise": {
+      "title": "Rise",
+      "what": "How much your glucose rose after the event.",
+      "calc": "Peak minus start."
+    },
+    "colDrop": {
+      "title": "Drop",
+      "what": "How much your glucose dropped after exercise.",
+      "calc": "Start minus the lowest sensor value within the window from Settings."
+    },
+    "colAssessment": {
+      "title": "Assessment",
+      "what": "A short description of what your glucose did.",
+      "read": "Food: big peak, moderate rise or calm. Exercise: clear drop, rise, drop and rise, or little change.",
+      "calc": "Food: rise ≥ 'big rise' limit = big peak; ≥ half of it = moderate rise; otherwise calm; other food within the overlap time = overlaps. Exercise: drop ≥ 2 mmol/L and/or rise ≥ 2 mmol/L (≈ 36 mg/dL). Too few readings: fewer than 4 readings or less than 90 minutes of data after the event."
+    },
+    "lowHours": {
+      "title": "Hypos over the day",
+      "what": "At which hours of the day your glucose dropped below your lower limit, added up over the whole period.",
+      "read": "The height is the number of hypos that started in that hour. Dark red went below the very low limit.",
+      "watch": "Lying on your sensor while asleep can also give a low value. Discuss recurring hypos with your diabetes team. This screen does not replace your sensor alarms.",
+      "calc": "Consecutive sensor values below the lower limit, at most 20 minutes apart, count as one hypo in the hour it started. A single low value counts too. The guideline counts from 15 minutes.",
+      "limits": "Sensor values only, no finger pricks. A hypo during a gap in the readings is missing."
+    }
+  },
+  "picture": {
+    "title": "Your glucose in this period",
+    "tir": {
+      "title": "Time in Range",
+      "perDay": "Per day",
+      "aria": "Time in range per day, stacked. Choose a day with the arrow keys.",
+      "target": "target 70%",
+      "pick": "Tap a day for its figures.",
+      "none": "no readings",
+      "partial": "{pct} of the day measured",
+      "below": "below",
+      "above": "above",
+      "in": "in range",
+      "faded": "Pale days are less than 70% measured.",
+      "timeline": "View this day"
+    },
+    "profile": {
+      "title": "Mean glucose over the day",
+      "titleDay": "Glucose over the day",
+      "extremes": "On average highest around {hiTime} ({hi}) and lowest around {loTime} ({lo}).",
+      "blocks": "At the top the mean per three hours, in {unit}."
+    },
+    "lows": {
+      "title": "Hypos over the day",
+      "none": "No value below {limit} was measured.",
+      "noneDays": {
+        "one": "Measured on {n} day.",
+        "other": "Measured on {n} days."
+      },
+      "lowest": "Lowest value: {value} on {date} at {time}.",
+      "total": {
+        "one": "{n} hypo",
+        "other": "{n} hypos"
+      },
+      "days": {
+        "one": "on {n} day",
+        "other": "on {n} different days"
+      },
+      "night": "Between 00:00 and 06:00: {n}. Very low (below {limit}): {veryLow}.",
+      "aria": "Number of hypos per hour of the day. Choose an hour with the arrow keys.",
+      "low": "low, {from}–{to}",
+      "veryLow": "very low, below {limit}",
+      "pick": "Tap an hour for the days.",
+      "hour": "{from}–{to}",
+      "hourNone": "no hypos"
+    }
+  },
+  "gmi": {
+    "title": "Your GMI",
+    "aria": "GMI {value}, {target}. Scale from {from} to {to}.",
+    "standardRange": "Estimate · standard range {low}–{high}",
+    "span": "{days} days: {from} – {to}",
+    "why": "The chosen period itself is too short or not measured enough.",
+    "target": {
+      "own": "your target {value}",
+      "general": "general limit {value}"
+    },
+    "setTarget": "Set your own target",
+    "changeTarget": "Change target",
+    "head": {
+      "all": "Nice, all three in order",
+      "lows": "Low values first",
+      "swings": "Your GMI is good, your range can improve",
+      "above": "{diff} above {target}",
+      "wait": "Your GMI is on its way"
+    },
+    "targetName": {
+      "own": "your target",
+      "general": "the general limit"
+    },
+    "text": {
+      "all": "Your GMI is at or below {target}, you are in range enough and have few low values. That is something to be happy about.",
+      "lowsReached": "Your GMI is at or below {target}, but you were below {low} for {below} of the time. Low values pull your GMI down, so this does not count as a win here. Discuss it with your diabetes team.",
+      "lowsAbove": "You were below range for {below} of the time. That comes before a lower GMI. Discuss it with your diabetes team.",
+      "swings": "You were in range for {tir} of the time. More than 70% is the general target.",
+      "aboveClose": "You are almost there. You were in range for {tir} of the time.",
+      "above": "You were in range for {tir} of the time. See Glucose for the time of day when you are highest.",
+      "wait": "Of the last {need} days, {have} were measured well. A GMI needs at least 70% of 14 days."
+    },
+    "checks": {
+      "label": "Three things together",
+      "gmi": "GMI",
+      "tir": "In range",
+      "low": "Below range",
+      "gmiGoal": "up to {value}",
+      "tirGoal": "more than 70%",
+      "lowGoal": "less than 4%",
+      "ok": "in order",
+      "not": "not yet"
+    },
+    "streak": "All three in order for {n} days in a row.",
+    "change": {
+      "down": "{diff} lower than on {date}.",
+      "up": "{diff} higher than on {date}.",
+      "same": "About the same as on {date}."
+    },
+    "trend": {
+      "title": "Course",
+      "note": "Each point is the GMI over the 14 days up to and including that day.",
+      "aria": "Course of your GMI from {from} ({first}) to {to} ({last}).",
+      "few": "The course appears once a few more days are measured."
+    },
+    "lab": "Last HbA1c from the lab: {value} on {date}.",
+    "note": "Estimate of your HbA1c from your mean sensor glucose, not a lab value.",
+    "more": "View the course",
+    "points": "{value} points",
+    "noteShort": "An estimate, not a lab value."
+  }
+}

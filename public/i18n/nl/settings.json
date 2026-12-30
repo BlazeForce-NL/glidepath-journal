@@ -1,0 +1,313 @@
+{
+  "mealWindows": "Kies een maaltijd en een tijdvak voor Vandaag. Je bevestigt altijd zelf. De standaardmaaltijd geldt ook voor het aanvullen van Libre-eetmomenten.",
+  "mealMissing": "Kies eerst een maaltijd. Tot die tijd blijft deze suggestie verborgen.",
+  "mealSuggest": "Voorstellen op Vandaag",
+  "mealfrom": "Van",
+  "mealto": "Tot",
+  "mealTimesError": "Kies tijdvakken in de volgorde ontbijt, lunch, avondeten. Laat ze niet overlappen.",
+  "kicker": "Instellingen",
+  "title": "Instellingen",
+  "intro": "Alle schermen rekenen met deze waarden.",
+  "save": "Instellingen opslaan",
+  "saved": "Opgeslagen. Inzichten en logboek rekenen nu met deze waarden.",
+  "language": {
+    "nl": "Nederlands",
+    "en": "English"
+  },
+  "prefs": {
+    "title": "Weergave, taal en eenheid",
+    "language": "Taal",
+    "unit": "Glucose-eenheid",
+    "hint": "Alleen de weergave verandert. Glidepath bewaart en rekent altijd in mmol/L, dus wisselen verandert geen gegevens.",
+    "save": "Taal en eenheid opslaan"
+  },
+  "thresholds": {
+    "title": "Glucosegrenzen ({unit})",
+    "veryLow": "Zeer laag (onder)",
+    "low": "Ondergrens",
+    "high": "Bovengrens",
+    "rangeHint": "Je doelbereik bepaalt de kleur van de grote glucosekaart en telt mee in je grafieken en rapporten.",
+    "lines": "Stippellijnen in de grafiek",
+    "lineLow": "Onderste lijn",
+    "lineHigh": "Bovenste lijn",
+    "linesHint": "Laat leeg om je onder- en bovengrens te volgen. Dit zijn alleen hulplijnen: de groene zone, tijd in bereik, GMI en de kleuren veranderen niet mee.",
+    "linesOrder": "Controleer de stippellijnen. De onderste mag niet lager zijn dan je ondergrens en moet onder de bovenste liggen.",
+    "colours": "Kleurmarges voor de vier vakjes",
+    "changeLowMargin": "Marge onderin (+)",
+    "changeHighMargin": "Marge bovenin (−)",
+    "neutral": "Neutrale zone",
+    "colourHint": "Ligt de laatste meting in deze zone, dan blijven de vakjes grijsblauw. Een oranje pijl toont een snelle verandering. De marges veranderen alleen de weergave.",
+    "more": "Overige glucosegrenzen",
+    "save": "Grenzen en kleuren opslaan",
+    "saved": "Grenzen en kleuren opgeslagen.",
+    "invalid": "Controleer ‘{field}’. Gebruik een geldig getal met maximaal twee decimalen. Marges mogen nul of hoger zijn.",
+    "order": "Controleer ook de overige glucosegrenzen. Zeer laag < ondergrens < strak bereik ≤ bovengrens < zeer hoog.",
+    "overlap": "De marges laten geen neutrale zone over. Verklein een of beide marges.",
+    "veryHigh": "Zeer hoog (boven)",
+    "tightHigh": "Strak bereik tot",
+    "consensus": "Consensus (ATTD 2019): tijd in bereik {low}–{high} boven 70%, onder {low} onder 4%, onder {veryLow} onder 1%, boven {veryHigh} onder 5%. Strak bereik {low}–{tight} is een nieuwere, strengere maatstaf."
+  },
+  "analysis": {
+    "title": "Analyse",
+    "fastingFrom": "Nuchter-venster vanaf",
+    "fastingTo": "Nuchter-venster tot",
+    "windowHours": "Venster na eten/beweging (uur)",
+    "bigRise": "Flinke piek vanaf stijging ({unit})",
+    "overlapHours": "Eten telt als overlap binnen (uur)",
+    "lunchWalkMinutes": "Lunchwandeling zonder horloge (min)",
+    "lunchWalkHint": "Voor wandelingen tussen 10.30 en 15.00 uur zonder bekende duur. Dit geldt ook voor eerdere wandelingen. Vul 0 in om de schatting uit te zetten.",
+    "rapidActionHours": "Werkingsduur snelwerkend (uur)",
+    "includeLibre": "KH en insuline uit de Libre-app meetellen",
+    "includeLibreHint": "Log je hetzelfde ook in het logboek, zet dit dan uit (anders dubbel). Een aanvulling op een Libre-moment vervangt de Libre-waarde altijd.",
+    "prefill": "Voorgestelde maaltijd automatisch meetellen",
+    "prefillHint": "Bij een Libre-eetmoment zonder aanvulling telt de maaltijd uit de notitie of de standaardmaaltijd van dat dagdeel mee, gemarkeerd als voorstel.",
+    "nutrition": "Voedingswaarden automatisch controleren",
+    "nutritionHint": "Elke dag wat veranderd is en elke week alles. Glidepath zet alleen voorstellen klaar.",
+    "sources": "Libre- en horlogegegevens automatisch controleren",
+    "sourcesHint": "Elke dag de laatste twee weken en elke week alles. Een controle verandert geen metingen."
+  },
+  "defaultMeals": {
+    "title": "Standaardmaaltijd per dagdeel"
+  },
+  "basal": {
+    "title": "Langwerkende insuline (vast schema)",
+    "lead": "Na het ingestelde tijdstip verschijnt de vaste hoeveelheid in je logboek. Deze telt mee zodra je de injectie bevestigt. Van 20.00 uur tot middernacht kun je op Vandaag bevestigen, aanpassen of ‘Niet gezet’ kiezen. Alleen een notitie aanpassen laat de bevestiging open.",
+    "enabled": "Dagelijkse dosis automatisch loggen",
+    "enabledHint": "Alleen vanaf het moment dat je dit aanzet; eerdere dagen worden niet ingevuld.",
+    "type": "Soort insuline",
+    "units": "Eenheden",
+    "time": "Tijdstip",
+    "noTypes": "Er staat nog geen langwerkende insuline in de Bibliotheek. Voeg die eerst toe."
+  },
+  "dose": {
+    "title": "Rekenhulp dosis",
+    "notice": "Rekenhulp, standaard uit. Vul alleen waarden in die je met je diabetesteam hebt afgesproken. Actieve insuline (IOB), beweging, ziekte, alcohol en vet/eiwit worden niet meegenomen; jij beslist altijd zelf.",
+    "enabled": "Rekenhulp tonen in het logboek",
+    "target": "Streefwaarde ({unit})",
+    "roundTo": "Afronden op",
+    "roundHalf": "0,5 EH (halve-eenhedenpen)",
+    "roundOne": "1 EH",
+    "max": "Waarschuwing boven (EH)",
+    "negative": "Negatieve correctie",
+    "negativeHint": "Aan: bij glucose onder je streefwaarde wordt de maaltijddosis verlaagd.",
+    "ratiosTitle": "KH-ratio en correctiefactor per dagdeel",
+    "col": {
+      "from": "Vanaf",
+      "carbRatio": "KH-ratio (g per 1 EH)",
+      "correction": "Correctiefactor ({unit} per 1 EH)"
+    },
+    "carbRatioAria": "KH-ratio",
+    "correctionAria": "Correctiefactor",
+    "removeRow": "Verwijder",
+    "addRow": "+ Regel",
+    "ratiosHint": "Eerste regel moet 00:00 zijn, tijden oplopend. Voorbeeld: KH-ratio 10 = 1 EH per 10 g; correctiefactor {cf} = 1 EH laat je ca. {cf} {unit} dalen. Laaggrens nu {low}: daaronder geeft de rekenhulp geen getal."
+  },
+  "help": {
+    "intro": "Hier stel je in hoe Glidepath rekent: je glucosegrenzen, de vensters rond eten en beweging, standaardmaaltijden en de rekenhulp. Bovenaan kies je taal en glucose-eenheid.",
+    "screen": {
+      "title": "Instellingen",
+      "what": "De waarden waarmee alle schermen rekenen. Een wijziging geldt meteen voor alles, ook voor oudere dagen.",
+      "read": "Elk veld heeft een (i) met uitleg. De standaardwaarden volgen de internationale consensus.",
+      "watch": "Je persoonlijke grenzen en doelen spreek je af met je diabetesteam. Glidepath geeft geen behandeladvies.",
+      "calc": "Alle waarden worden in mmol/L opgeslagen. Kies je mg/dL, dan worden invoer en weergave omgerekend (18,016 mg/dL per mmol/L; consensusgrenzen 3,0/3,9/7,8/10,0/13,9 ↔ 54/70/140/180/250). De server controleert de volgorde: zeer laag < laag < strak bereik tot ≤ hoog < zeer hoog, elk tussen 2 en 25 mmol/L.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "prefs": {
+      "title": "Taal en eenheid",
+      "what": "De taal van de app en de eenheid waarin je glucose ziet en invult.",
+      "read": "mmol/L is gebruikelijk in Nederland en het Verenigd Koninkrijk, mg/dL onder meer in de Verenigde Staten.",
+      "watch": "Wisselen verandert alleen de weergave. Je gegevens blijven hetzelfde."
+    },
+    "language": {
+      "title": "Taal",
+      "what": "Nederlands of Engels. Teksten van de server, zoals inzichten, volgen deze keuze ook.",
+      "limits": "Je eigen notities worden nooit vertaald. Namen uit je eigen lijsten en de NEVO-tabel blijven zoals ze zijn."
+    },
+    "unit": {
+      "title": "Glucose-eenheid",
+      "what": "mmol/L of mg/dL. Alle glucosewaarden, grenzen en grafieken volgen deze keuze.",
+      "calc": "Factor 18,016. De consensusgrenzen krijgen hun gepubliceerde mg/dL-waarde (3,9 ↔ 70, 10,0 ↔ 180 enzovoort). Verschillen (stijging, correctiefactor) gaan alleen met de factor. GMI toont in mg/dL-stand eerst het percentage, in mmol/L-stand eerst mmol/mol."
+    },
+    "thresholds": {
+      "title": "Glucosegrenzen",
+      "what": "De grenzen die bepalen wat laag, in bereik en hoog is. Tijd in bereik en alle kleuren rekenen hiermee.",
+      "read": "Standaard: zeer laag onder 3,0, laag onder 3,9, hoog boven 10,0, zeer hoog boven 13,9 en strak bereik tot 7,8 mmol/L.",
+      "watch": "Pas deze alleen aan in overleg met je diabetesteam. Andere grenzen maken je cijfers minder goed vergelijkbaar met rapporten van je zorgverlener.",
+      "calc": "Aandeel van de metingen: zeer laag = < zeer laag; laag = ≥ zeer laag en < laag; in bereik = laag t/m hoog; hoog = > hoog en ≤ zeer hoog; zeer hoog = > zeer hoog; strak bereik = laag t/m strak bereik tot.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "veryLow": {
+      "title": "Zeer laag",
+      "what": "Onder deze waarde telt een meting als zeer laag (niveau 2). Standaard 3,0 mmol/L (54 mg/dL).",
+      "calc": "Consensusdoel: minder dan 1% van de tijd. Je persoonlijke doel spreek je af met je diabetesteam."
+    },
+    "low": {
+      "title": "Laag",
+      "what": "Onder deze waarde telt een meting als laag. Standaard 3,9 mmol/L (70 mg/dL). Dit is ook de ondergrens van tijd in bereik.",
+      "calc": "Consensusdoel: minder dan 4% van de tijd onder 3,9 (inclusief zeer laag). De rekenhulp geeft geen getal onder deze grens, en nooit onder 3,9."
+    },
+    "high": {
+      "title": "Hoog",
+      "what": "Boven deze waarde telt een meting als hoog. Standaard 10,0 mmol/L (180 mg/dL). Dit is de bovengrens van tijd in bereik.",
+      "calc": "Consensusdoel: tijd in bereik (3,9–10,0) meer dan 70%, tijd boven 10,0 minder dan 25% (inclusief zeer hoog)."
+    },
+    "veryHigh": {
+      "title": "Zeer hoog",
+      "what": "Boven deze waarde telt een meting als zeer hoog. Standaard 13,9 mmol/L (250 mg/dL).",
+      "calc": "Consensusdoel: minder dan 5% van de tijd."
+    },
+    "tightHigh": {
+      "title": "Strak bereik tot",
+      "what": "Bovengrens van het strakke bereik. Standaard 7,8 mmol/L (140 mg/dL). Tijd in strak bereik is de tijd tussen laag en deze grens.",
+      "limits": "Een nieuwere, strengere maatstaf; er is nog geen consensusdoel in de richtlijn van 2019. Moet tussen laag en hoog liggen."
+    },
+    "analysis": {
+      "title": "Analyse",
+      "what": "Vensters en drempels waarmee Glidepath je glucose rond eten, beweging en de ochtend beoordeelt.",
+      "read": "De standaardwaarden werken voor de meeste mensen. Pas ze alleen aan als je weet waarom."
+    },
+    "fastingFrom": {
+      "title": "Nuchter-venster",
+      "what": "Het tijdvak in de ochtend voor je ochtendwaarde. Standaard 05:30 tot 07:00.",
+      "read": "De ochtendwaarde is het gemiddelde van je sensorwaarden in dit venster.",
+      "calc": "Gemiddelde van de sensorwaarden met vanaf ≤ tijd < tot, alleen vóór het eerste gelogde eten van die dag.",
+      "limits": "Geen echte nuchtere meting: zonder gelogd eten weet Glidepath niet of je al gegeten had."
+    },
+    "fastingTo": {
+      "title": "Nuchter-venster tot",
+      "what": "Einde van het tijdvak voor je ochtendwaarde. Moet na het begin liggen."
+    },
+    "windowHours": {
+      "title": "Venster na eten of beweging",
+      "what": "Hoe lang na een moment Glidepath zoekt naar je hoogste en laagste waarde. Standaard 3 uur.",
+      "calc": "Piek en laagste = hoogste en laagste sensorwaarde van het moment tot dit aantal uren erna. Toegestaan 1 tot 6 uur. Een moment wordt pas beoordeeld met minstens 4 metingen erna, tot minstens 90 minuten na het moment (of het hele venster als dat korter is)."
+    },
+    "bigRise": {
+      "title": "Flinke piek",
+      "what": "Een stijging na eten van minstens deze waarde heet een flinke piek. De helft ervan heet een matige stijging. Standaard 4 mmol/L.",
+      "calc": "Stijging = piek in het venster min de startwaarde (gemiddelde van 20 minuten ervoor tot 5 minuten erna). Flinke piek: stijging ≥ deze waarde; matige stijging: ≥ de helft; anders rustig. Toegestaan 1 tot 10 mmol/L.",
+      "limits": "Een beschrijving van je eigen gegevens, geen oordeel over je behandeling."
+    },
+    "overlapHours": {
+      "title": "Overlap",
+      "what": "Eet je binnen deze tijd voor of na een ander eetmoment, dan lopen de reacties door elkaar. Zo’n moment telt dan niet mee in gemiddelden. Standaard 1,5 uur.",
+      "calc": "Een maaltijd overlapt als een andere maaltijd binnen dit aantal uren ervoor of erna ligt. Toegestaan 0 tot 4 uur."
+    },
+    "lunchWalkMinutes": {
+      "title": "Lunchwandeling",
+      "what": "Kies de geschatte duur van een lunchwandeling in je logboek. Een vermelding van de lunch alleen telt niet als wandeling.",
+      "calc": "Vul 0 tot 180 hele minuten in. Een eigen duur of een passende training van je horloge gaat voor, ook bij een latere import."
+    },
+    "rapidActionHours": {
+      "title": "Werkingsduur snelwerkend",
+      "what": "Hoe lang snelwerkende insuline volgens jou werkt. Standaard 4 uur.",
+      "calc": "Alleen gebruikt voor de melding ‘insuline nog actief’ en in de rekenhulp: een eerdere dosis binnen deze tijd geeft een waarschuwing, onzekere Libre-insuline binnen deze tijd blokkeert het getal. Toegestaan 1 tot 8 uur.",
+      "limits": "Glidepath trekt actieve insuline nergens af."
+    },
+    "includeLibre": {
+      "title": "KH en insuline uit de Libre-app",
+      "what": "Of de koolhydraten en insuline die je in de Libre-app noteert meetellen in totalen.",
+      "watch": "Noteer je alles ook in het Logboek, zet dit dan uit. Anders telt het dubbel.",
+      "calc": "Een aanvulling op een Libre-moment vervangt altijd de Libre-waarde van dat moment. Een training die zowel in je logboek als van je horloge komt (binnen een uur) telt één keer."
+    },
+    "prefill": {
+      "title": "Voorgestelde maaltijd meetellen",
+      "what": "Bij een eetmoment in de Libre-app zonder aanvulling vult Glidepath een maaltijd voor: uit de notitie, of de standaardmaaltijd van dat dagdeel.",
+      "read": "Zo’n maaltijd is gemarkeerd als voorstel. Bevestig of wijzig hem in het Logboek.",
+      "calc": "Werkt alleen als ‘KH en insuline uit de Libre-app meetellen’ aan staat. Uit: alleen maaltijden die je bevestigt tellen mee."
+    },
+    "defaultMeals": {
+      "title": "Standaardmaaltijd per dagdeel",
+      "what": "Kies per dagdeel een bestaande maaltijd. Vandaag toont deze tussen Van en Tot als Voorstellen aanstaat. Bij ‘geen’ verschijnt er niets. Je kunt de portie en tijd aanpassen vóór het opslaan of de suggestie voor vandaag op dit apparaat overslaan.",
+      "calc": "De tijden gelden voor Vandaag. Bij een geïmporteerd Libre-eetmoment zonder herkenbare maaltijd blijft de bestaande indeling gelden. Ontbijt 05.00–10.30, lunch 10.30–15.00, avondeten 16.30–20.30. De overige momenten vallen onder Tussendoor."
+    },
+    "basal": {
+      "title": "Langwerkende insuline (vast schema)",
+      "what": "Glidepath zet je vaste dagelijkse dosis langwerkende insuline in het logboek zodra het ingestelde tijdstip voorbij is.",
+      "read": "Tot je hem bevestigt staat er ‘automatisch, nog bevestigen’ bij. Zo blijft een vergeten prik zichtbaar en zegt het logboek niet ‘gezet’ als dat niet zo is.",
+      "calc": "Staat er in Libre langwerkende insuline binnen vier uur van het geplande tijdstip, dan vervalt de openstaande automatische registratie. Heb je al bevestigd, dan blijven beide registraties met hun eigen tijd zichtbaar. Mogelijke dubbelen staan apart voor controle en tellen voorlopig niet mee.",
+      "limits": "Glidepath past de dosis nooit zelf aan en geeft geen advies. Verandert je dosis (bijvoorbeeld van 10 naar 12 EH), pas hem dan hier aan; eerder gelogde dagen blijven zoals ze waren."
+    },
+    "basalEnabled": {
+      "title": "Automatisch loggen",
+      "what": "Aan: elke dag na het tijdstip een automatische dosis in je logboek. Uit: er wordt niets meer toegevoegd; wat al gelogd is blijft staan."
+    },
+    "basalType": {
+      "title": "Soort insuline",
+      "what": "Alleen langwerkende (basale) soorten uit de Bibliotheek. Zo telt de dosis als basaal in je totalen."
+    },
+    "basalUnits": {
+      "title": "Eenheden",
+      "what": "De dosis die je elke dag zet, zoals afgesproken met je diabetesteam. Glidepath rekent hier niets mee uit."
+    },
+    "basalTime": {
+      "title": "Tijdstip",
+      "what": "Het tijdstip waarop je de insuline meestal zet. Na dit tijdstip verschijnt de automatische dosis; zet je eerder, tik dan op Vandaag op ‘Nu gezet’."
+    },
+    "dose": {
+      "title": "Rekenhulp dosis",
+      "what": "Een rekenhulp voor een dosis. Hij staat standaard uit en rekent alleen met waarden die jij invult.",
+      "read": "Aangezet zie je in het Logboek een voorstel met de hele berekening erbij. Jij beslist altijd zelf.",
+      "watch": "Vul alleen waarden in die je met je diabetesteam hebt afgesproken. Actieve insuline (IOB), beweging, ziekte, alcohol en vet/eiwit worden niet meegenomen.",
+      "calc": "KH ÷ KH-ratio + (glucose − streefwaarde) ÷ correctiefactor, afgerond op je pen-stap, nooit onder 0. Zonder negatieve correctie telt het correctiedeel alleen als het positief is. Glucose = je vingerprik, anders de laatste sensorwaarde tot 20 minuten ervoor (dan met een melding).\n\nGeen getal als: er geen glucosewaarde is; je vingerprik, de sensorwaarde of de laagste sensorwaarde van 30 minuten ervoor tot 5 minuten erna onder je laaggrens ligt (nooit lager dan 3,9 mmol/L); KH-ratio, correctiefactor of streefwaarde ontbreekt; het moment meer dan 30 minuten van nu af ligt; je KH niet als compleet hebt bevestigd; er onbevestigde insuline uit de Libre-app in de werkingsduur staat; of de uitkomst boven je maximum komt. Een eerdere dosis binnen de werkingsduur wordt niet afgetrokken maar als waarschuwing getoond.",
+      "limits": "Geen medisch hulpmiddel. Het voorstel wordt nergens vanzelf opgeslagen of verstuurd.",
+      "source": "src/dose.ts; keuze van de eigenaar (17 december 2026) om de rekenhulp als opt-in te houden."
+    },
+    "doseEnabled": {
+      "title": "Rekenhulp tonen",
+      "what": "Aan: het Logboek toont bij een moment een voorstel volgens de rekenhulp. Uit (standaard): geen voorstel."
+    },
+    "doseTarget": {
+      "title": "Streefwaarde",
+      "what": "De glucosewaarde waar de correctie naartoe rekent. Vul alleen in wat je met je diabetesteam hebt afgesproken.",
+      "calc": "Toegestaan 4 tot 12 mmol/L. Zonder streefwaarde geeft de rekenhulp geen getal."
+    },
+    "roundTo": {
+      "title": "Afronden op",
+      "what": "De stap van je pen: 0,5 EH (halve-eenhedenpen) of 1 EH."
+    },
+    "maxDose": {
+      "title": "Waarschuwing boven",
+      "what": "Komt de uitkomst boven dit aantal eenheden, dan geeft de rekenhulp geen getal maar alleen de reden.",
+      "calc": "Toegestaan 1 tot 100 EH. Leeg = geen maximum."
+    },
+    "negativeCorrection": {
+      "title": "Negatieve correctie",
+      "what": "Aan: bij glucose onder je streefwaarde wordt de maaltijddosis verlaagd. Uit: de correctie is nooit negatief.",
+      "watch": "Onder je laaggrens geeft de rekenhulp hoe dan ook geen getal."
+    },
+    "ratios": {
+      "title": "KH-ratio en correctiefactor per dagdeel",
+      "what": "Per tijdvak je KH-ratio en correctiefactor. Een regel geldt vanaf zijn tijd tot de volgende regel.",
+      "read": "De eerste regel begint om 00:00. Tijden lopen op.",
+      "calc": "1 tot 8 regels. Ontbreekt een waarde in de regel van dat moment, dan geeft de rekenhulp geen getal en zegt welke waarde mist."
+    },
+    "carbRatio": {
+      "title": "KH-ratio",
+      "what": "Hoeveel gram koolhydraten 1 eenheid insuline dekt. KH-ratio 10 = 1 EH per 10 g.",
+      "calc": "Toegestaan 1 tot 100 g per EH."
+    },
+    "correction": {
+      "title": "Correctiefactor",
+      "what": "Hoeveel je glucose ongeveer daalt door 1 eenheid insuline.",
+      "calc": "Opgeslagen in mmol/L per EH; toegestaan 0,2 tot 20. In mg/dL-stand omgerekend met factor 18,016."
+    },
+    "mealAssistant": {
+      "title": "Maaltijdassistent",
+      "what": "Hier kies je of Glidepath een AI-dienst mag gebruiken om bij een gerechtnaam en foto een recept te zoeken en je portie te schatten. Standaard staat alles uit; dan werkt de assistent alleen lokaal.",
+      "read": "‘Gebruik OpenAI voor foto en recept’ geeft toestemming om de gerechtnaam en een verkleinde foto naar OpenAI te sturen als je op de zoekknop drukt. Claude (Anthropic) is beschikbaar voor losse analyses. Het extra controlevinkje bij bewaren kun je hier overslaan.",
+      "watch": "Een AI-aanvraag kan geld kosten. Een voorstel blijft een schatting: controleer producten en grammen voor je bewaart. Zet de toestemming uit en sla op om hem in te trekken.",
+      "calc": "De server controleert de toestemming bij elke aanvraag opnieuw. Alleen gerechtnaam en verkleinde foto gaan mee; servies, wegingen en gezondheidswaarden niet. Gevalideerde voorstellen worden versleuteld bewaard (maximaal 128, 30 dagen bruikbaar) zodat dezelfde foto met dezelfde naam geen nieuwe aanvraag geeft.",
+      "limits": "Een foto geeft geen betrouwbaar gewicht, geen verborgen olie en geen exact recept. Geschatte porties tellen niet mee in de rekenhulp voor een dosis.",
+      "source": "Uitleg → Eten en koolhydraten loggen, en Privacy en je gegevens."
+    },
+    "tableware": {
+      "title": "Mijn servies en wegingen",
+      "what": "Je eigen borden, kommen en glazen, zodat Glidepath een portie op een foto beter kan schatten, en de porties die je zelf hebt gewogen.",
+      "read": "Meet bij een bord de diameter van de bovenrand, bij een kom of glas ook de inhoud tot de rand in ml. Per soort kies je één standaard.",
+      "watch": "Een weging telt alleen als je bij een fotovoorstel zelf ‘Onthoud als weging’ kiest. Een maaltijd bewaren of aanpassen leert niets.",
+      "calc": "Bij dezelfde receptbron, hetzelfde servies en dezelfde vulling gebruikt Glidepath de mediaan van maximaal vijf recente wegingen. Bij een grote afwijking vervalt de persoonlijke correctie en zie je een waarschuwing. Maximaal 20 stuks servies en 50 combinaties van wegingen.",
+      "limits": "Hoogte, dichtheid en perspectief op een foto blijven onzeker. Servies en wegingen blijven op je eigen server en gaan niet mee naar een AI-dienst."
+    }
+  }
+}

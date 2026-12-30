@@ -1,0 +1,690 @@
+{
+  "title": "Strength",
+  "tab": {
+    "start": "Start",
+    "programma": "Programme",
+    "oefeningen": "Exercises",
+    "voortgang": "Progress"
+  },
+  "weekday": {
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday",
+    "7": "Sunday"
+  },
+  "failed": "That did not work. Please try again.",
+  "nextUp": "Next session",
+  "nextOn": "Next session, {day}",
+  "daySum": {
+    "one": "{count} exercise, about {minutes} minutes",
+    "other": "{count} exercises, about {minutes} minutes"
+  },
+  "startTraining": "Start session",
+  "change": {
+    "up": "heavier",
+    "down": "lighter"
+  },
+  "welcome": "Your strength training in one place",
+  "welcomeText": "Build your programme, log your sets while you train and let your coach adjust it every week.",
+  "chooseStart": "Choose a starting programme",
+  "chooseTemplate": "Choose this programme",
+  "templateNote": "You can change everything afterwards. Exercises on equipment you switched off are replaced. New or out of practice? Do 2 sets per exercise for the first two weeks.",
+  "toEquipment": "Set up equipment",
+  "freeTraining": "Free session",
+  "logPast": "Log a past session",
+  "continue": "Continue",
+  "training": "Session",
+  "trainings": "Sessions",
+  "date": "Date",
+  "startTime": "Start time",
+  "minutes": "Duration in minutes",
+  "future": "This session is still in the future.",
+  "unlogged": "Not logged yet",
+  "unloggedText": "These workouts are on your watch. Fill in what you did and they are linked at once.",
+  "logThis": "Log sets",
+  "min": "{count} min",
+  "thisWeek": "This week",
+  "volume": "Weight lifted",
+  "recent": "Recent sessions",
+  "older": "Older",
+  "setCount": {
+    "one": "{count} set",
+    "other": "{count} sets"
+  },
+  "prs": {
+    "one": "{count} record",
+    "other": "{count} records"
+  },
+  "busy": "Session in progress",
+  "busyPast": "Not saved yet",
+  "busyElsewhere": "Started on another device",
+  "busySets": {
+    "one": "{count} set done",
+    "other": "{count} sets done"
+  },
+  "resume": "Resume",
+  "waitingTitle": "Session is waiting for a connection",
+  "waitingText": "{name} is safe on this device and will be sent when there is a connection.",
+  "sendNow": "Send now",
+  "todayBusy": "Session still in progress",
+  "todayPlanned": {
+    "one": "On your programme today, {count} exercise",
+    "other": "On your programme today, {count} exercises"
+  },
+  "fromCoach": "Proposal from your coach",
+  "proposalWaiting": "Review the changes",
+  "proposalAdjust": "Adjust {name}",
+  "proposalNew": "New programme: {name}",
+  "accept": "Accept",
+  "reject": "Reject",
+  "acceptNote": "Your current version is kept and can be put back.",
+  "acceptNewNote": "Your current programme is kept under other programmes.",
+  "exerciseCount": {
+    "one": "{count} exercise",
+    "other": "{count} exercises"
+  },
+  "diff": {
+    "newDay": "new session",
+    "goneDay": "session removed",
+    "renamed": "was called {from}",
+    "weekday": "now on {day}",
+    "none": "none",
+    "place": {
+      "gym": "now in the gym",
+      "home": "now at home"
+    }
+  },
+  "part": {
+    "sets": "sets",
+    "min": "minimum",
+    "max": "maximum",
+    "rest": "rest",
+    "kg": "weight",
+    "rir": "in reserve",
+    "note": "note"
+  },
+  "anyDay": "No fixed day",
+  "coach": {
+    "title": "Ask your coach",
+    "text": "Paste this into Claude or ChatGPT with your Glidepath connection. A proposal appears here and changes nothing until you accept it. You can also ask: \"I want to train in my home gym for 30 minutes today, set something up.\"",
+    "review": "You are my strength coach. Look in Glidepath at my strength programme, the sets I logged in recent weeks and my profile, recovery and other training. Tell me briefly what goes well and what lags behind. If a change is needed, use propose_strength_program for at most three small changes, with the reason. If things go well, say so and leave the programme as it is. Take my other sports into account. If I am ill or in pain, do not increase anything.",
+    "new": "You are my strength coach. Look in Glidepath at my sports profile, goals, other training and the exercises my gym allows. Ask me at most three questions and always ask about injuries and how many days I really manage. Then use propose_strength_program to prepare a strength programme that fits my week.",
+    "copy": "Copy question",
+    "copied": "Copied",
+    "select": "Selected. Copy the text yourself."
+  },
+  "disclaimer": "General technique cues, not physiotherapy. Breathe out on the hardest part and do not hold your breath. Stop when it hurts. Do you have diabetic eye damage, high blood pressure or reduced feeling in your feet? Ask your care team about heavy lifting first. Glucose is shown for information only.",
+  "backKeep": "Back, the session keeps running",
+  "finish": "Finish",
+  "finishAll": "Finish session",
+  "saveTraining": "Save session",
+  "onDevice": "Kept on this device, will be sent when possible",
+  "stored": "Everything saved",
+  "noStorage": "This device cannot keep a copy. Leave this screen open.",
+  "exercises": "Exercises",
+  "exercise": "Exercise",
+  "add": "Add",
+  "addExercise": "Add exercise",
+  "skipped": "skipped",
+  "emptyTitle": "What will you do?",
+  "emptyText": "Choose your first exercise. Your weight from last time is ready.",
+  "today": "Today {kg} kg × {goal}.",
+  "todayNoKg": "Today {goal}.",
+  "why": {
+    "first": "First time. Choose a weight you can lift neatly for the minimum with 2 or 3 left.",
+    "program": "As set in your programme.",
+    "up": "You reached the maximum in every set, so one step up.",
+    "same": "Not a step up yet. Go for the number shown.",
+    "down": "Below the minimum twice, so a little lighter.",
+    "break": "More than three weeks ago, so ease back in.",
+    "ill": "You logged illness, so no increase.",
+    "cap": "You reach the maximum in every set. Choose a harder variation or add weight.",
+    "easy": "You had at least 4 left in every set, so one step up.",
+    "recover": "You have just been ill, so ease back in.",
+    "pain": "This hurt last time, so lighter. If it hurts again, stop and swap it.",
+    "firstBody": "First time. Start easy and keep 2 or 3 in reserve.",
+    "capBand": "You reach the maximum in every set. Use a stronger band or shorten it."
+  },
+  "lastTime": "{date}:",
+  "lastDone": "Last done on {date}",
+  "eachSide": "per side",
+  "restShort": "rest {time}",
+  "keepRir": {
+    "one": "keep {count} in reserve",
+    "other": "keep {count} in reserve"
+  },
+  "kgLabel": {
+    "kg": "Weight (kg)",
+    "hand": "Per dumbbell (kg)",
+    "body": "Added weight (kg)",
+    "help": "Assistance (kg)",
+    "time": "Weight (kg)"
+  },
+  "reps": "Repetitions",
+  "repsSide": "Repetitions per side",
+  "time": "Time",
+  "repsOnly": "{reps} reps",
+  "helpShort": "assist",
+  "less": "Lower {what}",
+  "more": "Higher {what}",
+  "checkNumbers": "Check the numbers.",
+  "weightMissing": "Enter the weight. No added weight? Then enter 0.",
+  "setDone": "Set {n} done",
+  "warmDone": "Warm-up set done",
+  "warmup": "Warm-up set, does not count",
+  "warmShort": "Wu",
+  "warmHint": "Warm up first? Tap when done.",
+  "startClock": "Start clock",
+  "stopClock": "Stop and save",
+  "removeSet": "Delete set",
+  "editSet": "Edit set: {set}",
+  "barWeight": "Weight of the bar",
+  "bar": "bar {kg} kg",
+  "barOnly": "Lighter than the bar",
+  "emptyBar": "Just the bar",
+  "perSide": "Per side {plates}",
+  "platesLeft": "({kg} kg does not fit)",
+  "next": "Next: {name}",
+  "extraSet": "One more set",
+  "asPlanned": "Everything as planned",
+  "swap": "Swap",
+  "swapTitle": "Instead of {name}",
+  "skip": "Skip",
+  "takeOut": "Remove",
+  "how": "How to do it",
+  "addNote": "Own note, such as your seat position",
+  "rest": "rest",
+  "restLess": "15 seconds less rest",
+  "restMore": "15 seconds more rest",
+  "restSkip": "Go on",
+  "rirAsk": "How many more could you have done with good form?",
+  "rirLeft": "{count} left",
+  "finishTitle": "Finish session",
+  "finishSum": {
+    "one": "{count} set in {time}.",
+    "other": "{count} sets in {time}."
+  },
+  "finishOpen": {
+    "one": "{count} exercise is not complete. That is fine.",
+    "other": "{count} exercises are not complete. That is fine."
+  },
+  "finishNone": "You have not logged a set yet.",
+  "effort": "How hard was it?",
+  "effortHint": "1 is very easy, 10 is all out. Your coach uses this to adjust.",
+  "noteLabel": "Note",
+  "finishNote": "For example: knee felt stiff",
+  "drop": "Discard",
+  "dropAsk": "Discard this session? Your sets will be gone.",
+  "dropChanges": "Do not save",
+  "dropChangesAsk": "Stop without saving?",
+  "pain": "This hurt",
+  "painText": "Choose something that does not hurt. Next time you start lighter, and your coach sees it too. If it is no better after 2 weeks or comes back, see your physiotherapist or doctor.",
+  "short": "Short on time",
+  "ownStep": "Smallest step in kg on this machine",
+  "painShort": "hurt",
+  "brake": {
+    "pain": {
+      "title": "{exercise} keeps hurting",
+      "text": "This hurt in 2 of your last 3 sessions. Swap it and have a physiotherapist take a look.",
+      "short": "An exercise keeps hurting"
+    },
+    "ill": {
+      "title": "Get well first",
+      "text": "You logged an illness. Skip strength training until you feel well again.",
+      "short": "You are ill, skip today"
+    },
+    "return": {
+      "title": "Ease back in",
+      "text": "This is your first strength session after a break or illness. Do one set less per exercise and keep 3 in reserve.",
+      "short": "Ease back in after your break"
+    },
+    "hardDays": {
+      "title": "Three hard days in a row",
+      "text": "You get stronger from the rest after the work. Take today off or keep it really light.",
+      "short": "Three hard days in a row, take a rest"
+    },
+    "allOut": {
+      "title": "Nearly all-out twice",
+      "text": "Your last two strength sessions were a 9 or 10. Keep 3 reps in reserve in every set next time.",
+      "short": "Keep 3 reps in reserve in every set"
+    },
+    "longRun": {
+      "title": "You ran further than usual",
+      "text": "You ran {new} km, and your longest in the 30 days before was {old} km. Go easy on your legs or train your upper body.",
+      "short": "Long run done, go easy on your legs"
+    },
+    "sets": {
+      "title": "A lot more for {muscle}.",
+      "text": "This is {new} sets a week, and your highest week was {old}. Add no more than 2 sets a week.",
+      "short": "You did many extra sets this week"
+    },
+    "jump": {
+      "title": "Big jump",
+      "text": "Your heaviest in the last six weeks was {old} kg, and this says {new} kg. Is that right? One step up is the better choice.",
+      "help": "Your least assistance in the last six weeks was {old} kg, and this says {new} kg. Is that right? One step less is the better choice."
+    },
+    "now": {
+      "title": "Stop this exercise"
+    }
+  },
+  "brakeOk": "Got it",
+  "brakeRight": "That is right",
+  "brakeNote": "A rule of thumb, not an injury prediction.",
+  "flags": {
+    "title": "Pain: what now?",
+    "stop": {
+      "lead": "Stop at once",
+      "text": "if pain is sharp or increasing, or changes how you move."
+    },
+    "emergency": {
+      "lead": "Call 112",
+      "text": "for chest pain or pressure that does not go away, spreads to your arm, jaw, neck or back, or comes with sweating, nausea, dizziness or breathlessness. Also for back pain with weakness or numbness in both legs, numbness around your genitals or anus, or sudden trouble with your bladder or bowels."
+    },
+    "doctor": {
+      "lead": "Call your doctor or out-of-hours service the same day",
+      "text": "if you heard a crack, something looks out of place, you cannot put weight on it, or a limb is numb, cold or blue."
+    },
+    "physio": {
+      "lead": "See your physiotherapist or doctor",
+      "text": "if pain is no better after 2 weeks, keeps coming back or wakes you at night."
+    },
+    "shaky": {
+      "lead": "Shaky or sweaty without chest pain?",
+      "text": "Stop and follow the agreements with your care team."
+    }
+  },
+  "help": {
+    "brake": {
+      "title": "When Glidepath tells you to slow down",
+      "what": "Fixed rules that check whether you build up too fast: recurring pain, illness, coming back after a break, a big jump in weight, three hard days in a row, two nearly all-out sessions, a much longer run and many extra sets.",
+      "calc": "Pain: 2 of the last 3 times within 42 days. Jump: more than 2 steps and 10% above your heaviest of 6 weeks. Hard day: peak training effect from 4 or effort from 8. Long run: more than 10% and 1 km longer than the longest of 30 days. Sets: at least 4 and 30% more than your highest of the last four weeks.",
+      "limits": "Cautious rules of thumb. Only the long run rule rests on a large study among runners. No message does not prove it is safe, and with too little data it stays silent.",
+      "source": "Long run: cohort of about 5,200 runners, pmc.ncbi.nlm.nih.gov/articles/PMC12421110. The other limits are judgement."
+    },
+    "coach": {
+      "title": "Your coach and your programme",
+      "what": "Your connected assistant reads your programme, your sets and your watch data and can propose a change. It cannot change your programme itself.",
+      "read": "A proposal appears at the top of Strength with the reason and every change. Accepting makes it a new version. You can always put the old one back.",
+      "limits": "A remote coach cannot see your technique. With pain or lasting complaints, see a physiotherapist or doctor."
+    },
+    "target": {
+      "title": "The suggested weight",
+      "what": "Glidepath looks at your last time. If you reached the maximum repetitions in every set, one step is added. Otherwise the weight stays and you try one more repetition.",
+      "watch": "It is a fixed rule, not a judgement of how you feel today. Feel free to change the weight.",
+      "calc": "Double progression, from the weight you used in at least half of your sets. With 4 or more left in every set, also one step up. Below the minimum in half of your sets twice: about 5% lighter. After more than 21 days 10%, 42 days 20% and 84 days 30% lighter. The first time after illness or pain 10% lighter. A fixed weight in a newer programme version takes priority, but not above that limit."
+    },
+    "max": {
+      "title": "Estimated maximum",
+      "what": "The weight you could probably lift once. It makes sets with different weights and repetitions comparable.",
+      "calc": "Epley formula: weight × (1 + repetitions / 30), only up to 12 repetitions. Warm-up sets do not count.",
+      "limits": "An estimate. There is no need to try this weight. Numbers from different machines cannot be compared."
+    },
+    "muscle": {
+      "title": "Sets per muscle",
+      "what": "How many working sets a muscle group gets. It shows what gets a lot and what gets little attention.",
+      "calc": "The main muscle of an exercise counts 1 per set, helping muscles 0.5. Warm-up sets and cardio do not count."
+    },
+    "link": {
+      "title": "Link with your watch",
+      "what": "Just start a strength or CrossFit workout on your watch. Glidepath links it to your sets when the times overlap.",
+      "calc": "The workout with most overlap, from half of the shorter of the two. Running, walking, cycling, swimming and rowing are skipped. Your own choice always takes priority."
+    },
+    "chart": {
+      "title": "Heart rate and glucose per set",
+      "what": "The line of your watch and your sensor during the session. Each mark is a finished set, the numbers match the exercises below.",
+      "limits": "Sensor glucose lags behind blood glucose, more during exercise. Wrist heart rate is less accurate during strength training."
+    },
+    "volume": {
+      "title": "Weight lifted",
+      "what": "Weight times repetitions, added up over all working sets. With a dumbbell in each hand both count. Warm-up sets, bands, your own body weight and the help of an assisted machine do not count."
+    }
+  },
+  "all": "All",
+  "search": "Find exercise, muscle or equipment",
+  "nothingFound": "Nothing found.",
+  "alternatives": "Similar exercises",
+  "allExercises": "All exercises",
+  "figure": "Drawn explanation of {name}",
+  "play": "Play movement",
+  "pause": "Pause movement",
+  "begin": "Start",
+  "end": "End",
+  "noFigure": "No drawing for an own exercise.",
+  "muscles": "Muscles",
+  "equipmentShort": "Equipment",
+  "noEquipment": "No equipment",
+  "ownVideo": "My video",
+  "findVideo": "Find video on YouTube",
+  "videoQuery": "proper form",
+  "ownNote": "Own note",
+  "noteHint": "For example: seat at 4, narrow grip",
+  "videoLink": "Link to a video",
+  "noteAndVideo": "Note and video",
+  "found": {
+    "one": "{count} exercise",
+    "other": "{count} exercises"
+  },
+  "inProgram": "in programme",
+  "todayWord": "today",
+  "notAvailable": "Equipment is off",
+  "showAll": "Also show exercises on equipment that is off",
+  "gear": "Equipment in my gym",
+  "gearCount": "{on} of {total} on",
+  "gearText": "Switch off what is missing. Those exercises disappear here, when swapping and for your coach.",
+  "gearSaved": "Saved. You can now do {count} exercises.",
+  "group": {
+    "free": "Free weights",
+    "machine": "Machines",
+    "cable": "Cables",
+    "body": "Bodyweight",
+    "cardio": "Cardio"
+  },
+  "newOwn": "Own exercise",
+  "editOwn": "Edit own exercise",
+  "removeOwnAsk": "Delete {name}? Logged sets are kept.",
+  "name": "Name",
+  "mainMuscle": "Main muscle",
+  "counting": "How you count",
+  "step": "Smallest step in kg",
+  "load": {
+    "kg": "Total weight and repetitions",
+    "hand": "Weight per hand and repetitions",
+    "body": "Repetitions only",
+    "help": "Assistance and repetitions",
+    "time": "Time"
+  },
+  "myProgram": "My programme",
+  "fromScratch": "Start with an empty programme",
+  "programName": "Name of your programme",
+  "dayName": "Session {n}",
+  "addDay": "Session",
+  "fixedDay": "Fixed day",
+  "version": "Version {n}, since {when}",
+  "versionShort": "Version {n}",
+  "byCoach": "by your coach",
+  "byYou": "by you",
+  "noItems": "No exercises yet.",
+  "up": "Move {name} up",
+  "down": "Move {name} down",
+  "removeItem": "Remove {name}",
+  "removeDay": "Delete session",
+  "removeDayAsk": "Remove {name} from your programme?",
+  "sets": "Sets",
+  "restSeconds": "Rest (seconds)",
+  "repsMin": "Repetitions from",
+  "repsMax": "up to",
+  "secondsMin": "Seconds from",
+  "secondsMax": "up to",
+  "rangeHint": "When you reach the maximum in every set, Glidepath suggests one step heavier next time.",
+  "rangeError": "The maximum is below the minimum.",
+  "kgFixed": "Fixed weight (kg)",
+  "rirField": "Repetitions in reserve",
+  "kgHint": "Leave the weight empty to go by your previous session.",
+  "itemNote": "Instruction",
+  "apply": "Done",
+  "balance": "Sets per muscle in your programme",
+  "balanceText": "When you do every session once. A muscle that helps counts half.",
+  "emptyDay": "Add at least one exercise to every session.",
+  "saveProgram": "Save programme",
+  "undo": "Undo",
+  "moreProgram": "Versions and other programmes",
+  "versions": "Earlier versions",
+  "active": "Active now",
+  "putBack": "Put back",
+  "otherPrograms": "Other programmes",
+  "activate": "Use",
+  "removeProgramAsk": "Delete {name}? Your logged sessions are kept.",
+  "newProgram": "Another starting programme",
+  "newProgramText": "Your current programme is kept.",
+  "noProgress": "Nothing to show yet",
+  "noProgressText": "After your first session you see your progress per exercise here.",
+  "perExercise": "Per exercise",
+  "measure": {
+    "kg": "estimated maximum for 1 repetition",
+    "hand": "estimated maximum per dumbbell",
+    "body": "most repetitions",
+    "help": "least assistance",
+    "time": "longest time"
+  },
+  "since": "On {date} this was {value}.",
+  "onePoint": "After the next time you will see a line here.",
+  "repsUnit": "repetitions",
+  "chartAria": "{name}: from {from} to {to} over {count} sessions",
+  "weeksTitle": "Sessions per week",
+  "weeksAria": "Sessions per week, oldest first: {list}",
+  "perMuscle": "Sets per muscle",
+  "perMuscleText": "Weekly average over the last four full weeks.",
+  "records": "Records",
+  "noRecords": "Your first time is the starting point. After that your records appear here.",
+  "record": {
+    "kg": "{value} kg, was {before} kg",
+    "max": "estimated max {value} kg, was {before} kg",
+    "reps": "{value} reps, was {before}",
+    "seconds": "{value}, was {before}",
+    "help": "{value} kg assistance, was {before} kg"
+  },
+  "wellDone": "Well done",
+  "suuntoLater": "Your heart rate appears here once your watch has synced.",
+  "duration": "Duration",
+  "effortShort": "Effort",
+  "outOfTen": "out of 10",
+  "heart": "Heart rate",
+  "maxHr": "highest {bpm}",
+  "energy": "Energy",
+  "glucose": "Glucose",
+  "glucoseIn": "Glucose ({unit})",
+  "lowest": "Lowest {during}, 6 hours after {after}",
+  "chartTitle": "Heart rate and glucose per set",
+  "chartSession": "Average heart rate {hr}, lowest glucose {low}. Marks are finished sets.",
+  "whatYouDid": "What you did",
+  "planned": "Planned {plan}",
+  "notPlanned": "Not planned",
+  "notDone": "Not done: {list}",
+  "watch": "Watch workout",
+  "linkedAuto": "Linked automatically to {name}, {when}.",
+  "linkedHand": "Linked by you to {name}, {when}.",
+  "toWorkout": "View workout",
+  "linkWait": "No workout found at this time yet. Linking happens by itself after syncing.",
+  "linkNone": "You removed the link.",
+  "chooseWorkout": "Choose watch workout",
+  "noWorkout": "No link",
+  "editSession": "Edit sets",
+  "finishFirst": "Finish the session that is still open first.",
+  "removeSession": "Delete session",
+  "removeAsk": "Delete this session with all its sets? The watch workout stays.",
+  "brief": {
+    "title": "Home and extra",
+    "text": "Separate sessions next to your programme, for your home gym or a rest day. Your programme does not move along.",
+    "start": "Start",
+    "add": "Add",
+    "own": "Make your own session",
+    "name": "Home session",
+    "save": "Save session",
+    "remove": "Delete session",
+    "proposal": "{name}",
+    "today": "Separate session for today, {count} exercises",
+    "home": "At home",
+    "done": "{count} sets in {minutes} minutes.",
+    "gear": "Do you have a home gym? Switch on what is there and you get sessions that fit.",
+    "toGear": "Set home equipment",
+    "startNow": "Start now",
+    "keep": "Keep",
+    "keepNote": "Start now does not keep it. Keep adds it to Home and extra. Your programme stays as it is."
+  },
+  "gearHome": "Equipment at home",
+  "gearHomeText": "Switch on what you have at home. Home sessions, the Home filter and your coach stick to that.",
+  "notAtHome": "Not switched on at home",
+  "where": "Where",
+  "place": {
+    "gym": "Gym",
+    "home": "Home"
+  },
+  "toGo": "± {minutes} min left",
+  "getReady": "Starts in {count}",
+  "sideOne": "Side 1 done",
+  "sideTwo": "Side 2 done, save",
+  "thumb": {
+    "up": "Thumbs up",
+    "down": "Thumbs down",
+    "exercise": "Like this exercise?",
+    "session": "How was this training?",
+    "whole": "whole training",
+    "liked": "thumbs up",
+    "disliked": "thumbs down"
+  },
+  "game": {
+    "title": "Your streak",
+    "change": "Change",
+    "settings": "Goal and challenge",
+    "save": "Save",
+    "hide": "Hide play elements",
+    "hidden": "Streak, badges and challenges are off.",
+    "show": "Switch on again",
+    "streak": {
+      "one": "week in a row on target",
+      "other": "weeks in a row on target"
+    },
+    "best": {
+      "one": "Longest streak: {count} week",
+      "other": "Longest streak: {count} weeks"
+    },
+    "weekMet": "Weekly goal reached. Resting is fine now too.",
+    "weekOff": "This week does not count. Your streak stays.",
+    "weekLeft": {
+      "one": "{count} more training day for your weekly goal.",
+      "other": "{count} more training days for your weekly goal."
+    },
+    "weekOf": "Week of {date}",
+    "state": {
+      "met": "goal reached, {days} training days",
+      "off": "week off or ill, does not count",
+      "missed": "{days} of {goal} training days",
+      "open": "still running, {days} of {goal} training days"
+    },
+    "goal": "Goal per week",
+    "goalDays": {
+      "one": "{count} training day",
+      "other": "{count} training days"
+    },
+    "goalNote": "Five is the maximum: training every day earns nothing extra. An illness in your journal does not break your streak.",
+    "pause": "Take this week off",
+    "resume": "Undo week off",
+    "pauseLast": "Last week was a week off",
+    "month": "Challenge this month",
+    "noChallenge": "No challenge",
+    "pickChallenge": "Choose a monthly challenge",
+    "won": "Done",
+    "challenge": {
+      "core4": "4 core sessions",
+      "core6": "6 core sessions",
+      "home4": "4 sessions at home",
+      "home8": "8 sessions at home",
+      "days6": "6 training days",
+      "days10": "10 training days",
+      "new3": "3 exercises you never did before",
+      "new5": "5 exercises you never did before"
+    },
+    "badges": "Badges",
+    "noBadges": "You get your first badge after your first training.",
+    "next": "Up next",
+    "newBadge": "New badge: {name}",
+    "streakNow": {
+      "one": "Weekly goal reached: {count} week in a row.",
+      "other": "Weekly goal reached: {count} weeks in a row."
+    },
+    "badge": {
+      "sessions": {
+        "one": "First training",
+        "other": "{level} trainings"
+      },
+      "kilos": {
+        "one": "{level} kg lifted",
+        "other": "{level} kg lifted"
+      },
+      "streak": {
+        "one": "{level} week in a row",
+        "other": "{level} weeks in a row"
+      },
+      "home": {
+        "one": "{level} home session",
+        "other": "{level} home sessions"
+      },
+      "core": {
+        "one": "{level} core session",
+        "other": "{level} core sessions"
+      },
+      "variety": {
+        "one": "{level} exercise done",
+        "other": "{level} different exercises"
+      },
+      "pullup": "First pull-up",
+      "rest": "Rested well and back",
+      "challenge": {
+        "one": "First monthly challenge",
+        "other": "{level} monthly challenges"
+      }
+    },
+    "lifted": "lifted",
+    "total": "in total",
+    "like": "About as heavy as {thing}.",
+    "tons": "Per week, in thousands of kilos.",
+    "tonsAria": "Lifted per week, in thousands of kilos: {list}",
+    "thing": {
+      "cat": {
+        "one": "a cat",
+        "other": "{count} cats"
+      },
+      "bike": {
+        "one": "a bicycle",
+        "other": "{count} bicycles"
+      },
+      "washer": {
+        "one": "a washing machine",
+        "other": "{count} washing machines"
+      },
+      "motor": {
+        "one": "a motorbike",
+        "other": "{count} motorbikes"
+      },
+      "horse": {
+        "one": "a horse",
+        "other": "{count} horses"
+      },
+      "car": {
+        "one": "a small car",
+        "other": "{count} small cars"
+      },
+      "hippo": {
+        "one": "a hippo",
+        "other": "{count} hippos"
+      },
+      "rhino": {
+        "one": "a rhino",
+        "other": "{count} rhinos"
+      },
+      "elephant": {
+        "one": "an elephant",
+        "other": "{count} elephants"
+      },
+      "trex": {
+        "one": "a T. rex",
+        "other": "{count} T. rexes"
+      },
+      "bus": {
+        "one": "a city bus",
+        "other": "{count} city buses"
+      },
+      "plane": {
+        "one": "a Boeing 737",
+        "other": "{count} Boeing 737s"
+      },
+      "whale": {
+        "one": "a blue whale",
+        "other": "{count} blue whales"
+      }
+    }
+  }
+}

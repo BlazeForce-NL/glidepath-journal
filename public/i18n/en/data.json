@@ -1,0 +1,484 @@
+{
+  "release": {"title":"GlidePath version","schema":"Database schema","local":"Local version"},
+  "live": {
+    "title": "LibreLinkUp",
+    "intro": "GlidePath can check for sensor readings every minute, even with this page closed. Your phone and LibreLinkUp must share the readings first.",
+    "open": "Connect LibreLinkUp",
+    "account": "Use a separate follower account that sees only your readings. Check this in the LibreLinkUp app first.",
+    "email": "Follower email",
+    "password": "Follower password",
+    "storage": "GlidePath stores your login encrypted on this server to fetch readings from Abbott. This unofficial connection may stop working. You can disconnect at any time.",
+    "submit": "Check and connect",
+    "checking": "Checking connection…",
+    "cancel": "Cancel",
+    "today": "View Today",
+    "refresh": "Refresh status",
+    "remove": "Disconnect",
+    "confirm": "Stop syncing and remove the saved login? Your readings will be kept.",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "on": {
+      "one": "Connected · checking every minute",
+      "other": "Connected · checking every {minutes} minutes"
+    },
+    "last": "Latest reading {time} · last successful check {check}",
+    "failed": "Sync failed. Retrying around {time}. Check your follower account in LibreLinkUp.",
+    "locked": "Unable to open the saved account. Please reconnect.",
+    "retry": "Please try again from {time}.",
+    "error": {
+      "invalid": "Check your follower email and password.",
+      "action": "Open the LibreLinkUp app and finish signing in first.",
+      "limited": "Too many requests. Please wait.",
+      "missing": "No shared sensor found. Accept the invitation in LibreLinkUp.",
+      "multiple": "This account follows multiple people. Use an account that follows only you.",
+      "changed": "The followed person changed. Check the connection in LibreLinkUp.",
+      "busy": "Already connected or checking. Refresh the page.",
+      "empty": "No valid readings received. Check the latest reading in LibreLinkUp.",
+      "storage": "The server cannot store the login securely. Check storage.",
+      "unavailable": "Connection unavailable. Check your internet and refresh the page."
+    }
+  },
+  "withSettings": "Include all settings",
+  "withPhotos": "Include photos of referenced recipes",
+  "saveFile": "Download JSON file",
+  "scopeHelp": "A period includes records with their sources, health entry history and referenced recipes. Full exports also include the entire library, photos and settings.",
+  "scopeCount": "This file includes {photos} photos and {settings} settings. Check the contents before sharing.",
+  "scopeMismatch": "Check your dates and export selection.",
+  "preparing": "Preparing export…",
+  "kicker": "Data",
+  "title": "Imports and sources",
+  "intro": "Add LibreView exports (CSV) and Suunto workouts (JSON). Duplicate readings are skipped; the original file is kept.",
+  "unknown": "unknown: could not load the status, refresh the page",
+  "noConnection": "no connection",
+  "type": {
+    "libreview_csv": "LibreView",
+    "suunto_json": "Suunto",
+    "librelinkup": "LibreLinkUp",
+    "suunto_api": "Suunto connection",
+    "garmin_api": "Garmin connection"
+  },
+  "proposals": {
+    "title": {
+      "one": "Is this right? ({count})",
+      "other": "Is this right? ({count})"
+    },
+    "loadFailed": "Suggestions from your assistant could not be loaded ({error}). There may be suggestions waiting.",
+    "retry": "Try again",
+    "accept": "Correct",
+    "reject": "Discard",
+    "failed": "Failed or unknown ({error}). Check the list again before you retry.",
+    "reload": "Reload list",
+    "kind": {
+      "weight": "Weight",
+      "wellbeing": "Wellbeing",
+      "symptom": "Symptom",
+      "stress": "Stress",
+      "note": "Note",
+      "meal": "Meal",
+      "insulin": "Insulin",
+      "blood_pressure": "Blood pressure"
+    },
+    "look": "Review",
+    "details": "What will be saved",
+    "keep": "Keep it",
+    "more": {
+      "one": "{count} more",
+      "other": "{count} more"
+    },
+    "accepted": "{name} saved",
+    "rejected": "{name} discarded",
+    "changed": "This suggestion was already handled or no longer matches the original. Reload the list."
+  },
+  "upload": {
+    "title": "Add exports",
+    "choose": "Choose files",
+    "hint": "LibreView: libreview.com › Glucose History › Download glucose data (Dutch-language export). Suunto: the workout JSON from the Suunto app, or a Suunto bundle Claude made for you.",
+    "busy": "{name}: working…",
+    "failed": "{name}: failed ({error})",
+    "result": "{name} ({type}): {new} new, {duplicate} duplicate, {rejected} rejected",
+    "refresh": "Refresh overview"
+  },
+  "status": {
+    "title": "Status",
+    "sensor": "Sensor (15 min, LibreView)",
+    "sensorValue": {
+      "one": "{n} reading, {first} to {last}",
+      "other": "{n} readings, {first} to {last}"
+    },
+    "nothingYet": "nothing yet",
+    "scans": "Scans",
+    "scansValue": {
+      "one": "{n} scan",
+      "other": "{n} scans"
+    },
+    "llu": "LibreLinkUp",
+    "lluOff": "not enabled",
+    "lluValue": {
+      "one": "{n} reading, last {last}",
+      "other": "{n} readings, last {last}"
+    },
+    "lluNone": "no readings yet",
+    "lluError": " · error: {error}",
+    "suunto": "Suunto (via Claude)",
+    "suuntoValue": "last sync {last} · {workouts} workouts, {days} days, {sleeps} sleep periods",
+    "suuntoNone": "no sync yet",
+    "garmin": "Garmin",
+    "garminValue": "last data {last} · {workouts} workouts, {days} days, {nights} nights",
+    "libreMoments": "Events from the Libre app",
+    "libreMomentsValue": "{n} (food, insulin, notes)",
+    "logJournal": "Log and assistant",
+    "logJournalValue": "{log} own entries, {journal} confirmed suggestions",
+    "timeZone": "Time zone"
+  },
+  "imports": {
+    "title": "Imports",
+    "none": "No imports yet.",
+    "scope": "Automatic imports are added up per day, for the last 7 days. You also see the last 20 other imports. Older readings are still kept.",
+    "automatic": {
+      "one": "Automatic, {n} time",
+      "other": "Automatic, {n} times"
+    },
+    "col": {
+      "at": "Latest",
+      "file": "File",
+      "type": "Type",
+      "new": "New",
+      "duplicate": "Duplicate",
+      "rejected": "Rejected",
+      "status": "Status"
+    },
+    "status": {
+      "ok": "ok",
+      "partial": "partial",
+      "failed": "failed"
+    }
+  },
+  "mcp": {
+    "extended": "Read extended health data",
+    "profileWrite": "Save after chat approval · profile, goals, agreements and plans",
+    "coachWrite": "Save after chat approval · goals, agreements and plans",
+    "notebookOff": "Research off",
+    "notebookRead": "Read research",
+    "suggest": "Propose for review",
+    "run": "Save calculations directly",
+    "saved": "Last successful coaching or research save request · {at}",
+    "accessLink": "Research permissions",
+    "title": "Connection with your AI assistant (MCP)",
+    "unknown": "Status {unknown}. Connections may still be active.",
+    "address": "MCP address for ChatGPT, Claude and Codex",
+    "claudeOn": "Claude · Full read access on, including notes",
+    "claudeOff": "Claude · Additional read access off",
+    "claudeDetails": "What can Claude read?",
+    "claudeExplanation": "Full read access lets Claude (Anthropic) request your entire history and new records. This includes glucose, food, medication, insulin, meal agreements, symptoms, weight, workouts, sleep, heart rate, recovery, athlete profile, coaching agreements, analyses and personal notes. Photos, GPS routes and credentials stay private. This choice adds no write permissions. Your existing logbook and Suunto access stays active when you switch this off. You need to make this choice again if you reconnect.",
+    "claudeEnable": "Give Claude full read access, including notes",
+    "claudeDisable": "Turn off extra read access for Claude",
+    "claudeMultiple": "There are several Claude connections. Keep just one to enable extra access.",
+    "claudeFailed": "Change unconfirmed. Refresh the page and check the connection.",
+    "connection": "{client} · {scope} · last used {last}",
+    "scope": {
+      "demo": "fictional data only",
+      "weekly": "personal weekly summaries only",
+      "health": "full read access to health records, analyses and notes",
+      "read": "read",
+      "propose": "suggest",
+      "import": "import Suunto"
+    },
+    "revoke": "Revoke",
+    "revokeFailed": "Revoking not confirmed ({error}). The connection may still be active; try again.",
+    "none": "No active connections.",
+    "audit": "Latest calls",
+    "auditLine": "{at} {tool} {args} → {outcome}, {items} items, {bytes} bytes"
+  },
+  "yourData": {
+    "title": "Your data",
+    "loadFailed": "Overview not loaded: {error}",
+    "intro": "What Glidepath stores and where. The export is readable JSON; access tokens are never included.",
+    "col": {
+      "category": "Kind",
+      "data": "Data",
+      "rows": "Count",
+      "period": "Period"
+    },
+    "category": {
+      "gezondheid": "Health",
+      "bron": "Source and provenance",
+      "referentie": "Own lists",
+      "assistent": "Assistant",
+      "toegang": "Access"
+    },
+    "notInExport": "(not in export)",
+    "rawFiles": {
+      "one": "Original import files: {n} ({mb} MB).",
+      "other": "Original import files: {n} ({mb} MB)."
+    },
+    "deletedPeriods": "Permanently deleted (skipped on import): {periods}.",
+    "period": "{from} to {to}",
+    "exportAll": "Preview full export",
+    "exportFailed": "Export failed: {error}",
+    "previewTitle": "Select period",
+    "from": "From",
+    "to": "Up to and including",
+    "previewButton": "Show overview"
+  },
+  "preview": {
+    "onlyOverview": "This is only an overview. Nothing has been deleted.",
+    "database": "In the database",
+    "sourceRecords": "Original source rows: {n}",
+    "noTimeData": "No time-bound data in this period.",
+    "files": "Original import files",
+    "file": "{name} ({type}, {date})",
+    "otherDays": " – also holds other days",
+    "none": "None.",
+    "notTouched": "Stays",
+    "outside": "Copies outside Glidepath",
+    "export": "Preview period export",
+    "failed": "Overview failed: {error}"
+  },
+  "delete": {
+    "title": "Delete permanently",
+    "warning": "This cannot be undone in Glidepath. Export the period first if you want to keep the data.",
+    "typeBefore": "Type ",
+    "typeAfter": " to confirm.",
+    "confirmLabel": "Confirmation",
+    "button": "Delete permanently",
+    "done": "Deleted: {rows} rows and {source} original source rows from {period}. This period will be skipped on future imports.",
+    "filesRemoved": "Original files removed: {files}.",
+    "filesKept": "Kept:",
+    "backups": "Backups still hold this data until they rotate out.",
+    "failed": "Delete failed: {error}"
+  },
+  "food": {
+    "outdated": "This suggestion no longer fits, because the original has been changed or deleted since. Discard it and ask your assistant for a new one.",
+    "kind": {
+      "meal": "Meal",
+      "recipe": "Recipe",
+      "product": "Product"
+    },
+    "new": {
+      "meal": "New meal",
+      "recipe": "New recipe",
+      "product": "New product"
+    },
+    "change": {
+      "meal": "Change meal",
+      "recipe": "Change recipe",
+      "product": "Change product"
+    },
+    "variant": {
+      "recipe": "New variant"
+    },
+    "variantOf": "Compared with {name}. That recipe stays as it is.",
+    "removed": "{was}, removed",
+    "added": "{grams}, added",
+    "wasNow": "{was} → {now}",
+    "estimated": "estimated",
+    "noCarbs": "carbs unknown",
+    "carbs": "{grams} g carbs",
+    "total": "Total {grams} g carbs",
+    "totalPortion": "{grams} g carbs per portion",
+    "totalChange": "Carbs {was} → {now} g",
+    "nutrient": {
+      "kcal": "Energy",
+      "protein": "Protein",
+      "fat": "Fat",
+      "fibre": "Fibre",
+      "sugars": "Sugars",
+      "saturatedFat": "Saturated fat",
+      "salt": "Salt"
+    },
+    "nevoDiffers": "{name}: {own} g carbs per 100 g. RIVM (NEVO {code}) says {nevo} g.",
+    "nevoFollow": "All nutritional values then come from RIVM. The dose helper gives no result for meals with NEVO products.",
+    "lowerBound": "The carbs of at least one product are unknown. The total is a lower bound.",
+    "alsoRecipe": "Will also be saved as a recipe.",
+    "historyKept": "Amounts per portion. Meals already in your Log do not change.",
+    "usedIn": {
+      "one": "Used in {count} recipe, which will use the new value. Meals already in your Log do not change.",
+      "other": "Used in {count} recipes, which will use the new value. Meals already in your Log do not change."
+    },
+    "field": {
+      "nevo": "Follows RIVM (NEVO)",
+      "rating": "How it went down",
+      "countWith": "Counts together with",
+      "name": "Name",
+      "date": "Date",
+      "time": "Time",
+      "portion": "Portion",
+      "extraCarbs": "Extra carbs",
+      "moment": "Moment",
+      "sportPhase": "Around sport",
+      "note": "Note",
+      "servings": "Portions",
+      "yieldGrams": "Weight of whole dish",
+      "source": "Source",
+      "preparation": "Preparation",
+      "carbsPer100g": "Carbs per 100 g",
+      "portionG": "Weight per portion",
+      "portionLabel": "Portion name",
+      "category": "Category",
+      "brand": "Brand",
+      "barcode": "Barcode",
+      "yieldMl": "Volume of the whole dish",
+      "labelSource": "Source of the values",
+      "reference": "Link to the source",
+      "basis": "Converted",
+      "mergeInto": "Merge into",
+      "per100": {
+        "kcal": "Energy per 100 g",
+        "carbs": "Carbs per 100 g",
+        "sugars": "Sugars per 100 g",
+        "protein": "Protein per 100 g",
+        "fat": "Fat per 100 g",
+        "saturatedFat": "Saturated fat per 100 g",
+        "fibre": "Fibre per 100 g",
+        "salt": "Salt per 100 g"
+      }
+    },
+    "source": {
+      "manufacturer": "Maker's website",
+      "package": "Label on the package",
+      "user": "Entered by you",
+      "estimate": "Estimate",
+      "unknown": "Unknown",
+      "nevo": "NEVO"
+    },
+    "recipesChange": {
+      "one": "Carbs per portion in {count} recipe",
+      "other": "Carbs per portion in {count} recipes"
+    }
+  },
+  "help": {
+    "intro": "Here you add exports from LibreView and Suunto, see which sources are coming in and confirm suggestions from your assistant. At the bottom you see what Glidepath stores, can export everything and delete a period permanently.",
+    "screen": {
+      "title": "Data",
+      "what": "The screen where your data comes in and can be removed again. You see which files were read, how recent your sensor and Suunto data are and which apps have access.",
+      "read": "Check Status first: if the last reading is from yesterday or today, your data is up to date. Under Imports you see per file how many rows were new, duplicate or rejected.",
+      "watch": "Rejected rows or an error at LibreLinkUp mean data may be missing. Deleting cannot be undone.",
+      "calc": "Duplicate source rows are recognised by source and key and not stored again. Every uploaded file is kept as an original (DATA_DIR/raw) with an import job (import_job) as provenance.",
+      "limits": "LibreLinkUp is an unofficial connection that can stop without warning; the LibreView CSV remains the reference. Suunto data only comes in through Claude (MCP) or an uploaded bundle.",
+      "source": "docs/librelinkup.md, docs/suunto.md, docs/delete.md, docs/mcp.md."
+    },
+    "proposals": {
+      "title": "Suggestions from your assistant",
+      "what": "Things you told your AI assistant in a conversation, such as a meal, your weight or how you feel. The assistant does not store them itself but puts them here and on Today for you.",
+      "read": "Is it right? Choose ‘Correct’ and it goes into your Log. Not right? Tap the cross and choose ‘Discard’. If it says ‘Review’, something that already exists will change or a value needs attention. You then see everything that will be saved first.",
+      "watch": "A suggestion only counts once you have confirmed it. You can correct a confirmed suggestion later in the Log. ‘Estimated’ means you did not weigh or name the amount. Check it carefully. The dose helper does not calculate with estimated amounts. A variant with fewer carbs does not automatically give a better glucose response. Compare them once you have eaten both a few times.",
+      "calc": "The assistant creates a suggestion with an MCP tool such as propose_journal_entry or propose_meal (scope ‘suggest’). Only confirming turns it into an entry; confirming twice is refused by the server. Carbs come from your own products, from NEVO or from the label you passed on. Protein, fat, fibre, sugars and energy are only known for NEVO products. ‘≥’ means products are missing. A suggestion for something you have changed since is refused."
+    },
+    "upload": {
+      "title": "Add exports",
+      "what": "Here you read in files: the glucose export from LibreView (CSV) and workouts from the Suunto app (JSON) or a Suunto bundle.",
+      "read": "After reading you see per file how many rows were new, duplicate and rejected.",
+      "watch": "Reading the same file twice does no harm: duplicate rows are skipped. Use the Dutch-language LibreView export.",
+      "calc": "Upload through POST /api/import. The type is recognised from the content. A workout that already came in through the Suunto connection (start within 2 minutes) is enriched instead of stored twice. Data in a permanently deleted period is skipped.",
+      "source": "docs/suunto.md (bundle format glidepath-suunto-bundle/1), docs/delete.md."
+    },
+    "status": {
+      "title": "Status",
+      "what": "How much data there is per source and how recent it is.",
+      "read": "If the last date is old, your data is not up to date. Add a new export or check the connection.",
+      "watch": "‘unknown’ means the status could not be loaded; it does not say that something is switched off."
+    },
+    "status_sensor": {
+      "title": "Sensor (LibreView)",
+      "what": "The automatic sensor readings from your LibreView export, one every 15 minutes.",
+      "read": "You see the number of readings and the first and last one.",
+      "calc": "LibreView ‘historic’ series (15-minute interval). This is the main source for time in range and the glucose profile."
+    },
+    "status_scans": {
+      "title": "Scans",
+      "what": "The times you scanned your sensor. These readings are listed separately in the LibreView export.",
+      "calc": "LibreView ‘scan’ series."
+    },
+    "status_llu": {
+      "title": "LibreLinkUp",
+      "what": "Automatic fetching of your sensor readings through LibreLinkUp, for the period not yet covered by a LibreView export.",
+      "read": "You see how many readings came in this way and when the last one was. An error is shown after it.",
+      "watch": "‘Not enabled’ is normal if you have not set this up. For an error about your account: open LibreLinkUp once with that account and accept the terms.",
+      "calc": "GlidePath checks every minute by default. Today shows the latest readings. For reports, LibreLinkUp fills gaps in LibreView data with at most one observation per quarter hour.",
+      "limits": "Unofficial Abbott API; can stop without warning. The CSV export remains the reference.",
+      "source": "docs/librelinkup.md, docs/adr/0003-librelinkup-polling.md."
+    },
+    "status_suunto": {
+      "title": "Suunto (via Claude)",
+      "what": "Workouts, steps, sleep and daily resources from your Suunto watch. Claude fetches them and puts them into Glidepath.",
+      "read": "You see when the last sync was and how many workouts, days and sleep periods there are.",
+      "watch": "Values from the watch are estimates, not medical measurements.",
+      "calc": "Claude reads Suunto with the Suunto connector and writes with the MCP tool import_suunto_data (scope ‘import Suunto’). The Glidepath server never talks to Suunto itself. Each call is an import job of type Suunto connection.",
+      "limits": "GPS positions and serial numbers are not stored. Not every watch reports light and REM sleep.",
+      "source": "docs/suunto.md."
+    },
+    "status_garmin": {
+      "title": "Garmin",
+      "what": "Workouts, days and nights that came in through the Garmin connection.",
+      "read": "If you also use Suunto, one watch counts per day, night and workout. The other recording is kept.",
+      "source": "docs/garmin.md."
+    },
+    "status_libreMoments": {
+      "title": "Events from the Libre app",
+      "what": "What you noted in the Libre app: food, insulin and notes. They come with the LibreView export.",
+      "read": "In the Log you can complete such an event; the original stays unchanged."
+    },
+    "status_logJournal": {
+      "title": "Log and assistant",
+      "what": "The number of entries you added to the Log yourself, and the number of suggestions from your assistant that you confirmed."
+    },
+    "status_timeZone": {
+      "title": "Time zone",
+      "what": "The time zone in which Glidepath shows times and days.",
+      "calc": "Server setting GLIDEPATH_TIME_ZONE (default Europe/Amsterdam). Glucose times in the export are local device times; they are read in this zone."
+    },
+    "imports": {
+      "title": "Imports",
+      "what": "Every file that brought in data. The automatic connections are added up per source and day.",
+      "read": "Status ‘ok’: everything was read. ‘Partial’: some rows were rejected. ‘Failed’: nothing was read.",
+      "calc": "Automatic rows add up all fetch rounds of that day with new data (LibreLinkUp) or all rounds (Suunto). Rejected is the highest number in one round there, because every round can reject the same rows again. Duplicate stays empty. Status ‘partial’ when at least one row was rejected; for the Suunto connection ‘failed’ when all rows were rejected."
+    },
+    "imports_new": {
+      "title": "New",
+      "what": "Rows that were not yet in Glidepath and have now been added."
+    },
+    "imports_duplicate": {
+      "title": "Duplicate",
+      "what": "Rows that had already been read before. They are skipped, so nothing counts twice.",
+      "calc": "Recognised by source and source key. Rows in a permanently deleted period are counted here too; they are not read in again."
+    },
+    "imports_rejected": {
+      "title": "Rejected",
+      "what": "Rows that could not be read or had no valid value.",
+      "watch": "Many rejected rows? Check that it is the right (Dutch-language) export."
+    },
+    "imports_status": {
+      "title": "Status",
+      "what": "Ok, partial or failed: whether all rows of this file were read."
+    },
+    "mcp": {
+      "title": "Connection with your AI assistant (MCP)",
+      "what": "Which assistants are connected and which permissions you granted.",
+      "read": "ChatGPT can read sample data, weekly summaries or all health history and analyses, depending on your selection. Claude and Codex have separate permissions.",
+      "watch": "If you do not recognise a connection, revoke it. What your assistant reads passes through the conversation.",
+      "calc": "GlidePath checks access on every call. Usage history excludes results and health values.",
+      "source": "docs/mcp.md, docs/adr/0002-mcp-server.md."
+    },
+    "yourData": {
+      "title": "Your data",
+      "what": "An overview of everything Glidepath stores, per kind, with counts and period.",
+      "read": "‘Not in export’ means something is stored but not included in the export, such as access data.",
+      "calc": "Kinds: health (glucose, log, health entries, workouts, sleep), source and provenance (original source rows, imports, deleted periods), own lists (ingredients, meals, insulin, factors, settings), assistant (suggestions, audit log) and access."
+    },
+    "export": {
+      "title": "Export",
+      "what": "Download all your data as one readable JSON file, or only a chosen period.",
+      "read": "Keep the file somewhere safe: it contains health data.",
+      "calc": "Access tokens and connection state are never included in the export."
+    },
+    "delete": {
+      "title": "Delete permanently",
+      "what": "First you see which data of a period would go; nothing is deleted yet. Then you can delete that period permanently.",
+      "read": "To confirm, type the period exactly as shown. Only then does the button work.",
+      "watch": "You cannot undo this in Glidepath. Export the period first if you want to keep the data. Backups, LibreView, Suunto and conversations with your assistant are outside its reach.",
+      "calc": "Deletes in one transaction the glucose readings, workouts with heart rate, sleep, Suunto day and hour values, log entries, health entries with earlier versions, suggestions and original source rows of the period. Own lists, settings, access and the audit log stay. An original file that also holds other days is kept.",
+      "limits": "At most 400 days at a time. The period is recorded (without values) and skipped from then on by every import, LibreLinkUp and the Suunto sync; undoing that can only be done by hand.",
+      "source": "docs/delete.md."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "glidepath",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Self-hosted diabetes and sports journal for one person. Not a medical device.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "prepare:vision": "node scripts/prepare-vision.mjs",
+    "build": "tsc -p tsconfig.json",
+    "test:ui": "node --disable-warning=ExperimentalWarning scripts/review-ui.mjs && node --disable-warning=ExperimentalWarning scripts/sport-ui.mjs && node --disable-warning=ExperimentalWarning scripts/design-audit.mjs --charts",
+    "test:design": "node --disable-warning=ExperimentalWarning scripts/design-audit.mjs",
+    "test:mcp": "node --test --disable-warning=ExperimentalWarning test/mcp.test.ts test/research.test.ts test/sensor-review.test.ts test/coaching.test.ts test/suunto-hourly.test.ts",
+    "health:contracts": "node scripts/health-schemas.mjs && node scripts/health-catalog.mjs",
+    "health:check": "node scripts/health-schemas.mjs --check && node scripts/health-catalog.mjs --check",
+    "typecheck": "tsc -p tsconfig.check.json",
+    "test": "node --test --disable-warning=ExperimentalWarning \"test/**/*.test.ts\"",
+    "start": "node --disable-warning=ExperimentalWarning dist/server.js",
+    "cli": "node --disable-warning=ExperimentalWarning dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "axe-core": "4.14.1",
+    "onnxruntime-web": "1.23.2",
+    "playwright": "1.66.1",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "@garmin/fitsdk": "21.223.0"
+  },
+  "license": "AGPL-3.0-only"
+}

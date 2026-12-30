@@ -1,0 +1,175 @@
+{
+  "kicker": "Daily overview",
+  "title": "Per day",
+  "intro": "Totals from your log, Libre import and assistant, plus sensor values per day.",
+  "range": {
+    "from": "From",
+    "to": "To (inclusive)"
+  },
+  "total": "Total",
+  "exerciseEstimate": "{total} ({minutes} estimated)",
+  "estimated": "({g} estimated)",
+  "note": "Morning value = mean sensor value between {from} and {to}, before the first logged food; not a true fasting measurement. In range: {low}–{high} {unit}.",
+  "col": {
+    "date": "Date",
+    "carbs": "Carbs (g)",
+    "bolus": "Rapid (U)",
+    "basal": "Basal (U)",
+    "otherInsulin": "Other (U)",
+    "insulinTotal": "Total (U)",
+    "mean": "Mean sensor",
+    "inRange": "In range",
+    "belowRange": "Below range",
+    "morning": "Morning value",
+    "nightLowest": "Lowest night 0–6",
+    "lowest": "Lowest",
+    "highest": "Highest",
+    "fingerMean": "Finger-prick mean",
+    "fingerLow": "Finger-prick low",
+    "exerciseMin": "Exercise (min)",
+    "steps": "Steps",
+    "sleep": "Sleep (h)",
+    "recovery": "Daily resources",
+    "meals": "Meals",
+    "bigPeaks": "Big peaks"
+  },
+  "calendar": {
+    "title": "Your days as a calendar",
+    "compare": "Mean on weekdays {weekday}, at the weekend {weekend}.",
+    "intro": "Each box is a day from 00:00 to 24:00. The number is the mean in {unit}. Tap a day.",
+    "partial": "Pale days were measured less than 70% of the time.",
+    "aria": "Choose a day",
+    "high": "above {high}",
+    "low": "day with a value below {low}",
+    "range": "{pct} in range · {min} to {max}",
+    "none": "No readings",
+    "open": "View this day",
+    "more": "Show all {n} weeks",
+    "less": "Show the last {n} weeks"
+  },
+  "help": {
+    "calendar": {
+      "title": "Your days as a calendar",
+      "what": "Your glucose line per day, with the same weekdays below each other.",
+      "read": "The green area is your target range. Orange is above your upper limit, red below your lower limit. A red dot marks every day with at least one value below your lower limit, even when it is hard to see in the small line.",
+      "watch": "Look from top to bottom whether a weekday keeps the same shape.",
+      "calc": "Mean sensor value per quarter of an hour. All boxes share one scale. The comparison of weekdays and weekend uses daily means of days measured at least 70% of the time, with at least four days per group.",
+      "limits": "Gaps in the readings stay empty. For a long period the calendar covers the last 92 days. A difference between weekdays and weekend says nothing about the cause."
+    },
+    "intro": "One row per day with your carbs, insulin, sensor values, exercise, sleep and daily resources. Tap a date to open that day in the log.",
+    "screen": {
+      "title": "Daily overview",
+      "what": "A table per calendar day with totals from your log, the Libre import and your assistant, and key sensor figures. The bottom row shows the totals for the period.",
+      "read": "The newest day is at the top. A bold, coloured value stands out: below your low limit, above your high limit, less than 70% in range or 4% or more below range.",
+      "watch": "A day with few sensor readings gives less reliable figures. Empty cells mean: nothing logged or no data.",
+      "calc": "Days are local calendar days (00:00–24:00) in the configured time zone. Sensor values: LibreView historic every 15 min, filled in with LibreLinkUp; scans are not used. Percentages are shares of readings; gaps do not count.",
+      "limits": "This table does not check completeness per day: a day with a few readings weighs the same as a full day.",
+      "source": "Your log, Libre app (LibreView), LibreLinkUp, Suunto, Garmin."
+    },
+    "carbs": {
+      "title": "Carbohydrates",
+      "what": "All carbs of that day, in grams.",
+      "read": "In brackets is the estimated part: lower bounds (an ingredient without a carb value) and unconfirmed suggestions.",
+      "calc": "Sum of the carbs of all events of the day, confirmed plus estimated."
+    },
+    "bolus": {
+      "title": "Rapid",
+      "what": "Total rapid-acting insulin that day, in units."
+    },
+    "basal": {
+      "title": "Basal",
+      "what": "Total long-acting (basal) insulin that day, in units."
+    },
+    "otherInsulin": {
+      "title": "Other",
+      "what": "Insulin not classed as rapid or basal, such as mixed insulin or insulin without a type.",
+      "calc": "Insulin types with use ‘mix’ or ‘other’, or units without a known type."
+    },
+    "insulinTotal": {
+      "title": "Total insulin",
+      "what": "Rapid + basal + other, in units.",
+      "limits": "As logged; Glidepath does not check or calculate doses."
+    },
+    "mean": {
+      "title": "Mean sensor glucose",
+      "what": "Your mean sensor glucose that day.",
+      "calc": "Arithmetic mean of all sensor values of that calendar day."
+    },
+    "inRange": {
+      "title": "In range",
+      "what": "Which share of the day your sensor glucose was within your target range.",
+      "read": "Higher is better. The international consensus gives more than 70% as the target for most people with type 1 diabetes; you agree your personal target with your diabetes team.",
+      "calc": "Share of that day's sensor values with low ≤ value ≤ high (limits from Settings, default 3.9–10.0 mmol/L). Marked below 70%.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "belowRange": {
+      "title": "Below range",
+      "what": "Which share of the day your sensor glucose was below your low limit.",
+      "read": "Lower is better. The consensus gives less than 4% below 3.9 mmol/L as the target; you agree your personal target with your diabetes team.",
+      "watch": "Marked from 4%.",
+      "calc": "Share of that day's sensor values below the low limit from Settings (including very low).",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "morning": {
+      "title": "Morning value",
+      "what": "Your mean sensor glucose in the early morning, before your first logged food.",
+      "read": "An impression of your morning glucose. It is not a true fasting measurement.",
+      "calc": "Mean of the sensor values within the morning window from Settings (default 05:30–07:00), only before the first logged food of that day.",
+      "limits": "Unlogged food or drink may be included; without logged food Glidepath cannot know whether you were really fasting. Not a substitute for a fasting blood glucose test."
+    },
+    "nightLowest": {
+      "title": "Lowest at night",
+      "what": "Your lowest sensor value between midnight and 6 in the morning.",
+      "watch": "A highlighted value is below your low limit. Discuss recurring low nights with your diabetes team.",
+      "calc": "Minimum of the sensor values from 00:00 to 06:00 local time on that calendar date (the night before that day).",
+      "limits": "A low sensor value at night can also come from pressure on the sensor (‘compression low’). Sleep after 06:00 or before midnight falls outside this; Sport & recovery shows glucose during actual sleep."
+    },
+    "lowest": {
+      "title": "Lowest",
+      "what": "The lowest sensor value of the day."
+    },
+    "highest": {
+      "title": "Highest",
+      "what": "The highest sensor value of the day."
+    },
+    "fingerMean": {
+      "title": "Finger-prick mean",
+      "what": "The mean of the finger-prick readings you entered in your log that day."
+    },
+    "fingerLow": {
+      "title": "Finger-prick low",
+      "what": "How many finger-prick readings that day were below your low limit.",
+      "calc": "Number of logged finger-prick readings < low limit from Settings."
+    },
+    "exerciseMin": {
+      "title": "Exercise",
+      "what": "Minutes of exercise that day. The minutes estimated for lunch walks are shown in brackets.",
+      "calc": "Watch workouts plus exercise you logged yourself. A logged workout that starts within an hour of a watch workout counts once (the watch minutes)."
+    },
+    "steps": {
+      "title": "Steps",
+      "what": "Steps that day according to your watch.",
+      "limits": "An estimate by the watch, not a medical measurement."
+    },
+    "sleep": {
+      "title": "Sleep",
+      "what": "Hours of sleep in the night before this day, according to your watch.",
+      "calc": "Assigned to the date you woke up; a night the watch splits into parts counts as one. Naps are not included.",
+      "limits": "An estimate by the watch."
+    },
+    "recovery": {
+      "title": "Daily resources",
+      "what": "The daily mean of your energy according to Suunto, 0–100%. Not the recovery status of the Suunto app.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "meals": {
+      "title": "Meals",
+      "what": "Number of meal events that day."
+    },
+    "bigPeaks": {
+      "title": "Big peaks",
+      "what": "Number of meals assessed as ‘big peak’.",
+      "calc": "Meals with a rise of at least the limit from Settings (default 4.0 mmol/L), without overlap and with enough readings. See Events."
+    }
+  }
+}

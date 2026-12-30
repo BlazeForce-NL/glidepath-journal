@@ -1,0 +1,598 @@
+{
+  "kicker": "Help",
+  "title": "How Glidepath works",
+  "intro": "What each screen shows, how to get started, where your data comes from and how Glidepath calculates.",
+  "backToIndex": "All topics",
+  "allTopics": "All topics",
+  "screensTitle": "Screens",
+  "guidesTitle": "Guides",
+  "fieldsTitle": "Explanation per item",
+  "fieldsIntro": "Open an item for an explanation and the calculation.",
+  "infoHint": "Use the question mark at the top to enable info buttons next to charts and tables.",
+  "links": {
+    "inzichten": "Open Insights",
+    "experiment": "Open Forecasts",
+    "vandaag": "Go to Today",
+    "logboek": "Go to the Log",
+    "dashboard": "To Glucose figures",
+    "rapport": "Go to the report",
+    "momenten": "Go to Events",
+    "dagen": "Go to the Daily overview",
+    "sport": "Go to Sport & recovery",
+    "sport-glucose": "Sport & glucose",
+    "trainingen": "Go to Workouts",
+    "maaltijden": "Go to Meals",
+    "ingredienten": "Go to Ingredients",
+    "voedingsdata": "Go to Nutrition data",
+    "insuline": "Go to Insulin",
+    "factoren": "Go to Factors",
+    "gegevens": "Go to Data",
+    "broncontrole": "Go to Source check",
+    "instellingen": "Go to Settings",
+    "uitleg": "To the help",
+    "controles": "To Check-ups",
+    "proeven": "To Experiments",
+    "leven": "To Plans",
+    "terugblik": "To Highlights",
+    "voorraad": "To Supplies",
+    "noodkaart": "To the emergency card",
+    "kracht": "Go to Strength"
+  },
+  "screens": {
+    "personal": {
+      "title": "Insights",
+      "summary": "Everything that stands out in your glucose, food, sleep, sport and factors, with the details per theme.",
+      "body": "Overview starts with your key figures and the most striking differences. Below that all your days are in one picture: glucose per hour, with sleep, training, carbohydrates and factors underneath. Tap a day for its figures.\n\nAt the top you pick a theme: Glucose, Food, Sleep, Sport or Factors. The period and date you choose move along to the next screen.\n\nUnder Factors you pick a factor or a combination to see readings around your entry and comparable days. Mind the number of observations, missing readings and other circumstances. An association does not prove a cause."
+    },
+    "forecasts": {
+      "title": "Forecasts",
+      "summary": "The experiment and its measured accuracy.",
+      "body": "This experiment compares earlier forecasts with later measurements. Historical results and the ongoing trial are separate. A future value appears only after automatic checks pass. Use your sensor app for alerts."
+    },
+    "today": {
+      "title": "Today",
+      "summary": "Your glucose today at a glance, and quick logging.",
+      "body": "Today is the starting screen. Check glucose, the most recent heart rate and their times. Tap the heart with the watch for details and to sync your watch. Below the chart you find messages, the card ‘Is this right?’ with everything you confirm with one tap (suggestions from your assistant, your usual meal and in the evening your long-acting insulin), the figures and one line per topic. Records and layers holds your records and lets you choose what the chart shows.\n\nA computer also shows shortcuts, which you choose with Edit. Log opens an entry picker. Use Menu to find all screens or search for terms such as sleep or medication."
+    },
+    "logbook": {
+      "title": "Log",
+      "summary": "Your own entries, confirmed proposals, Libre and your watch share one timeline. Weight, blood pressure and wellbeing have no glucose response attached.",
+      "body": "Pick a day or period. Search by text or type. Edit your own entries or tap the bin. Use Add details to add information to Libre or your watch.\n\nYou can open the history of health entries with earlier versions. For a meal or workout deleted from the log, you have 30 seconds to undo the deletion. You can restore this entry later in Log → More options → Show deleted entries."
+    },
+    "body": {
+      "title": "Body",
+      "summary": "Weight, body composition, profile and blood pressure.",
+      "body": "Weighings with everything your scale or a body analysis measures (fat, muscle, water, visceral fat, metabolism, per body part), your profile (height, age, target weight) and your blood pressure. BMI and indexes are worked out by Glidepath.\n\nThe quickest way in is pasting text from a screenshot, or sending the screenshot to your assistant."
+    },
+    "dashboard": {
+      "title": "Glucose figures and report",
+      "summary": "Time in range, mean, GMI, variation and charts over a period.",
+      "body": "Pick one day or the last 7, 28 or 90 days: time in range, mean, GMI, variation, carbs and insulin, with charts. The period before is shown too. The night and day chart with heart rate and sleep is under Timeline.\n\nThe report puts the main figures of 14 days on one page, handy for your appointment."
+    },
+    "events": {
+      "title": "Events",
+      "summary": "Everything you log, with what your glucose did afterwards.",
+      "body": "Everything you log, with what your glucose did afterwards: start, peak, after 2 hours, rise, lowest point and an assessment.\n\nAn event with too few readings after it, or with other food just before or after it, does not count in averages; the reason is shown."
+    },
+    "days": {
+      "title": "Daily overview",
+      "summary": "Table per day: totals, sensor values, morning value and more.",
+      "body": "Table per day: totals, sensor values, morning value (fasting glucose), lowest night value and basal.\n\nOn a phone you see the most important columns; ‘All columns’ shows the rest."
+    },
+    "sport": {
+      "title": "Sport & recovery",
+      "summary": "Your workouts, progress in fitness, recovery and daily health from your watch.",
+      "body": "Four tabs over the same period. Training shows your workouts with their glucose response. Progress shows fitness, form and VO2max. Recovery shows recovery status, sleep, HRV, fatigue and feeling. Daily shows heart rate, steps and calories burned and eaten. Body holds weight and blood pressure. It describes your own data and gives no advice."
+    },
+    "sportglucose": {
+      "title": "Sport & glucose",
+      "summary": "What workouts do to your glucose, per session and as patterns.",
+      "body": "Choose a workout for glucose and heart rate. Open All details for one session or All columns to compare sessions. The following night is under Sleep.\n\nPer session the glucose course from an hour before to four hours after the start, the night and the next day. Plus patterns across all your workouts (sport, intensity, duration, starting value, food and insulin beforehand), each with the number of observations and a confidence label.\n\nDescriptive only: no insulin, correction or carbohydrate advice. During exercise, sensor glucose lags blood glucose even more."
+    },
+    "training": {
+      "title": "Workouts",
+      "summary": "Glucose and heart rate around one watch workout.",
+      "body": "Glucose and heart rate around a watch workout. Choose how much time before and after the workout you want to see.\n\nSensor glucose lags a few minutes behind blood glucose, more during exercise."
+    },
+    "library": {
+      "title": "Meals, ingredients, insulin and factors",
+      "summary": "Your own lists: recipes, ingredients, insulin types and factors.",
+      "body": "Build a meal from household measures (such as ‘1 slice’ or ‘1 tablespoon’) or weights in grams. Glidepath adds up the carbohydrates. When you log it, Glidepath stores the composition at that moment; changing a recipe later does not change your history.\n\nMeal from text or photo: choose ‘Describe or photograph’ under Meals, or open the assistant in a logbook moment. Try ‘150 g quark with 40 g oats’ (the assistant currently understands Dutch food names best). Photo analysis runs on your device and downloads about 101 MB the first time. The photo helps pick one main product. Check the preparation and weight, and add missing products. Then save the meal and save the logbook moment separately.\n\nSearching in pick lists: type part of the name or several words. Click an option or use the arrow keys and Enter. Escape or clicking elsewhere keeps the previous choice.\n\nInsulin types with action times, and factors: what makes your glucose rise or fall, with room for your own experience. Carbohydrate values are indicative; the label is leading."
+    },
+    "nevo": {
+      "title": "NEVO",
+      "summary": "Look up Dutch foods and save them as an ingredient.",
+      "body": "Under Ingredients you search the NEVO table (Dutch Food Composition Database) by name, synonym or NEVO code. For one of your own ingredients you can compare it with NEVO.\n\nChoose the right variant (raw or cooked, with or without peel) and enter the edible weight in grams. You can save the product as a new ingredient. For branded products the current label is leading.\n\nThe dose calculator gives no result for meals with NEVO ingredients."
+    },
+    "quality": {
+      "title": "Nutrition data",
+      "summary": "Find mistakes in nutritional values and fix them in one go.",
+      "body": "Glidepath checks products, recipes and logged meals. You see missing carbs, values per serving instead of per 100 grams, duplicate products and portions that are too heavy, among other things.\n\nChoose findings and put them in a list. The list shows every change with the old and new value. You apply what is right and reject the rest. If one change fails, the others still go through. You can undo everything you applied, as long as it was not changed again since.\n\nWhat you reject or set aside does not come back while the data stays the same. A corrected meal keeps its earlier version, which you see when you open the meal in the Logbook. Insulin and medication never change along."
+    },
+    "data": {
+      "title": "Data",
+      "summary": "Adding exports, sources, suggestions, export and deletion.",
+      "body": "Add LibreView and Suunto exports, see the status of LibreLinkUp, Suunto and Garmin, confirm suggestions from your assistant and manage connections with your assistant.\n\nAt the bottom you see what Glidepath stores, export everything as JSON and can delete a period permanently."
+    },
+    "sources": {
+      "title": "Source check",
+      "summary": "Gaps, duplicate readings and other mistakes in your Libre and watch data.",
+      "body": "The top shows what the last check found. An error is certainly wrong, To check may affect an analysis and For information is only good to know. Each finding lists the analyses that use the data.\n\nGlidepath corrects nothing by itself. If a source is wrong, correct it there and import again. The finding disappears at the next check. What you set aside only comes back when the data changes.\n\nCoverage per day shows which days were received. Glidepath cannot tell whether you wore the sensor or watch."
+    },
+    "settings": {
+      "title": "Settings",
+      "summary": "Language, glucose unit, limits, windows, meal assistant, tableware and the dose calculator.",
+      "body": "Language and glucose unit, your glucose limits (default {low}–{high} {unit}), the windows around food and exercise, default meals, the AI meal assistant (off by default), your tableware and weights, and the dose calculator (off by default).\n\nEvery screen calculates with these values. Agree your personal limits with your diabetes team."
+    },
+    "compass": {
+      "title": "Check-ups and weekly action",
+      "summary": "Lab results, appointments and one action for this week.",
+      "body": "The weekly action is at the bottom of Insights, Overview. It compares six parts of your health over the last 28 days with the 28 days before. For each part you see how fresh and how certain the data are. The action is a habit or a measurement, never treatment advice.\n\nUnder Check-ups you keep lab results, appointments and questions, and from there you open the one-page consult."
+    },
+    "trials": {
+      "title": "Experiments",
+      "summary": "Compare two ways of eating or moving on your own glucose.",
+      "body": "You choose two variants and do each at least five times, in a drawn order. Each time you link the meal you logged. Runs with illness, rapid-acting insulin or other food, for example, do not count, with the reason shown. You see the result only after enough runs."
+    },
+    "life": {
+      "title": "Life",
+      "summary": "Plans, highlights, supplies and emergency card.",
+      "body": "In Plans you prepare something you look forward to, such as eating out, a party, an outing or a trip. You get a list of what to bring, what happens on usual days around that time and your own lessons from last time. Afterwards you say how enjoyable it was and what you want to remember.\n\nHighlights only shows what went well. Supplies works out when to order. The emergency card comes in six languages, with your own care team agreements below it.\n\nAdd to calendar sends only the title and time to your calendar, so your phone reminds you."
+    },
+    "strength": {
+      "title": "Strength",
+      "summary": "Programme, logging sessions, exercises and progress.",
+      "body": "In Strength, choose a starting programme or let your coach propose one. Start session shows each exercise with a moving drawing, your previous sets and a suggested weight. Tick off a set and the rest timer runs. You can always swap, skip or add something.\n\nYour sets are kept on your phone first and then on your server. If the connection drops, keep the screen open and carry on. Opening it again needs a connection.\n\nIn Exercises you switch off the equipment your gym does not have. Progress shows your records and how many sets each muscle gets. If you also start a strength workout on your watch, heart rate and glucose are added by themselves."
+    }
+  },
+  "guides": {
+    "start": {
+      "title": "Getting started",
+      "summary": "Six steps from an empty app to a log that keeps itself up to date.",
+      "intro": "Glidepath puts your sensor glucose (FreeStyle Libre 2), your watch workouts, food, insulin and how you feel on one timeline. That way you see what your glucose did around a meal, workout or night. It is a personal log, not a medical device.",
+      "stepsTitle": "Step by step",
+      "s1": "In Settings, choose your language, your glucose unit and your limits. The default is {low}–{high} {unit}; agree your personal limits with your diabetes team.",
+      "s2": "Make sure your glucose comes in. LibreLinkUp fetches your sensor readings automatically when it is set up on the server. Now and then, also add the LibreView export under Data: that is the complete reference.",
+      "s3": "Connect Suunto or Garmin in Settings to import workouts, sleep and heart rate automatically. You can also upload a workout under Data.",
+      "s4": "Use Log to add an entry. If the event is already in Libre, add details to it in the Logbook.",
+      "s5": "Keep track of your weight, well-being, complaints and stress in the Log. Your assistant can do this too: it prepares a proposal that you confirm.",
+      "s6": "Look back. Today shows how things are now, Insights shows a period, Events what your glucose did after each event. For your appointment, create the report.",
+      "tipsTitle": "Good to know",
+      "t1": "Tap the question mark for a short explanation. You can enable info buttons beside charts and figures there.",
+      "t2": "On a keyboard, / opens search, n opens logging and ? opens help.",
+      "t3": "At the top of each screen there is ‘What you see here’. Fold it away and it stays folded until you open it again."
+    },
+    "sources": {
+      "title": "Where your data comes from",
+      "summary": "LibreView, LibreLinkUp, Suunto, Garmin, your own input and your assistant.",
+      "intro": "Glidepath does not take anything from your phone by itself. Data comes in through an export, an automatic connection, your assistant or what you enter yourself. Under Data you see how recent each source is.",
+      "items": {
+        "libreview": {
+          "term": "LibreView export (CSV)",
+          "text": "The full export of your Libre app: sensor readings every 15 minutes, scans and what you noted in the app (food, insulin, notes). This is the reference. Add it under Data; use the Dutch-language export."
+        },
+        "llu": {
+          "term": "LibreLinkUp (automatic)",
+          "text": "The server regularly fetches your recent sensor readings through a follower account, every 15 minutes by default. That fills the time between two exports. It is an unofficial connection that can stop without warning, which is why the export stays the reference."
+        },
+        "finger": {
+          "term": "Finger prick",
+          "text": "A glucose value you measure yourself and enter in the Log. Without sensor data in a period, the dashboard uses your finger-prick readings."
+        },
+        "suunto": {
+          "term": "Suunto through your assistant",
+          "text": "Your AI assistant reads Suunto through the Suunto connector and puts workouts, steps, sleep and daily resources in Glidepath. The Glidepath server itself never talks to Suunto. GPS positions and serial numbers are not stored."
+        },
+        "garmin": {
+          "term": "Garmin",
+          "text": "With a key you create in Garmin Connect, GlidePath fetches your workouts, sleep, heart rate, HRV and Body Battery every hour. You only enter the key under Settings. GPS positions and serial numbers do not enter the database."
+        },
+        "upload": {
+          "term": "Suunto file",
+          "text": "You can also upload a workout from the Suunto app (JSON) or a Suunto bundle yourself under Data. If the same workout already came in through the connection, it is completed instead of stored twice."
+        },
+        "own": {
+          "term": "Your own input",
+          "text": "Log entries, health entries, meals, ingredients, insulin types, factors and settings that you enter in the app."
+        },
+        "assistant": {
+          "term": "Proposals from your assistant",
+          "text": "If you tell your assistant what you ate, your weight or how you feel, it prepares a proposal on Today. Only when you confirm it does it go into Glidepath."
+        }
+      },
+      "dupTitle": "Duplicates and overlap",
+      "dup": "Reading the same file twice does no harm: rows that are already there are skipped. Where both the LibreView export and LibreLinkUp have a value, the export counts. Every file read in is kept as an original, with the import as its origin.",
+      "tz": "Times in the Libre export are local device times without a time zone. Glidepath reads them in the server's time zone (Europe/Amsterdam by default)."
+    },
+    "meals": {
+      "title": "Logging food and carbs",
+      "summary": "Complete a Libre event, pick a meal, describe, photograph or look it up.",
+      "intro": "There are several ways to record food with carbohydrates (carbs). Pick whatever is quickest; the result is always an event in your Log.",
+      "items": {
+        "complement": {
+          "term": "Completing a Libre event",
+          "text": "If you noted food in the Libre app, choose ‘Complete’ in the Log and add a meal from your list, a portion or extra carbs. Your carbs then count instead of the Libre ones, so nothing counts twice."
+        },
+        "quick": {
+          "term": "Quick log",
+          "text": "Select Log and choose the entry type. More ways to log includes activity, symptoms and workplace. Review the entry and tap Save."
+        },
+        "recipe": {
+          "term": "Your own meals",
+          "text": "Under Meals you build a regular meal from ingredients in grams or household measures. Glidepath adds up the carbs. A ‘≥’ means an ingredient has no carb value yet and the total is a lower bound."
+        },
+        "describe": {
+          "term": "Describing",
+          "text": "Choose ‘Describe or photograph’ under Meals and type, for example, ‘150 g quark with 40 g oats’. Glidepath recognises products, amounts and household measures using the local NEVO table. Unknown parts stay visible so you can complete them."
+        },
+        "photo": {
+          "term": "Photo (on your device)",
+          "text": "A photo helps pick one main product. The analysis runs on your device; the first time, the image model is downloaded (about 101 MB). A photo does not give a reliable weight: check the preparation and grams."
+        },
+        "ai": {
+          "term": "Recipe and portion through AI (optional)",
+          "text": "If you switch on the meal assistant in Settings, Glidepath can use the dish name and a reduced photo to find a recipe and estimate your portion through OpenAI, or run a one-off analysis through Claude. This is off by default, may cost money and only shares the name and the reduced photo. You always check the proposal before you save."
+        },
+        "nevo": {
+          "term": "Looking up in NEVO",
+          "text": "Under Ingredients you search the Dutch Food Composition Database. Pick the right variant (raw or prepared) and save the product as an ingredient. For branded products the label is what counts."
+        },
+        "weigh": {
+          "term": "Weighing helps",
+          "text": "In a photo proposal, enter your weighed portion and choose ‘Remember measured weight’. For the same recipe and tableware, Glidepath then uses your own weighings. You set up your tableware in Settings."
+        }
+      },
+      "note": "Estimated portions (from a photo or saved without checking) stay an estimate and are not used by the dose calculator. Meals with NEVO ingredients give no result there either."
+    },
+    "assistant": {
+      "title": "Working with your AI assistant",
+      "summary": "Connect ChatGPT, Claude and Codex and manage their permissions.",
+      "intro": "Choose sample data, weekly summaries or full read access for ChatGPT. Full access lets you compare past months and combine glucose with food, medication, symptoms, sport, sleep and heart rate. OpenAI can also read your notes. The following permissions apply to Claude and Codex.",
+      "canTitle": "What Claude and Codex can do with permission",
+      "c1": "Read summaries: glucose over a period, what happened around a workout, sport and recovery, and your health entries.",
+      "c2": "Fetch your watch data and put it in Glidepath.",
+      "c3": "Propose a meal, recipe, product or health entry from what you say, correct a logged meal or make a healthier variant of a recipe. You confirm or discard it on Today.",
+      "c4": "Explain what a number means or describe patterns in your own data.",
+      "cannotTitle": "What your assistant does not do",
+      "n1": "No insulin, correction or treatment advice. Discuss any change with your diabetes team.",
+      "n2": "Save anything in your log without your confirmation.",
+      "n3": "Replace your sensor's alarms.",
+      "setupTitle": "Connecting and managing",
+      "setup": "Copy the MCP address in Data and use OAuth in ChatGPT. Check that you will return to chatgpt.com. To change the chosen access, reconnect and refresh the tools in ChatGPT. Revoke access in Data.",
+      "examplesTitle": "Examples to ask",
+      "e1": "What was my time in range over the last 14 days, compared with the two weeks before?",
+      "e2": "What did my glucose do during and after my ride on Saturday?",
+      "e3": "Fetch my Suunto data for this week.",
+      "e4": "Put in my log that I felt tired today, a 2 out of 5.",
+      "e5": "I had chilli at half past six tonight, but with 150 grams of rice instead of 200. Prepare that for me.",
+      "e6": "Find a recipe for lentil soup and make a variant with more protein and fewer carbs."
+    },
+    "glossary": {
+      "title": "Glossary",
+      "summary": "Terms and abbreviations, in Dutch and English.",
+      "intro": "The terms you come across in Glidepath and in reports from your care provider, with the Dutch and the English name.",
+      "note": "The default thresholds follow the international consensus. Agree your personal targets with your diabetes team."
+    },
+    "agp": {
+      "title": "How to read the glucose profile (AGP)",
+      "summary": "What the line and the bands in the glucose profile mean.",
+      "body": "The glucose profile lays all days of a period on top of each other, as if it were one day. That way you see at which times of day your glucose is usually high, low or variable.\n\nThe dark line is the median: half of your values at that time lie below it, half above. The dark band (25–75%) shows where the middle half of your values lies. The light band shows the spread without the outliers.",
+      "stepsTitle": "Step by step",
+      "s1": "First check that there is enough data: with low sensor coverage the profile tells you less.",
+      "s2": "Follow the median: does it usually lie between {low} and {high} {unit}?",
+      "s3": "Look at the width of the bands: a narrow band means your days are alike, a wide band that they differ.",
+      "s4": "Note the times when the bottom of the band goes below {low} {unit}: low values occur there.",
+      "s5": "Look for times when the band rises, for example after meals, and discuss them with your diabetes team.",
+      "pro": "Per half hour of the day (48 blocks) over all sensor readings in the period: median (p50), interquartile range (p25–p75) and p10–p90. Percentiles use the inclusive method (linear interpolation). The standard AGP (Bergenstal et al., Diabetes Care 2018) shows p5–p95 as the outer band; Glidepath shows p10–p90. Local time in the configured time zone. Battelino et al. 2019 recommends at least 14 days with at least 70% sensor coverage."
+    },
+    "calc": {
+      "title": "How Glidepath calculates",
+      "summary": "Glucose source, percentages, GMI, morning value and response after an event.",
+      "intro": "Glidepath calculates with fixed, traceable rules, so you can check the figures yourself. They are listed exactly below.",
+      "items": {
+        "source": {
+          "term": "Glucose source",
+          "text": "Sensor readings every 15 minutes from LibreView, supplemented by LibreLinkUp where the export does not reach yet. No sensor data in a period? Then the dashboard uses your finger-prick readings from the log."
+        },
+        "shares": {
+          "term": "Percentages",
+          "text": "Share of readings (gaps do not count). Sensor coverage = measured quarter hours divided by the elapsed quarter hours of the period (a daylight-saving changeover day has 92 or 100). Judgements such as ‘above target’ only with at least 70% coverage; best and worst day only from completed days with enough readings."
+        },
+        "gmi": {
+          "term": "GMI",
+          "text": "12.71 + 4.70587 × mean (mmol/mol), Bergenstal 2018. Only shown with at least 14 days and 70% coverage."
+        },
+        "morning": {
+          "term": "Morning value",
+          "text": "Mean sensor reading in the morning window from Settings, only before the first logged food. Not a true fasting measurement."
+        },
+        "duplicates": {
+          "term": "Duplicate readings",
+          "text": "If two sources lie within 5 minutes, one value counts. If they differ by more than {delta} {unit}, they do not count and the dashboard reports it."
+        },
+        "reaction": {
+          "term": "Response after an event",
+          "text": "Start = mean from 20 min before to 5 min after. Peak and lowest within the window from Settings. Food with other food within 1.5 hours before or after ‘overlaps’ and does not count in averages, nor do events with less than 90 minutes of readings after them."
+        },
+        "kind": {
+          "term": "Kind of event",
+          "text": "Libre insulin is Insulin; a Libre food entry is always a Meal; notes with words such as exercise, running, walking become Exercise, with breakfast, lunch, ate a Meal."
+        },
+        "double": {
+          "term": "Counting twice",
+          "text": "If you complete a Libre event, your carbs and insulin count instead of those from Libre. If you log everything twice, switch off ‘Count carbs and insulin from the Libre app’. There is no need to enter a watch workout in the Libre app too. Glidepath uses the workout time to show available sensor readings. Choose Merge in the Log to group duplicate entries. Unlink shows the sources separately again. Logged minutes count once for a matching watch workout within an hour."
+        },
+        "carbs": {
+          "term": "Carbohydrates",
+          "text": "Confirmed = entered by you or from a complete meal. ‘≥’ = lower bound, because an ingredient had no carb value. Suggestions do not count in totals."
+        },
+        "complement": {
+          "term": "Completing a Libre event",
+          "text": "An addition is linked directly to the Libre event (to the id of its source row). A new import therefore never shifts anything, and the Libre row itself stays unchanged."
+        },
+        "snapshot": {
+          "term": "Carbs fixed at logging",
+          "text": "When you pick a meal, Glidepath keeps its composition and carbs as they were at that moment. Changing or deleting the recipe later does not change your history."
+        },
+        "dayParts": {
+          "term": "Parts of the day",
+          "text": "By local time: before 05:00 snack, 05:00–10:30 breakfast, 10:30–15:00 lunch, 16:30–20:30 dinner, other times snack."
+        }
+      }
+    },
+    "consult": {
+      "title": "Preparing for your appointment",
+      "summary": "What to bring and which questions you can ask.",
+      "body": "An appointment with your diabetes nurse or consultant goes better when you have your data at hand and write down your questions beforehand.",
+      "bringTitle": "Bring",
+      "b1": "The report of the last 14 days (time in range, glucose profile, GMI and variability on one page).",
+      "b2": "Events or days that stood out to you, with what you ate, did or felt at the time.",
+      "b3": "Your current settings: thresholds and, if you use the dose calculator, your carb ratios and correction factors.",
+      "questionsTitle": "Questions you can ask",
+      "q1": "Which targets for time in range and time below range suit me?",
+      "q2": "Do the thresholds in my Settings match what we agreed?",
+      "q3": "What stands out to you in my glucose profile, and at which times?",
+      "q4": "Are my carb ratios and correction factors still up to date?",
+      "q5": "What do you see around my workouts and at night?",
+      "q6": "What would you like me to keep track of until the next appointment?",
+      "note": "Glidepath gives no treatment advice. Discuss any change with your diabetes team."
+    },
+    "safety": {
+      "title": "Please note",
+      "summary": "What Glidepath is and is not, and how the dose calculator works.",
+      "notice": "Glidepath is a personal tool for keeping track and seeing patterns, not a medical device. It does not replace your sensor's alarms. Carb values are indicative; the label is leading. Agree your insulin dose, carb ratio and correction factor with your diabetes team.",
+      "doseTitle": "Dose calculator",
+      "dose": "The dose calculator is off by default. When switched on it calculates carbs ÷ carb ratio + (glucose − target) ÷ correction factor, rounded to your pen step, with your own values. Active insulin is not subtracted but shown as a warning. It gives no number without a glucose value, if your finger-prick reading or a sensor reading around that moment is below your low threshold (never lower than {floor}), if the moment is more than 30 minutes from now, if you have not confirmed your carbs as complete, if there is unconfirmed insulin from the Libre app within the action time, or if the result is above your maximum.",
+      "lag": "Sensor glucose lags a few minutes behind blood glucose, more with fast changes (such as during exercise)."
+    },
+    "privacy": {
+      "title": "Privacy and your data",
+      "summary": "Where your data is, who can reach it, exporting and deleting.",
+      "intro": "Glidepath is made for one person. Your data is on your own server, not with an app company.",
+      "items": {
+        "where": {
+          "term": "Where it is",
+          "text": "On your own server (VPS). The app can only be reached after signing in through Cloudflare Access with your own account."
+        },
+        "originals": {
+          "term": "Originals are kept",
+          "text": "Every file read in is kept unchanged, with the import as its origin. Additions and corrections sit next to it; the original is never overwritten."
+        },
+        "external": {
+          "term": "What leaves the server",
+          "text": "By default nothing with health values, except what you switch on yourself: LibreLinkUp fetches values from Abbott, and your assistant reads what you ask for. Searching NEVO and photo analysis on your device stay local."
+        },
+        "ai": {
+          "term": "Meal assistant through AI",
+          "text": "Only if you switch it on in Settings. Then the dish name and a reduced photo go to OpenAI or Anthropic. Your tableware and weighings are not sent. Temporary AI estimates are stored encrypted, usable for 30 days, and you can clear them."
+        },
+        "export": {
+          "term": "Exporting",
+          "text": "Under Data you download everything, or a period, as one readable JSON file. Access credentials are never included."
+        },
+        "delete": {
+          "term": "Deleting permanently",
+          "text": "Under Data you first see what would be removed for a period; then you can delete it permanently. You cannot undo that in Glidepath. Backups, LibreView, Suunto, Garmin and conversations with your assistant are outside its reach."
+        }
+      }
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "summary": "Old reading, duplicate meal, no GMI, missing workout and more.",
+      "intro": "Short answers to what stands out most often.",
+      "items": {
+        "stale": {
+          "q": "My latest glucose reading is old.",
+          "a": "LibreLinkUp fetches regularly, so the latest reading can be tens of minutes old. Check Data → Status for an error. For a decision right now, your sensor app is what counts."
+        },
+        "double": {
+          "q": "A meal or insulin dose shows up twice.",
+          "a": "It is probably in the Libre app and also a separate entry in the Log. Complete the Libre event instead. If you deliberately log everything twice, switch off ‘Count carbs and insulin from the Libre app’ in Settings."
+        },
+        "gmi": {
+          "q": "I don't see a GMI.",
+          "a": "GMI only appears with at least 14 days and at least 70% sensor coverage. Choose a longer period or wait for more data."
+        },
+        "excluded": {
+          "q": "An event is ‘not counted’.",
+          "a": "There were too few sensor readings after it (less than 90 minutes), or you ate something else within 1.5 hours. The event is still shown, but does not count in averages and rankings."
+        },
+        "workout": {
+          "q": "A workout is missing.",
+          "a": "Suunto data comes in through your assistant or an upload. Ask your assistant to fetch your Suunto data, or upload the workout under Data. Check Data → Status for the last sync."
+        },
+        "noGlucose": {
+          "q": "A workout has no glucose.",
+          "a": "Glucose only exists for the period that came in through an export or LibreLinkUp. Older workouts may therefore have no glucose curve."
+        },
+        "lower": {
+          "q": "What does ‘≥’ next to carbs mean?",
+          "a": "At least: an ingredient has no carb value yet. Fill it in under Ingredients and the total is right again."
+        },
+        "dose": {
+          "q": "The dose calculator gives no number.",
+          "a": "That is on purpose. It gives no number when your finger prick or a sensor reading around that moment is below your low limit, when there is no glucose value, when the event is more than 30 minutes from now, when your carbs are not confirmed or when there is unconfirmed insulin within the action time. The reason is shown."
+        },
+        "language": {
+          "q": "How do I change the language or unit?",
+          "a": "In Settings, at the top. The choice applies on all your devices."
+        },
+        "phone": {
+          "q": "Can I put Glidepath on my iPhone as an app?",
+          "a": "Yes. Open Glidepath in Safari, choose Share and then ‘Add to Home Screen’. It then opens as a separate app."
+        }
+      }
+    }
+  },
+  "glossary": {
+    "tir": {
+      "abbr": "TIR",
+      "nl": "Tijd in bereik",
+      "en": "Time in Range",
+      "meaning": "Share of your sensor readings between {low} and {high} {unit}."
+    },
+    "tbr": {
+      "abbr": "TBR",
+      "nl": "Tijd onder bereik",
+      "en": "Time Below Range",
+      "meaning": "Share below {low} {unit}; counted separately below {veryLow} {unit} (very low)."
+    },
+    "tar": {
+      "abbr": "TAR",
+      "nl": "Tijd boven bereik",
+      "en": "Time Above Range",
+      "meaning": "Share above {high} {unit}; counted separately above {veryHigh} {unit} (very high)."
+    },
+    "titr": {
+      "abbr": "TITR",
+      "nl": "Tijd in strak bereik",
+      "en": "Time in Tight Range",
+      "meaning": "Share between {low} and {tight} {unit}: a stricter measure than time in range."
+    },
+    "gmi": {
+      "abbr": "GMI",
+      "nl": "Glucose Management Indicator",
+      "en": "Glucose Management Indicator",
+      "meaning": "An estimate of your HbA1c from your mean sensor glucose; not a lab value."
+    },
+    "cv": {
+      "abbr": "CV",
+      "nl": "Variatie",
+      "en": "Variability (CV)",
+      "meaning": "How much your glucose fluctuates: standard deviation divided by the mean, as a percentage."
+    },
+    "coverage": {
+      "abbr": "–",
+      "nl": "Sensordekking",
+      "en": "Sensor coverage",
+      "meaning": "The share of time your sensor gave readings; below 70% the figures tell you less."
+    },
+    "agp": {
+      "abbr": "AGP",
+      "nl": "Glucoseprofiel",
+      "en": "Glucose profile (AGP)",
+      "meaning": "All your days laid on top of each other: median and spread per time of day."
+    },
+    "carbs": {
+      "abbr": "KH",
+      "nl": "Koolhydraten",
+      "en": "Carbohydrates (carbs)",
+      "meaning": "Carbohydrates in grams, from your meals or entered yourself."
+    },
+    "units": {
+      "abbr": "EH",
+      "nl": "Eenheden insuline",
+      "en": "Units (U)",
+      "meaning": "Units of insulin, as you note them in your log or the Libre app."
+    },
+    "event": {
+      "abbr": "–",
+      "nl": "Moment",
+      "en": "Event",
+      "meaning": "Something you logged at a point in time: meal, insulin, exercise, note or measurement."
+    },
+    "journal": {
+      "abbr": "–",
+      "nl": "Gezondheidsregistraties",
+      "en": "Health entries",
+      "meaning": "Weight, wellbeing, symptoms, stress and notes in your log."
+    },
+    "iob": {
+      "abbr": "IOB",
+      "nl": "Actieve insuline",
+      "en": "Insulin on Board",
+      "meaning": "Insulin you injected earlier that is still working. Glidepath does not subtract it, but shows a warning."
+    },
+    "carbRatio": {
+      "abbr": "–",
+      "nl": "KH-ratio",
+      "en": "Insulin-to-carb ratio (ICR)",
+      "meaning": "How many grams of carbohydrate one unit of rapid insulin covers. Agreed with your diabetes team."
+    },
+    "isf": {
+      "abbr": "–",
+      "nl": "Correctiefactor",
+      "en": "Insulin sensitivity factor (ISF)",
+      "meaning": "Roughly how many {unit} your glucose drops per unit of rapid insulin. Agreed with your diabetes team."
+    },
+    "hrv": {
+      "abbr": "HRV",
+      "nl": "Hartslagvariabiliteit",
+      "en": "Heart rate variability",
+      "meaning": "How much the time between heartbeats varies, measured by your watch at night. Higher usually means better recovered; compare mainly with yourself."
+    },
+    "resources": {
+      "abbr": "Daily resources",
+      "nl": "Dagelijkse bronnen",
+      "en": "Daily resources",
+      "meaning": "Your energy right now according to Suunto, from 0 to 100%, like a battery. Not the recovery status in the Suunto app, which looks at your HRV and sleep of seven days and your training balance."
+    },
+    "nevo": {
+      "abbr": "NEVO",
+      "nl": "Nederlands Voedingsstoffenbestand",
+      "en": "Dutch Food Composition Database",
+      "meaning": "RIVM table with the nutritional values of Dutch products. Glidepath uses version 2025/9.0."
+    },
+    "llu": {
+      "abbr": "LLU",
+      "nl": "LibreLinkUp",
+      "en": "LibreLinkUp",
+      "meaning": "Abbott's app for following someone's glucose. Glidepath uses a follower account to fetch your recent sensor readings."
+    },
+    "mcp": {
+      "abbr": "MCP",
+      "nl": "Koppeling met je AI-assistent",
+      "en": "Model Context Protocol",
+      "meaning": "The way an AI assistant such as Claude talks to Glidepath safely: only with the rights you grant."
+    }
+  },
+  "help": {
+    "intro": "Search for a word below, or pick a screen or guide. New here? Start with ‘Getting started’."
+  },
+  "startCta": {
+    "title": "New here?",
+    "text": "Six steps from an empty app to a log that keeps itself up to date.",
+    "button": "Getting started"
+  },
+  "search": {
+    "label": "Search the help",
+    "placeholder": "For example GMI, double, photo or LibreLinkUp",
+    "none": "Nothing found for ‘{q}’. Try another word or look in the Glossary.",
+    "results": {
+      "one": "{count} result",
+      "other": "{count} results"
+    },
+    "kind": {
+      "screen": "Screen",
+      "guide": "Guide",
+      "item": "Item",
+      "term": "Term"
+    }
+  },
+  "guideGroups": {
+    "begin": "Getting started",
+    "understand": "Understanding the numbers",
+    "care": "Care, safety and privacy",
+    "questions": "Questions"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "weekOf": "Week {from} to {to}, average",
+  "soFar": "so far",
+  "perDay": "average per day",
+  "thisDay": "this day",
+  "week": "7-day average",
+  "mean": "average {v}",
+  "bpm": "bpm",
+  "hoursMin": "{h} h {m} min",
+  "tooFew": "Not enough data in this period yet.",
+  "tooFewShort": "not enough data",
+  "noWatch": "No watch data in this period.",
+  "widened": "One day says little here, so you see the last 14 days.",
+  "building": "Your fitness level is still building up. Glidepath counts from zero and has {days} days now, so part of any rise comes from the build-up itself. After about four months that effect is small.",
+  "level": {
+    "title": "Fitness level and training fatigue",
+    "short": "Fitness"
+  },
+  "fatigue": {
+    "title": "Training fatigue",
+    "short": "Fatigue",
+    "load": "Load per day",
+    "lead": "Fatigue {fatigue} next to fitness {fitness}. If fatigue is higher, you trained more in the last week than you are used to."
+  },
+  "form": {
+    "title": "Form",
+    "short": "Form",
+    "far": "far above usual",
+    "lead": "{pct}% of your fitness: {word}.",
+    "is": {
+      "far": "far more than usual",
+      "above": "more than usual",
+      "even": "in balance",
+      "fresh": "rested",
+      "rest": "far less than usual"
+    }
+  },
+  "change": {
+    "title": "Change in fitness",
+    "short": "Change",
+    "sub": "compared with a week earlier"
+  },
+  "vo2max": {
+    "title": "VO2max",
+    "short": "VO2max",
+    "none": "No estimate in this period."
+  },
+  "status": {
+    "title": "Recovery status",
+    "short": "Recovery status",
+    "own": "Glidepath's own estimate, not the number in the Suunto app. Suunto does not share that number or its weights. 75% is what you are used to.",
+    "is": {
+      "high": "Well recovered",
+      "middle": "Partly recovered",
+      "low": "Poorly recovered"
+    },
+    "part": {
+      "hrv": "HRV",
+      "sleep": "Sleep",
+      "form": "Training balance"
+    },
+    "hrv": "{avg} ms, normal for you {low} to {high}",
+    "sleep": "{avg} per night on average",
+    "form": "{pct}%, {word}"
+  },
+  "trend": {
+    "title": "Recovery status over time"
+  },
+  "sleep": {
+    "title": "Sleep",
+    "short": "Sleep",
+    "lead": "{avg} on average over {n} nights.",
+    "guide": "7 hours"
+  },
+  "hrv": {
+    "title": "HRV",
+    "lead": "Your weekly average is {avg} ms. Normal for you is {low} to {high} ms.",
+    "band": "Normal for you",
+    "night": "Per night"
+  },
+  "feeling": {
+    "title": "Feeling",
+    "training": "After your workout",
+    "day": "In your journal",
+    "none": "No feeling recorded in this period yet. Choose it on your watch after a workout, or log it in Glidepath.",
+    "missing": "No feeling on your watch yet, look back in Coach:"
+  },
+  "heart": {
+    "title": "Heart rate",
+    "short": "Heart rate",
+    "sub": "lowest {low}, highest {high}",
+    "range": "Lowest to highest",
+    "mean": "Average"
+  },
+  "steps": {
+    "title": "Steps",
+    "short": "Steps"
+  },
+  "burned": {
+    "short": "Burned",
+    "sub": "of which {n} by moving",
+    "active": "moving only: {n}"
+  },
+  "eaten": {
+    "short": "Eaten",
+    "sub": "logged on {n} of {total} days",
+    "meals": {
+      "one": "{count} meal logged",
+      "other": "{count} meals logged"
+    },
+    "none": "no meals with kcal logged"
+  },
+  "energy": {
+    "title": "Calories: burned and eaten",
+    "rest": "At rest",
+    "active": "By moving",
+    "eaten": "Eaten, logged",
+    "partial": "On {n} of {total} days a meal had no energy value (open dot, ≥).",
+    "note": "Eaten is only what you logged, so do not read the difference with burned as a deficit or surplus.",
+    "rest_scale": "Energy at rest: {kcal} kcal per day, from your scale.",
+    "rest_formula": "Energy at rest: {kcal} kcal per day, calculated from your profile and weight.",
+    "noRest": "Energy at rest is unknown, so there is no total.",
+    "addBody": "Complete your profile and weight"
+  },
+  "help": {
+    "level": {
+      "title": "Fitness level and training fatigue",
+      "what": "Fitness is your average training load over about six weeks. Fatigue is the same over about one week.",
+      "read": "When fitness rises, you train more than in the weeks before. Fatigue reacts faster.",
+      "watch": "The numbers differ from the Suunto app. Suunto uses TSS, Glidepath uses minutes per heart rate zone. Compare the line, not the number.",
+      "calc": "Load per day = minutes per heart rate zone times 1 to 5. Fitness and fatigue are exponential averages over 42 and 7 days, starting at zero. A day without data does not count and leaves the average as it was. After more than seven such days in a row the build-up starts again.",
+      "limits": "Only workouts with heart rate zones count. Strength training weighs little, because heart rate says little about it.",
+      "source": "Same calculation as in Coach (docs/athlete.md)."
+    },
+    "fatigue": {
+      "title": "Training fatigue",
+      "what": "Your average training load of about the last week, with the load per day as bars.",
+      "read": "The line rises after a hard day and drops within a few days of rest.",
+      "calc": "Exponential average over 7 days of the load per day (minutes per heart rate zone times 1 to 5).",
+      "limits": "About training only. Work, illness and poor sleep are not in it."
+    },
+    "form": {
+      "title": "Form",
+      "what": "Fitness minus fatigue, as a share of your fitness. It shows whether you did more or less in the last week than you are used to.",
+      "read": "Below zero you trained more than usual, above it less. Around zero is in balance. It is normal for form to drop in a build-up week.",
+      "watch": "The words next to the percentages are indicative. Only the boundary at -30% is a common one.",
+      "calc": "Form of today = fitness minus fatigue at the end of yesterday, divided by that fitness. Boundaries: -30, -10, 5 and 20%.",
+      "limits": "Says nothing about how you feel. No training advice."
+    },
+    "change": {
+      "title": "Change in fitness",
+      "what": "How much your fitness level differs from a week earlier.",
+      "read": "Above zero your fitness grew, below zero it dropped.",
+      "watch": "In the first months the line also rises because the calculation starts at zero.",
+      "calc": "Fitness level of the day minus that of seven days earlier."
+    },
+    "vo2max": {
+      "title": "VO2max",
+      "what": "The estimate of your maximum oxygen uptake, for each workout where your watch gave one.",
+      "read": "Look at the direction over months. A difference of one point says little.",
+      "calc": "Unchanged from the watch, one brand at a time. With more workouts on a day the last one counts.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "status": {
+      "title": "Recovery status",
+      "what": "An estimate of how recovered you are, from three things: your HRV, your sleep and your training balance of the last week.",
+      "read": "75% is what you are used to. Look mainly at which of the three parts is low.",
+      "watch": "This is not the number in the Suunto app. Suunto uses the same three parts, but does not share the number or its weights. Differences of tens of percent are possible. Daily resources is something else again: your energy at this moment.",
+      "calc": "Each part runs from 0 to 100, with 75 as normal. HRV: weekly average against the 60 nights before it, 50 points per standard deviation. Sleep: weekly average, 75 at 7 hours and 25 points per hour. Training balance: 75 at a form of 0%, 0 at -45%. The status is the plain average and needs at least two parts. A week needs four nights, your normal needs fourteen.",
+      "limits": "The scale and weights are a choice of Glidepath and have not been validated. Not a medical measurement and no training advice."
+    },
+    "trend": {
+      "title": "Recovery status over time",
+      "what": "The recovery status of every day in the period.",
+      "read": "The line moves slowly, because each point covers a week.",
+      "limits": "Glidepath's own estimate, not the number in the Suunto app."
+    },
+    "sleep": {
+      "title": "Sleep",
+      "what": "Your sleep per night, with the average of the last seven nights as a line.",
+      "read": "The dashed line is 7 hours, the lower limit usually recommended for adults.",
+      "calc": "By the date you woke up. A night in parts counts together, naps do not. The weekly average needs at least four nights.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "hrv": {
+      "title": "HRV",
+      "what": "The variation between your heartbeats during sleep. Dots are single nights, the line is your weekly average.",
+      "read": "The band is what is normal for you. If the line is below it, your body may be under more strain than usual, for example from training, little sleep, alcohol or illness.",
+      "watch": "HRV differs a lot between people. Compare only with yourself.",
+      "calc": "Band = average of the 60 nights before the last week, plus and minus 0.75 standard deviation, from fourteen nights on and of one watch brand.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "feeling": {
+      "title": "Feeling",
+      "what": "How you felt: after a workout on your watch, and in your journal in Glidepath.",
+      "read": "Both run from 1 (poor) to 5 (very good). Put them next to your sleep and fatigue.",
+      "calc": "Average per day when you chose more than once. A day without a choice stays empty."
+    },
+    "heart": {
+      "title": "Heart rate",
+      "what": "Your heart rate over the day: the bar runs from the lowest to the highest value, the line is the average.",
+      "read": "A lower average or a lower bottom than usual often goes with rest. A workout pulls up the top.",
+      "calc": "Day values as delivered by the watch, per hour for a single day. For a long period the average of the lowest, average and highest values per week.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "steps": {
+      "title": "Steps",
+      "what": "Your steps per day, with the average as a dashed line.",
+      "calc": "Average over finished days with data. For a single day you see the steps per hour.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "burned": {
+      "title": "Calories burned",
+      "what": "What your body uses per day: at rest plus by moving.",
+      "calc": "Suunto only delivers the energy of moving. Energy at rest comes from your last weighing with BMR, or else from the Mifflin-St Jeor formula with your weight, height, age and sex. With Garmin, rest is already in the day total.",
+      "limits": "An estimate. Watches can easily be well off on energy."
+    },
+    "eaten": {
+      "title": "Calories eaten",
+      "what": "The energy of the meals you logged in Glidepath, averaged over days with a logged meal.",
+      "watch": "Not logged is unknown, not zero. A ≥ means that a product has no energy value.",
+      "calc": "Sum per day from labels and NEVO."
+    },
+    "energy": {
+      "title": "Burned and eaten",
+      "what": "Per day the calories burned as a bar and the logged meals as a dot.",
+      "read": "Compare only days on which you logged everything. An open dot means it was at least that much.",
+      "calc": "See the explanation of Burned and Eaten. For today, rest counts up to now.",
+      "limits": "Both sides are estimates. No nutrition or insulin advice.",
+      "source": "Watch, scale or profile, and your meals (RIVM NEVO and labels)."
+    }
+  }
+}

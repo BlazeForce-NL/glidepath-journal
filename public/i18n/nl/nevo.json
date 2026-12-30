@@ -1,0 +1,125 @@
+{
+  "title": "Zoek in NEVO",
+  "kicker": "RIVM · Nederlandse voedingsmiddelen",
+  "per100g": "100 g",
+  "per100ml": "100 ml",
+  "perBasis": "per {basis}",
+  "source": "NEVO {version} · {code}",
+  "sourceEdited": "NEVO {version} · {code} · KH handmatig aangepast",
+  "carbsG": "{carbs} g KH",
+  "carbsPer100ml": "{carbs} g KH per 100 ml",
+  "foodMeta": "NEVO {version} · code {code} · per {basis}",
+  "back": "‹ Alle resultaten",
+  "unknown": "Onbekend",
+  "traces": "Sporen",
+  "kcal": "{value} kcal",
+  "grams": "{value} g",
+  "nutrient": {
+    "energy": "Energie",
+    "protein": "Eiwit",
+    "fat": "Vet",
+    "fibre": "Vezels",
+    "sugars": "Suikers",
+    "polyols": "Polyolen"
+  },
+  "nutrientNote": "Suikers en polyolen zijn al in de koolhydraten opgenomen. Gebruik bij een merkproduct het actuele etiket.",
+  "mlOnly": "Alleen per 100 ml beschikbaar. Opslaan als gram is niet mogelijk.",
+  "search": {
+    "label": "Product of code",
+    "placeholder": "Bijv. rijst gekookt of 658",
+    "hint": "Zoek op naam, synoniem of NEVO-code. Let op de bereiding en het eetbare gewicht.",
+    "busy": "Zoeken…",
+    "none": "Geen resultaat. Probeer minder woorden of een andere naam.",
+    "first": {
+      "one": "Eerste {shown} van {count} resultaat. Verfijn je zoekopdracht.",
+      "other": "Eerste {shown} van {count} resultaten. Verfijn je zoekopdracht."
+    },
+    "results": {
+      "one": "{count} resultaat · Kies een product om te vergelijken.",
+      "other": "{count} resultaten · Kies een product om te vergelijken."
+    },
+    "failed": "NEVO kon niet laden. {detail}"
+  },
+  "compare": {
+    "none": "Geen vergelijking",
+    "with": "Vergelijk met eigen ingrediënt",
+    "weight": "Gewicht (g)",
+    "weightInvalid": "Vul een gewicht tussen {min} en {max} gram in.",
+    "nevo": "NEVO · g KH",
+    "own": "Eigen · g KH",
+    "diff": "Verschil · g KH",
+    "carbTraces": "NEVO meldt sporen van koolhydraten bij de waarde 0.",
+    "mlPortion": "Je eigen portie noemt ml. Weeg in gram voor een geldige vergelijking.",
+    "noMeasure": "Geen passende grammaat in Portie-online. Weeg de portie zelf."
+  },
+  "recipes": {
+    "title": "Als je dit ingrediënt zou vervangen",
+    "carbs": "{carbs} g KH",
+    "atLeast": "minstens {carbs} g KH",
+    "line": "{meal} ({grams} g van dit ingrediënt) · {before} → {after}"
+  },
+  "save": {
+    "title": "Bewaar als eigen variant",
+    "name": "Nieuwe naam",
+    "duplicateName": "{name} (NEVO {code})",
+    "remember": "Dit gewicht als standaardportie bewaren",
+    "confirm": "Product, bereiding en gramgewicht gecontroleerd",
+    "note": "Je huidige ingrediënten en maaltijden blijven gelijk. De dosishulp gebruikt geen maaltijden met NEVO-ingrediënten tijdens de proef.",
+    "submit": "Nieuw ingrediënt opslaan"
+  },
+  "credit": {
+    "file": "Bronbestand",
+    "license": "Licentie",
+    "changes": "Selectie van voedingsstoffen, zoekindex, portieberekening en afronding door Glidepath."
+  },
+  "help": {
+    "intro": "Zoek Nederlandse producten in het NEVO-bestand van het RIVM, vergelijk ze met je eigen ingrediënt en bewaar ze desgewenst als nieuw ingrediënt.",
+    "screen": {
+      "title": "Zoeken in NEVO",
+      "what": "NEVO is de Nederlandse tabel met voedingswaarden van het RIVM. Je zoekt op naam, synoniem of NEVO-code en vergelijkt een product met je eigen ingrediënt.",
+      "read": "Elk resultaat toont de koolhydraten per 100 g (of per 100 ml). Kies een product om de waarden voor jouw gewicht te zien.",
+      "watch": "Kies de juiste variant: rauw of bereid, met of zonder schil. Bij een merkproduct is het etiket leidend.",
+      "calc": "Zoeken gebeurt lokaal op de server in de meegeleverde catalogus; de app toont de eerste 20 treffers. Hoeveelheden = gewicht × waarde per 100 g ÷ 100, afgerond op 0,01.",
+      "limits": "Alleen bekijken en vergelijken; niets verandert zonder expliciete opslag als nieuw ingrediënt. De dosishulp geeft geen uitkomst voor maaltijden met NEVO-ingrediënten.",
+      "source": "Nederlands Voedingsstoffenbestand, NEVO-online versie 2025/9.0, RIVM. Licentie CC BY 4.0."
+    },
+    "panel": {
+      "title": "Zoeken in NEVO",
+      "what": "Zoek een product op naam, synoniem of NEVO-code, bijvoorbeeld ‘rijst gekookt’ of ‘658’.",
+      "read": "Rechts in elk resultaat staan de koolhydraten per 100 g of per 100 ml.",
+      "watch": "Gebruik geen persoonlijke notities als zoekterm.",
+      "calc": "De zoekvraag gaat naar je eigen server (GET /api/v1/nevo/search); er gaat geen verzoek naar buiten. De eerste 20 treffers worden getoond.",
+      "limits": "Producten met een basis per 100 ml (53 stuks) zijn alleen te bekijken, niet als gram op te slaan."
+    },
+    "source": {
+      "title": "Bron en licentie",
+      "what": "De voedingswaarden komen uit het Nederlands Voedingsstoffenbestand (NEVO) van het RIVM.",
+      "read": "Bij een ingrediënt uit NEVO staan de versie en de NEVO-code. ‘KH handmatig aangepast’ betekent dat je de koolhydraatwaarde zelf hebt veranderd.",
+      "calc": "Glidepath selecteert voedingsstoffen, indexeert namen en synoniemen, voegt een zoekalias voor droge havermout toe en berekent en rondt porties af.",
+      "limits": "De meegeleverde versie is vast (2025/9.0) en wordt bij het laden gecontroleerd (controlesom, versie, schema). Een nieuwe uitgave komt alleen met een nieuwe appversie.",
+      "source": "Nederlands Voedingsstoffenbestand, NEVO-online versie 2025/9.0, Rijksinstituut voor Volksgezondheid en Milieu (RIVM). Licentie: CC BY 4.0."
+    },
+    "nutrients": {
+      "title": "Voedingswaarden",
+      "what": "Energie, eiwit, vet, vezels, suikers en polyolen voor het gewicht dat je invult.",
+      "read": "‘Onbekend’ betekent dat NEVO geen waarde heeft. ‘Sporen’ betekent een heel kleine hoeveelheid.",
+      "watch": "Suikers en polyolen zitten al in de koolhydraten; tel ze niet nog eens op. Een spoor is geen allergenenwaarschuwing.",
+      "calc": "Waarde = gewicht × waarde per 100 g ÷ 100. Energie in hele kcal, de rest met één decimaal."
+    },
+    "recipes": {
+      "title": "Effect op je maaltijden",
+      "what": "Wat het totaal van elke maaltijd met het gekozen eigen ingrediënt zou worden als je NEVO-waarde gebruikt.",
+      "read": "Links het huidige totaal, rechts het totaal met de NEVO-waarde. ‘Minstens’ betekent dat een ander ingrediënt nog geen KH-waarde heeft.",
+      "watch": "Dit is alleen een vergelijking. Je maaltijden veranderen niet.",
+      "calc": "Per maaltijd: de regels met het gekozen ingrediënt krijgen gram × NEVO-KH per 100 g ÷ 100; de andere regels houden hun eigen KH. Som afgerond op 0,1 g."
+    },
+    "save": {
+      "title": "Bewaren als eigen variant",
+      "what": "Je kunt het NEVO-product als nieuw ingrediënt bewaren, onder een eigen naam.",
+      "read": "Je bestaande ingrediënten en maaltijden blijven gelijk. Het nieuwe ingrediënt kies je daarna zelf in een maaltijd.",
+      "watch": "Bevestig dat product, bereiding en gramgewicht kloppen. De standaardportie is optioneel.",
+      "calc": "De server controleert bevestiging, versie, code, eenheid en naam, leest zelf de bronwaarden en schrijft het ingrediënt en de bron in één transactie. Portie 0,1–2.000 g.",
+      "limits": "Een gelogde maaltijd bewaart de samenstelling en bron van dat moment. De dosishulp geeft geen uitkomst voor maaltijden met NEVO-ingrediënten (proef)."
+    }
+  }
+}

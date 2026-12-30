@@ -1,0 +1,340 @@
+{
+  "timeline": {
+    "trainingTitle": "Glucose en hartslag rond je training",
+    "following": "Bekijk de nacht na deze training →",
+    "open": "Glucose, hartslag en slaap",
+    "title": "Glucose, hartslag en slaap",
+    "range": "Tijdlijn kiezen",
+    "prev": "Vorige periode",
+    "next": "Volgende periode",
+    "night": "Nacht",
+    "day": "Dag",
+    "training": "Training",
+    "date": "Datum",
+    "wake": "Wakker op",
+    "choose": "Kies een training",
+    "glucose": "Glucose",
+    "hr": "Hartslag",
+    "sleep": "Slaap",
+    "nap": "Dutje",
+    "watch": "Horloge",
+    "workout": "Minuutgemiddelde",
+    "hour": "Uurgemiddelde",
+    "measured": "Gemeten",
+    "noHr": "Geen hartslag ontvangen",
+    "noGlucose": "Geen glucose ontvangen",
+    "noReading": "Geen meting dichtbij",
+    "noSleep": "Geen slaapregistratie ontvangen voor deze nacht.",
+    "aria": "Glucose en hartslag op één tijdas met de geregistreerde slaap en trainingen. Schuif of gebruik de pijltjestoetsen om een tijdstip te bekijken.",
+    "inspect": "Tijdstip in de grafiek",
+    "sync": "Laatste horloge-import {time}",
+    "noSync": "Nog geen horloge-import",
+    "disclaimer": "Gelijktijdige veranderingen tonen geen oorzaak.",
+    "stale": "Verversen mislukt. Je ziet de vorige gegevens.",
+    "failed": "De tijdlijn kon niet worden geladen.",
+    "retry": "Opnieuw"
+  },
+  "selection": "Vergelijking op {used} dagen. Buiten de vergelijking vallen {excluded} onvolledige sessies en {repeated} extra sessies op dezelfde dag. De eerste volledige sessie per dag telt mee. Minimaal 80% dekking, geen meetgat boven 45 minuten.",
+  "clockNight": "00.00–06.00 uur · vaste kloktijd",
+  "observed": "Meetdekking rond de training {pct}% · grootste meetgat {gap} min",
+  "nextDayLabel": "Tijd binnen je doelbereik",
+  "nextDayDate": "Dag erna · {date}",
+  "noDayData": "Onvoldoende meetgegevens",
+  "intake": {
+    "carbs": "Koolhydraten",
+    "insulin": "Snelwerkende insuline",
+    "before": "3 uur vóór de start",
+    "during": "Tijdens de training",
+    "after": "Eerste 2 uur na afloop",
+    "bolus": "Bolus in de 3 uur vooraf",
+    "carbsTotal": "Koolhydraten · {value}",
+    "bolusTotal": "Bolus · {value}",
+    "unknownBolus": "Onbekend",
+    "notLogged": "Geen registratie",
+    "missing": {
+      "one": "{count} registratie zonder hoeveelheid",
+      "other": "{count} registraties zonder hoeveelheid"
+    },
+    "incomplete": {
+      "one": "{count} onvolledige registratie",
+      "other": "{count} onvolledige registraties"
+    },
+    "estimated": "{value} (geschat)",
+    "partial": "Minstens {value}"
+  },
+  "kicker": "Sport & glucose",
+  "title": "Wat doet sport met je glucose?",
+  "intro": "Je horlogetrainingen naast je sensorglucose: per sessie en als patroon over tijd. Alleen beschrijvend, met het aantal waarnemingen en hoe zeker een patroon is.",
+  "range": {
+    "from": "Van",
+    "to": "Tot en met"
+  },
+  "min": "{n} min",
+  "unitU": "EH",
+  "tile": {
+    "sessions": "Sessies",
+    "sessionsSub": "uit {workouts} trainingen (direct achter elkaar = één sessie)",
+    "withGlucose": "Vergelijkbare dagen",
+    "withGlucoseSub": "{complete} volledig · sensordata sinds {since}",
+    "medianDrop": "Typische daling",
+    "medianDropSub": "laagste punt t.o.v. start, mediaan (n={n})",
+    "nadirTime": "Laagste punt na",
+    "nadirTimeSub": "mediaan, gerekend vanaf de start",
+    "belowLow": "Onder je grens",
+    "belowLowSub": "van {n} sessies kwam de sensor onder {low}",
+    "recover": "Terug op startwaarde",
+    "recoverSub": "mediaan; {a} van {b} sessies met een daling van {v} of meer"
+  },
+  "conf": {
+    "insufficient": "te weinig data",
+    "indication": "indicatie",
+    "pattern": "verkennend patroon"
+  },
+  "intensity": {
+    "low": "rustig",
+    "moderate": "gemiddeld",
+    "high": "zwaar"
+  },
+  "quality": {
+    "complete": "volledig",
+    "partial": "deels",
+    "insufficient": "onvoldoende"
+  },
+  "status": {
+    "available": "beschikbaar",
+    "building": "groeit",
+    "needsLogging": "loggen nodig",
+    "needsData": "data ontbreekt"
+  },
+  "needMore": "Nog ongeveer {n} sessie(s) per groep nodig voor een patroon.",
+  "proToggle": "Methode tonen",
+  "noAdvice": "Glidepath beschrijft wat er in je eigen data gebeurde. Het geeft geen insuline-, correctie- of koolhydraatadvies en vervangt geen sensoralarm of je zorgteam.",
+  "noSessions": "Nog geen trainingen met glucose in deze periode.",
+  "afterStart": "na {m} min",
+  "notBack": "niet binnen venster",
+  "alsoTraining": "Ook die dag getraind",
+  "zonesAria": "Tijd per hartslagzone: {z}",
+  "chartLink": "Grafiek",
+  "chartLinkAria": "Grafiek van {label} op {when}",
+  "catProgress": "{have} van {need} waarnemingen",
+  "catalogIntro": "Welke vragen je data al kan beantwoorden. Een balk vult zich met elke training met sensordata.",
+  "sessionsTitle": "Sessies ({n})",
+  "sessionsNote": "Glucose in {unit}. De startwaarde is het gemiddelde van 20 minuten vóór tot 5 minuten na de start. De pijlen tonen het verloop in het halfuur ervoor. GlidePath zoekt de laagste waarde vanaf de start tot 4 uur na afloop. De nacht loopt van 00.00 tot 06.00 uur. Het percentage gaat over de hele volgende kalenderdag. Bij voeding en insuline zie je de koolhydraten en de bolus uit de 3 uur vóór de start.",
+  "about": "Glucose komt van je Libre-sensor (15-minutenwaarden), trainingen, hartslagzones en training effect van je horloge. Sensorglucose loopt bij inspanning extra achter op bloedglucose, dus een daling begint in je bloed eerder dan hier te zien is. Patronen tonen samenhang, geen oorzaak; eten, insuline en startwaarde lopen door elkaar. Met weinig sessies zegt een verschil nog weinig: let op het label.",
+  "col": {
+    "when": "Datum en tijd",
+    "sport": "Sport",
+    "duration": "Duur",
+    "intensity": "Intensiteit",
+    "zones": "Zones",
+    "start": "Start",
+    "nadir": "Laagste",
+    "drop": "Laagste − start",
+    "recover": "Terug",
+    "below": "Onder grens",
+    "night": "Nacht",
+    "nextDay": "Dag erna binnen doelbereik",
+    "before": "Voeding en insuline vooraf",
+    "quality": "Data",
+    "chart": "Grafiek",
+    "fall": "Snelste daling"
+  },
+  "legend": {
+    "median": "mediaan",
+    "band": "middelste helft",
+    "target": "doelbereik",
+    "latest": "laatste sessie"
+  },
+  "chart": {
+    "insights": "Wat je data laat zien",
+    "curve": "Glucoseverloop rond de training",
+    "curveAria": "Glucoseverandering ten opzichte van de start voor {label}, {n} sessies",
+    "curveNote": "Elke dunne lijn is één sessie (kleur = intensiteit), de dikke lijn de mediaan van {n} sessies. Verandering ten opzichte van je startwaarde; 0 = start van de training.",
+    "groupChoice": "Kies groep",
+    "start": "start",
+    "hourShort": "u",
+    "offset": "{m} min",
+    "readout": "{at}: mediaan {median} · middelste helft {range} · n={n}",
+    "readoutHint": "Beweeg of tik in de grafiek voor de waarden per kwartier.",
+    "scatter": "Startwaarde en daling",
+    "scatterAria": "Startwaarde tegen daling, {n} sessies",
+    "scatterX": "startwaarde ({unit})",
+    "scatterY": "daling tot laagste punt",
+    "scatterNote": "Eén stip per sessie. Tik op een stip voor de grafiek van die training.",
+    "catalog": "Wat kan Glidepath al zeggen?",
+    "about": "Over deze analyse",
+    "end": "einde",
+    "alignChoice": "Uitlijnen op",
+    "align": {
+      "start": "vanaf start",
+      "end": "vanaf einde"
+    },
+    "curveNoteEnd": "Uitgelijnd op het einde van elke sessie (0 = einde), nog steeds als verandering ten opzichte van je startwaarde. Zo zie je wat er na de training gebeurt, los van hoe lang die duurde. Mediaan van {n} sessies."
+  },
+  "help": {
+    "timeline": {
+      "title": "Glucose, hartslag en slaap",
+      "what": "De bovenste lijn is je glucose, de onderste je hartslag. De gekleurde strook ertussen geeft de door je horloge geregistreerde slaapperioden en trainingen aan.",
+      "read": "Kies Nacht of Dag voor glucose, hartslag en slaap op één tijdlijn. De datum bij Nacht is de dag waarop je wakker werd. De cijfers bovenaan gaan over de hele gekozen periode. Bij Sport & glucose zie je de training met het uur ervoor en twee uur erna. Tik op de lijn voor het meettijdstip.",
+      "calc": "De glucoselijn gebruikt waar mogelijk een voortschrijdend gemiddelde over vijf minuten, net als op Vandaag. De stip staat op de meting. De hartslag komt uit trainingsminuten of losse horlogemetingen. Losse streepjes zijn gemiddelden over een heel uur. De schuif toont glucose tot 7½ minuut en horlogemetingen tot 5 minuten van het gekozen tijdstip.",
+      "limits": "De slaapstrook toont de geregistreerde periode, inclusief eventuele wakkere minuten. Horloges leveren geen tijdstippen per slaapfase. Afzonderlijke perioden blijven apart. Horlogegegevens komen pas binnen na synchronisatie. De tijdlijn doet geen uitspraken over oorzaken.",
+      "source": "Glucose uit Libre, hartslag en slaap van je horloge."
+    },
+    "intro": "Per training zie je wat je glucose deed: vanaf een uur ervoor tot vier uur erna, de nacht en de dag erna. Daaronder staan patronen over al je trainingen, elk met het aantal waarnemingen en een label hoe zeker het is.",
+    "screen": {
+      "title": "Sport & glucose",
+      "what": "Een analyse van je trainingen naast je sensorglucose.",
+      "read": "Een label beschrijft de onderbouwing. Bekijk het aantal onafhankelijke dagen, de spreiding en de uitsluitingen.",
+      "watch": "Een patroon betekent niet dat het de volgende keer weer zo gaat. Vertrouw bij twijfel op je sensor, een vingerprik en je zorgteam.",
+      "calc": "Trainingen die binnen 30 min op elkaar volgen zijn één sessie. Curve: per 15 min de dichtstbijzijnde sensorwaarde binnen 8 min, min de startwaarde; geen interpolatie. Laagste punt: tot 4 uur na het einde. Vergelijkingen: verschil van medianen met 90%-bootstrapinterval. Correlaties: Spearman.",
+      "limits": "Weinig sessies, geen correctie voor verstorende factoren (eten, insuline, startwaarde, tijdstip), geen correctie voor sensorvertraging. Eten en insuline worden apart beoordeeld in de drie uur voor de training.",
+      "source": "Libre (LibreView, LibreLinkUp), je horloge (trainingen, hartslagzones, training effect, slaap), logboek en gezondheidsregistraties."
+    },
+    "sessions": {
+      "title": "Sessies",
+      "what": "Aantal trainingssessies in de periode. Een hardloopronde direct gevolgd door CrossFit telt als één sessie."
+    },
+    "withGlucose": {
+      "title": "Met glucose",
+      "what": "De eerste volledige sessie per dag telt mee. Vanaf een uur vóór de start tot vier uur na het einde is minimaal 80% dekking nodig, zonder gaten groter dan 45 minuten."
+    },
+    "medianDrop": {
+      "title": "Typische daling",
+      "what": "Hoeveel lager je laagste sensorwaarde lag dan je startwaarde, de mediaan over alle sessies.",
+      "calc": "Laagste waarde tussen start en 4 uur na het einde, min het gemiddelde van 20 min voor tot 5 min na de start."
+    },
+    "nadirTime": {
+      "title": "Laagste punt na",
+      "what": "Hoeveel minuten na de start je laagste punt meestal kwam.",
+      "limits": "Sensorglucose loopt achter; je bloedglucose was waarschijnlijk eerder op het laagste punt."
+    },
+    "belowLow": {
+      "title": "Onder je grens",
+      "what": "In hoeveel sessies minstens één sensorwaarde onder je ondergrens lag, van de start tot 4 uur na het einde."
+    },
+    "recover": {
+      "title": "Terug op startwaarde",
+      "what": "Hoe lang het na het laagste punt duurde tot je sensor weer op je startwaarde was.",
+      "calc": "Alleen sessies met een daling van minstens 1 mmol/L; 'niet binnen venster' als dat niet binnen 4 uur na het einde gebeurde."
+    },
+    "insights": {
+      "title": "Wat je data laat zien",
+      "what": "Uitspraken over je eigen trainingen, met n (aantal sessies of nachten) en een label.",
+      "read": "Te weinig data: minder dan 3 per groep. Indicatie: er zijn waarnemingen, maar het verschil kan toeval zijn. Patroon: 6+ per groep en het interval ligt aan één kant van nul. Betrouwbaar: 10+ per groep.",
+      "calc": "Zie 'Methode tonen' per uitspraak.",
+      "limits": "Geen oorzaak, alleen samenhang. Groepen verschillen ook op andere punten (eten, insuline, tijdstip)."
+    },
+    "curve": {
+      "title": "Glucoseverloop",
+      "what": "Hoe je glucose veranderde ten opzichte van de start, van een uur ervoor tot vier uur erna.",
+      "read": "Dunne lijnen = losse sessies, dikke lijn = mediaan, vlak = middelste helft (vanaf 3 sessies). Kies boven de grafiek een sport of intensiteit."
+    },
+    "scatter": {
+      "title": "Startwaarde en daling",
+      "what": "Of je daling samenhangt met hoe hoog je begon.",
+      "read": "Rechts = hoger begonnen, lager = meer gedaald. Kleur = intensiteit."
+    },
+    "catalog": {
+      "title": "Wat kan Glidepath al zeggen?",
+      "what": "Per vraag hoeveel waarnemingen er zijn en hoeveel er nodig zijn voor een patroon.",
+      "read": "'Loggen nodig' betekent dat eten of insuline rond je trainingen niet gelogd is; zonder log is het onbekend, niet nul."
+    },
+    "sessionsTable": {
+      "title": "Sessies",
+      "what": "Kies een training om glucose en hartslag te bekijken. Open Alle details bij een sessie of kies Alle kolommen om te vergelijken. De nacht erna vind je bij Slaap."
+    },
+    "about": {
+      "title": "Over deze analyse",
+      "what": "Waar de cijfers vandaan komen en waar ze ophouden."
+    },
+    "intensity": {
+      "title": "Intensiteit",
+      "what": "Rustig, gemiddeld of zwaar volgens het training effect van je horloge (TE).",
+      "calc": "TE onder 2 = rustig, 2 tot 3 = gemiddeld, vanaf 3 = zwaar. Zonder TE: aandeel tijd in zone 4-5 (onder 10%, 10-30%, vanaf 30%)."
+    },
+    "zones": {
+      "title": "Hartslagzones",
+      "what": "Verdeling van de tijd over zone 1 tot 5 volgens je horloge."
+    },
+    "nadir": {
+      "title": "Laagste",
+      "what": "Laagste sensorwaarde van de start tot 4 uur na het einde, en hoeveel minuten na de start."
+    },
+    "drop": {
+      "title": "Laagste − start",
+      "what": "Het verschil tussen je laagste sensorwaarde tijdens of na de training en je gemiddelde startwaarde. Een plus betekent dat zelfs de laagste waarde hoger lag dan het startgemiddelde."
+    },
+    "night": {
+      "title": "Nacht",
+      "what": "Laagste sensorwaarde tussen 00:00 en 06:00 in de nacht na de training."
+    },
+    "nextDay": {
+      "title": "Tijd binnen je doelbereik",
+      "what": "TIR staat voor Time in Range. Het percentage laat zien hoe vaak je glucose binnen je ingestelde grenzen lag op de kalenderdag nadat je training eindigde.",
+      "read": "Eindigt je training op dinsdag, dan telt heel woensdag mee, van middernacht tot middernacht. Trainingen die op dezelfde dag eindigen tonen hetzelfde dagcijfer. Hieruit kun je niet afleiden welk effect één training had.",
+      "calc": "GlidePath deelt het aantal kwartierwaarden binnen je grenzen door het aantal beschikbare kwartierwaarden. Beide grenswaarden tellen mee. Ontbrekende metingen worden overgeslagen.",
+      "limits": "Je ziet een percentage als minstens 80% van de kwartieren een meting heeft en er geen meetgat langer dan 45 minuten is."
+    },
+    "before": {
+      "title": "Koolhydraten en insuline rond de training",
+      "what": "KH staat voor koolhydraten, uitgedrukt in gram. Een bolus is hier een geregistreerde dosis snelwerkende insuline, uitgedrukt in eenheden (EH). Langwerkende insuline telt hier niet mee.",
+      "read": "De tabel toont de 3 uur voor de start. Bij de training zelf zie je ook de koolhydraten tijdens de training en in de eerste 2 uur erna. Deze periodes blijven gelijk als je de grafiek aanpast.",
+      "limits": "Bij een onvolledige registratie ontbreekt de hoeveelheid of is maar een deel bekend. Geschatte en onvolledige hoeveelheden tellen niet mee bij het vergelijken van koolhydraten. Een onbekende bolus betekent dat de registratie ontbreekt of onduidelijk is. Alleen een geregistreerde nul verschijnt als nul."
+    },
+    "quality": {
+      "title": "Data",
+      "what": "Hoe compleet de glucosedata rond de sessie is: volledig, deels of onvoldoende."
+    },
+    "start": {
+      "title": "Start",
+      "what": "Je sensorglucose bij de start: gemiddelde van 20 min ervoor tot 5 min erna, met het verloop in het halfuur ervoor (dalend, vlak, stijgend)."
+    },
+    "below": {
+      "title": "Onder grens",
+      "what": "Aantal sensorwaarden onder je ondergrens van de start tot 4 uur na het einde."
+    },
+    "teaser": {
+      "title": "Sport & glucose",
+      "what": "De sterkste uitspraken over wat trainingen met je glucose deden in deze periode, met hun label. De volledige analyse staat onder Sport & glucose."
+    },
+    "latest": {
+      "title": "Laatste training",
+      "what": "Je meest recente sessie met glucose: het verloop ten opzichte van de start (de streep is de start), en hoe dat zich verhoudt tot eerdere sessies van dezelfde soort."
+    },
+    "fall": {
+      "title": "Snelste daling",
+      "what": "Hoe snel je sensorwaarde het hardst zakte: de grootste daling over 30 minuten tussen de start en 2 uur na het einde, omgerekend naar per uur.",
+      "read": "Een snelle daling betekent dat je bloedglucose waarschijnlijk al lager was dan de sensor liet zien.",
+      "limits": "Beschrijvend, geen voorspelling. Op basis van 15-minutenwaarden, dus kortere pieken in de daling zie je niet."
+    }
+  },
+  "detail": {
+    "title": "Deze sessie in cijfers",
+    "partOf": "Onderdeel van sessie: {label}.",
+    "none": "Voor deze training is er geen sessieanalyse (geen glucose rond de start).",
+    "more": "Alle sessies en patronen",
+    "startTrend": "Start",
+    "trend": {
+      "down": "dalend",
+      "up": "stijgend",
+      "flat": "vlak"
+    }
+  },
+  "notYet": "Nog niet te zeggen ({n})",
+  "teaser": {
+    "title": "Sport & glucose",
+    "open": "Bekijk analyse",
+    "sub": "{sessions} sessies in deze periode, {withGlucose} in de vergelijking.",
+    "tooFew": "Nog te weinig sessies met glucose voor een uitspraak. Elke training met je sensor erbij telt mee."
+  },
+  "latest": {
+    "title": "Laatste training met glucose",
+    "noCompare": "Nog te weinig eerdere sessies van deze soort om mee te vergelijken.",
+    "compare": "Bij eerdere sessies {label} lag je laagste punt meestal op {usual} ten opzichte van de start (mediaan, n={n}). Een enkele sessie kan daar flink van afwijken."
+  },
+  "perHour": "{v} {unit}/u",
+  "filter": {
+    "showAll": "Toon alle {n} sessies",
+    "onlyGlucose": "Alleen in vergelijking ({n})"
+  }
+}

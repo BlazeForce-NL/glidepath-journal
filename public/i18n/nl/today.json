@@ -1,0 +1,312 @@
+{
+  "prompt": {
+    "portion": "1 portie · {carbs} g koolhydraten",
+    "eaten": "Gegeten",
+    "saved": "{name} gelogd om {time}",
+    "skipped": "{name} vandaag overgeslagen",
+    "dismiss": "Vandaag overslaan",
+    "other": "Andere maaltijd kiezen",
+    "changed": "De suggestie is verlopen of er is al een maaltijd gelogd. Controleer het logboek."
+  },
+  "mealLink": {
+    "title": "Nog geen maaltijd gekoppeld",
+    "logged": "{product} gelogd om {time} · {units} EH",
+    "link": "Maaltijd koppelen",
+    "saved": "Maaltijd gekoppeld",
+    "changed": "Deze registratie is gewijzigd, verwijderd of al gekoppeld. Sluit dit venster en kijk opnieuw op Vandaag.",
+    "hide": "Verbergen",
+    "others": "Meer losse injecties ({count})"
+  },
+  "home": {
+    "lines": "Stippellijnen instellen",
+    "chartMore": "Registraties en lagen",
+    "day": "Cijfers van dit tijdvak",
+    "care": "Controles en metingen",
+    "insights": "Meer inzichten",
+    "at": "om {time}",
+    "pulse": "Hartslag {value} bpm, gemeten om {time}. Open details en synchroniseren.",
+    "pulseNone": "Geen recente hartslag. Open details en synchroniseren.",
+    "since": "al {duration}",
+    "sinceAtLeast": "al ≥ {duration}",
+    "lastInsulin": "Laatst gelogde insuline, zonder langwerkend",
+    "lastMeal": "Laatst gelogde maaltijd",
+    "lowCoverage": "te weinig voor betrouwbare cijfers",
+    "nightLow": "Laagste glucose",
+    "nightGap": "Te weinig metingen vannacht voor een laagste waarde.",
+    "lastTraining": "Bekijk de laatste training",
+    "dextrose": "Dextrose genomen? Loggen"
+  },
+  "title": "Hoe sta je ervoor",
+  "now": {
+    "glucose": "Glucose",
+    "justNow": "Zojuist gemeten · {time}",
+    "within": "Binnen bereik",
+    "lo": "Onder bereik",
+    "hi": "Boven bereik",
+    "sync": "LibreLinkUp · gecontroleerd {time}",
+    "offline": "Geen verbinding · metingen worden niet bijgewerkt",
+    "failed": "LibreLinkUp · ophalen mislukt",
+    "waiting": "LibreLinkUp · wacht op eerste controle",
+    "title": "Nu",
+    "measured": "{ago} · {time}",
+    "none": "Nog geen sensorwaarden in de afgelopen 24 uur.",
+    "stale": "De laatste waarde is van {ago}. Kijk in je sensor-app voor de actuele waarde.",
+    "notAlarm": "Geen alarm: je sensor-app blijft leidend voor waarschuwingen."
+  },
+  "trend": {
+    "rising_fast": "stijgt snel",
+    "rising": "stijgt",
+    "stable": "stabiel",
+    "falling": "daalt",
+    "falling_fast": "daalt snel"
+  },
+  "curve": {
+    "title": {
+      "24h": "Afgelopen 24 uur",
+      "today": "Vandaag"
+    },
+    "none": "Te weinig sensorwaarden om een lijn te tekenen.",
+    "aria": "Sensorglucose met het doelbereik, en daaronder een tijdlijn met wat je hebt gelogd",
+    "nearby": "Momenten dicht bij elkaar",
+    "readingAt": "meting om {time} · {value}",
+    "tapHint": "Tik op een moment op de tijdlijn om te zien wat het was.",
+    "noEvents": "Niets gelogd in deze periode.",
+    "glucoseThen": "glucose toen {value}",
+    "carbs": "koolhydraten",
+    "bolus": "snel",
+    "basal": "basaal"
+  },
+  "tile": {
+    "tir": "Tijd in bereik",
+    "noSensor": "geen sensordata",
+    "below": "Onder bereik",
+    "mean": "Gemiddeld",
+    "carbs": "Koolhydraten",
+    "insulin": "Insuline",
+    "insulinSub": "snel {bolus} · basaal {basal}",
+    "insulinNone": "niet geregistreerd"
+  },
+  "logged": {
+    "title": {
+      "24h": {
+        "one": "Gelogd in de afgelopen 24 uur ({count})",
+        "other": "Gelogd in de afgelopen 24 uur ({count})"
+      },
+      "today": {
+        "one": "Vandaag gelogd ({count})",
+        "other": "Vandaag gelogd ({count})"
+      }
+    },
+    "none": {
+      "24h": "Niets gelogd in de afgelopen 24 uur.",
+      "today": "Nog niets gelogd vandaag."
+    },
+    "peak": "piek {value}",
+    "toLog": "Naar het logboek van vandaag",
+    "yesterday": "gisteren"
+  },
+  "toConfirm": {
+    "one": "{count} te bevestigen",
+    "other": "{count} te bevestigen"
+  },
+  "nutrition": {
+    "one": "De controle vond {count} nieuwe bevinding die aandacht vraagt.",
+    "other": "De controle vond {count} nieuwe bevindingen die aandacht vragen."
+  },
+  "nutritionLink": "Naar Voedingsdata",
+  "quick": {
+    "what": "Wat wil je loggen",
+    "type": {
+      "meal": "Eten",
+      "insulin": "Insuline",
+      "factor": "Factor",
+      "feeling": "Gevoel",
+      "weight": "Gewicht",
+      "note": "Notitie",
+      "dextrose": "Dextrose"
+    },
+    "date": "Datum",
+    "weight": "Gewicht (kg)",
+    "weightMore": "Lichaamssamenstelling of bloeddruk erbij? Open Lichaam",
+    "needWeight": "Vul je gewicht in (kg).",
+    "time": "Tijd",
+    "less": "Minder",
+    "more": "Meer",
+    "noMeals": "Nog geen maaltijden. Vul hieronder gram koolhydraten in, of maak maaltijden aan in de Bibliotheek.",
+    "portion": "Portie",
+    "carbs": "Gram koolhydraten (extra of los)",
+    "carbsPlaceholder": "bijv. 30",
+    "needMealOrCarbs": "Kies een maaltijd of vul gram koolhydraten in.",
+    "insulinType": "Soort insuline",
+    "units": "Eenheden",
+    "noInsulin": "Nog geen insulinesoorten. Voeg ze toe bij",
+    "needUnits": "Kies een soort en vul het aantal eenheden in.",
+    "lunchWalk": "Lunchwandeling",
+    "wellbeing": "Hoe voel je je",
+    "energy": "Energie",
+    "scaleHint": "(1 = slecht, 5 = goed)",
+    "needScore": "Kies minstens één score.",
+    "note": "Notitie",
+    "notePlaceholder": "Wat wil je onthouden?",
+    "needText": "Schrijf iets op.",
+    "needTime": "Vul datum en tijd in.",
+    "saved": "{what} opgeslagen.",
+    "fullEditor": "Uitgebreid",
+    "hint": "Snel loggen geeft geen advies. Voor het aanvullen van een Libre-moment en de rekenhulp ga je naar het Logboek.",
+    "dayPart": "Dagdeel",
+    "meals": "Maaltijden",
+    "mealSearch": "Zoek een maaltijd",
+    "noMealMatch": "Geen maaltijd gevonden. Stel hem samen of vul alleen gram koolhydraten in.",
+    "composeHint": "voor recepten, hele pannen en precies wegen.",
+    "carbsTotal": "Samen {carbs} g koolhydraten",
+    "carbsTotalAtLeast": "Samen minstens {carbs} g koolhydraten (niet van elk ingrediënt bekend)",
+    "factorSearch": "Zoek: stress, slaap, ziek, alcohol…",
+    "factorCategory": "Categorie",
+    "factors": "Factoren",
+    "allCategories": "Alle",
+    "showAllFactors": "Toon alle {count}",
+    "noFactorMatch": "Geen factor gevonden.",
+    "addFactor": "+ ‘{name}’ als eigen factor",
+    "ownCategory": "Eigen",
+    "needFactor": "Kies minstens één factor.",
+    "factorNotePlaceholder": "bijv. drukke dag op werk",
+    "factorHint": "Kies één of meer factoren. Zonder duur leg je een tijdstip vast. Je ziet de vergelijking bij Inzichten → Factoren & context.",
+    "factorsLink": "Alle factoren met uitleg",
+    "snap": {
+      "title": "Beschrijf je maaltijd of voeg een foto toe",
+      "earlier": "Of kies een eerdere maaltijd",
+      "addPhoto": "Foto maken of kiezen",
+      "otherPhoto": "Andere foto",
+      "removePhoto": "Foto weghalen",
+      "photoAlt": "Foto van je maaltijd",
+      "photoType": "Deze foto kan ik niet openen. Probeer een andere (JPG, PNG, HEIC of WebP).",
+      "photoTooBig": "De foto is te groot om te versturen. Probeer een andere.",
+      "openingPhoto": "Foto openen…",
+      "textLabel": "Wat eet je?",
+      "textPlaceholder": "Bijv. broodje kaas",
+      "estimate": "Schat koolhydraten",
+      "working": "Even schatten…",
+      "asking": "{provider} kijkt naar je foto en tekst. Dit duurt meestal 5 tot 20 seconden.",
+      "askingText": "{provider} maakt een schatting op basis van je tekst…",
+      "sendsText": "Bij ‘Schat koolhydraten’ gaat alleen je beschrijving naar {provider}. Je logboek en glucose blijven in GlidePath.",
+      "recipeEstimate": "Geschat recept voor één portie. De ingrediënten en gewichten zijn een voorstel op basis van de naam. Pas aan wat afwijkt en verwijder wat je niet hebt gegeten.",
+      "weighed": "Je opgegeven gewicht is gebruikt voor het hele gerecht uit de voedingstabel.",
+      "addWeight": "Vul het gewicht in gram in om dit product mee te tellen.",
+      "sendsTo": "Bij ‘Schat koolhydraten’ gaan de verkleinde foto, borddiameter en eventuele tekst naar {provider}. Je logboek en glucose blijven in GlidePath.",
+      "localOnly": "Zonder AI-koppeling schat de app alleen op basis van je tekst.",
+      "needInput": "Maak een foto of typ wat je eet.",
+      "needTextLocal": "Typ ook wat je eet. Zonder AI-koppeling kan de app de foto niet lezen.",
+      "nothingFound": "Ik herken hier geen eten in. Typ wat je eet, bijv. \"2 sneetjes bruin brood met kaas\".",
+      "failed": "Schatten lukte niet. Kies een opgeslagen maaltijd of vul de koolhydraten zelf in.",
+      "defaultName": "Maaltijd",
+      "name": "Naam",
+      "gramsFor": "Gram {name}",
+      "remove": "{name} weghalen",
+      "carbsShort": "KH",
+      "pickProduct": "Kies product",
+      "pickFor": "Product voor {name}",
+      "notFound": "Niet gevonden in de voedingstabel, telt niet mee. Kies een product of laat zo.",
+      "maybe": "Misschien ook (tik om toe te voegen):",
+      "total": "Samen ongeveer",
+      "subtotal": "Tussenstand",
+      "incomplete": "Nog niet meegeteld · {names}. Kies een product of vul het gewicht in bij de gemarkeerde regels.",
+      "checkHint": "Dit is een schatting. Klopt een gewicht niet, pas het dan aan. Met Opslaan bewaar je de maaltijd en zet je hem in je logboek.",
+      "keepPhoto": "Foto bewaren bij deze maaltijd",
+      "again": "Opnieuw beginnen",
+      "needItem": "Voeg minstens één product toe of begin opnieuw.",
+      "needName": "Geef de maaltijd een naam.",
+      "reviewTitle": "Klopt dit?",
+      "photoSkipped": "De foto kon niet mee, dus is geschat op basis van je tekst.",
+      "aiFailed": "Schatten via AI lukte niet ({reason}). Dit is een schatting van de app zelf op basis van je tekst.",
+      "approx": "(vergelijkbaar product voor {name})",
+      "skippedNote": "Niet meegeteld: {items}",
+      "notCounted": "niet meegeteld"
+    },
+    "dextrose": {
+      "count": "Aantal tabletten",
+      "total": "≈ {carbs} g koolhydraten, bij {grams} g per tablet (RIVM)",
+      "perTablet": "Gerekend met {grams} g per tablet (RIVM)",
+      "need": "Vul het aantal tabletten in. Een halve mag ook."
+    }
+  },
+  "help": {
+    "intro": "Op de computer kies je snelknoppen bij Snel naar. Gebruik Loggen voor een nieuwe registratie en Inzichten om terug te kijken.",
+    "screen": {
+      "title": "Vandaag",
+      "what": "Het startscherm op je telefoon: je laatste sensorwaarde met de richting, de lijn met een tijdlijn van wat je logde, de cijfers en wat je hebt gelogd. Boven de grafiek kies je de periode, van 1 uur tot 48 uur of vandaag.",
+      "read": "Begin bovenaan bij Nu. Kijk daarna naar de lijn: ligt die in de groene band, dan zit je in je bereik. Bij de cijfers zijn laagste en hoogste losse metingen. De percentages en het gemiddelde rekenen per kwartier.",
+      "watch": "Glidepath haalt sensorwaarden op met vertraging. Voor alarmen en beslissingen op dit moment is je sensor-app leidend.",
+      "calc": "De grafiek bevat ook recente LibreLinkUp-metingen. In de cijfers telt per kwartier maximaal één aanvullende LibreLinkUp-meting mee. De cijfers rekenen zoals het dashboard (zelfde bronnen en regels), maar over het gekozen venster: de afgelopen 24 uur of vandaag tot nu.",
+      "limits": "LibreLinkUp levert ongeveer 12 uur terug en wordt periodiek opgehaald; de laatste waarde kan daardoor tientallen minuten oud zijn."
+    },
+    "now": {
+      "title": "Nu",
+      "what": "Je laatste sensorwaarde en meettijd. Groen is binnen je doelbereik, oranje erboven en rood eronder. Grijs betekent dat de meting ontbreekt, verouderd is of dat de verbinding is onderbroken.",
+      "read": "Tik op 5, 15, 30 of 60 minuten om de twee metingen te vergelijken. In de neutrale zone zijn alle vakjes grijsblauw. Een oranje pijl recht omhoog of omlaag betekent dat de verandering snel ging. De grote kaart toont je huidige positie in je doelbereik en hoe lang dat al zo is. Een ≥ betekent dat er een meetgat voor zit. Het hartje toont je laatste hartslag. Is die ouder dan een half uur, dan staat de tijd erbij. Na drie uur verdwijnt het getal. Tik erop voor de details of om te synchroniseren.",
+      "watch": "Bij een oude meting of verbindingsfout verdwijnt de pijl. Kijk dan in je sensor-app. Onder de kaart staan je laatst gelogde insuline (zonder langwerkend) en maaltijd van de afgelopen 8 uur. Staat er niets, dan is er niets gelogd. Dat betekent niet dat er niets gebruikt is. Glidepath rekent hier geen werkzame insuline uit.",
+      "calc": "De grote pijl vergelijkt met een meting van 10 tot 20 minuten eerder. Vanaf 0,06 mmol/L per minuut staat de pijl schuin en vanaf 0,11 recht omhoog of omlaag. De neutrale zone loopt van je ondergrens plus de onderste marge tot en met je bovengrens min de bovenste marge. Tik op Grenzen om dit aan te passen. Daarbuiten betekent turquoise richting of terug in bereik, oranje dichtbij of boven een grens en rood onder bereik of snel naar of voorbij een nabije grens. Dit is een terugblik. Een streepje betekent dat er te weinig metingen zijn.",
+      "limits": "De frequentie van metingen hangt af van de bron. De pijl in de Libre-app kan afwijken. Sensorglucose loopt achter op bloedglucose."
+    },
+    "curve": {
+      "title": "Grafiek en tijdlijn",
+      "what": "De lijn toont waar mogelijk het gemiddelde van de afgelopen vijf minuten. De grote stip toont de laatste meting van het gekozen tijdvak. De andere stippen markeren gemeten uitersten. De groene band is je ingestelde doelbereik. De stippellijnen liggen op je onder- en bovengrens, tenzij je ze bij Instellingen verplaatst. De twee dunne lijnen op 6 en 9 mmol/L zijn alleen een hulp bij het aflezen, geen grenzen.",
+      "read": "Schuif met je vinger of muis over de grafiek. Bovenaan zie je de gemeten glucose en onderaan de meettijd. Tik op Laagste, Hoogste of een moment voor details. Standaard zie je alleen je glucose, je doelbereik, maaltijden en insuline. Onder Registraties en lagen zet je de rest erbij, zoals hartslag, slaap en beweging. Je keuze blijft bewaard op dit apparaat. Paars is slaap, turquoise is beweging. Een stippelrand betekent dat de duur is geschat. De roze hartslaglijn gebruikt de rechterschaal in bpm. De lijn is een gemiddelde: tijdens een training over 5 minuten, daarbuiten over drie metingen, want je horloge meet dan één keer per 10 minuten. Met Oorspronkelijke meetlijn zie je de losse metingen. Horizontale roze balkjes zijn uurgemiddelden. Suunto synchroniseert elk uur, dus je hartslag kan achterlopen.",
+      "calc": "Bij iedere livewaarde tellen de huidige minuut en de vier voorafgaande minuten mee, met één livewaarde per minuut. Vanaf drie beschikbare minuten tonen we het gemiddelde. Bij minder metingen zie je de oorspronkelijke waarde. Een later ontvangen historisch punt vervangt geen livewaarde van dezelfde minuut in deze grafiek. De lijn stopt bij een gat van meer dan 20 minuten. De actuele waarde, statistieken en voorspellingen gebruiken de oorspronkelijke gegevens."
+    },
+    "logged": {
+      "title": "Gelogd",
+      "what": "Je registraties en sportactiviteiten in de grafiek, nieuwste eerst. Kies je een tijdvak, dan volgt de lijst je selectie. Bij een training die deels in het tijdvak valt zie je de volledige tijden en hoeveel tijd binnen je selectie valt.",
+      "read": "Wil je iets aanvullen of corrigeren, open dan het logboek van vandaag.",
+      "calc": "Dezelfde momenten als bij Momenten, zonder losse metingen. Piek = hoogste sensorwaarde binnen het venster uit Instellingen."
+    },
+    "basal": {
+      "title": "Langwerkende insuline",
+      "what": "Je vaste dagelijkse dosis uit Instellingen. Na het tijdstip zet Glidepath hem in je logboek als ‘automatisch’. De vraag op Vandaag verschijnt alleen tussen 20.00 uur en middernacht in de tijdzone van je schema.",
+      "read": "‘Ja, gezet’ bevestigt hem. ‘Aanpassen’ opent hem in het logboek (andere dosis of tijd). ‘Niet gezet’ haalt hem weg. Zet je eerder, tik dan ‘Nu gezet’.",
+      "limits": "Geen herinnering of alarm: Glidepath stuurt geen meldingen. Het logt alleen wat jij instelt en geeft geen doseeradvies."
+    }
+  },
+  "feeling": {
+    "title": "Hoe voel je je nu?",
+    "lead": "1 = slecht, 5 = goed. Eén tik slaat het op in je logboek.",
+    "scoreAria": "{score} van 5",
+    "more": "Met energie of notitie",
+    "skip": "Niet nu",
+    "logged": "Gevoel vandaag: {score}/5 ({ago})",
+    "energy": "energie {energy}/5",
+    "again": "Opnieuw"
+  },
+  "basal": {
+    "title": "Langwerkende insuline",
+    "today": "Vandaag",
+    "dose": "{units} EH {name}",
+    "auto": "automatisch gelogd volgens je schema",
+    "confirm": "Ja, gezet",
+    "change": "Aanpassen",
+    "skip": "Niet gezet",
+    "planned": "gepland om {time}",
+    "savedTaken": "{dose} gezet",
+    "savedSkipped": "{dose} niet gezet",
+    "pending": "Nog te bevestigen · {units} EH buiten het totaal",
+    "unavailable": "Het insulineschema kon niet worden geladen.",
+    "uncertain": "Opslag niet bevestigd. Controleer eerst de actuele registratie.",
+    "stale": "De dag, de registratie of het schema is gewijzigd. Controleer de actuele gegevens.",
+    "refresh": "Vernieuwen",
+    "invalidEdit": "Behoud de datum en een langwerkende soort met een ingevulde hoeveelheid. Maak voor een ander soort moment een aparte regel.",
+    "activeType": "Deze soort wordt gebruikt in het vaste schema. Pas eerst het schema aan bij Instellingen.",
+    "takenNow": "Nu gezet",
+    "status": {
+      "manual": "Er staat al een registratie in je logboek.",
+      "confirmed": "Vandaag: {dose} gezet.",
+      "skipped": "Vandaag: niet gezet.",
+      "libre": "Vandaag: dosis staat al in de Libre-app."
+    }
+  },
+  "range": {
+    "onlyToday": "Alleen vandaag (00:00–24:00)",
+    "period": {
+      "24h": "Cijfers over de afgelopen 24 uur",
+      "today": "Cijfers over vandaag, vanaf 00:00"
+    }
+  }
+}

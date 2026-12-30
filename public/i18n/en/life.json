@@ -1,0 +1,262 @@
+{
+  "decimal": ".",
+  "hero": "What are you looking forward to?",
+  "intro": "Get ready in a minute. Look back briefly afterwards, and get your own lessons back the next time.",
+  "kind": {
+    "dinner": "Eating out",
+    "party": "Party or drinks",
+    "active": "Sport or outing",
+    "trip": "Travel",
+    "busy": "Busy day",
+    "other": "Something else"
+  },
+  "titleHint": {
+    "dinner": "For example Christmas dinner",
+    "party": "For example New Year's Eve",
+    "active": "For example a walk in the woods",
+    "trip": "For example a weekend away",
+    "busy": "For example a trade fair",
+    "other": "What is it?"
+  },
+  "list": {
+    "dinner": "Fast sugar with me\nInsulin and needles\nPhone charged",
+    "party": "Fast sugar with me\nInsulin and needles\nPhone charged\nSomeone knows I have diabetes\nWay home arranged",
+    "active": "Fast sugar with me\nSomething to eat on the way\nWater\nPhone and watch charged\nSomeone knows where I am",
+    "trip": "Insulin and needles in hand luggage\nOther medicines\nSpare sensor\nGlucose meter and strips\nFast sugar\nEmergency card in the local language\nMedication record or letter\nCharger and adapter",
+    "busy": "Fast sugar with me\nLunch arranged\nWater\nPhone charged",
+    "other": "Fast sugar with me\nPhone charged"
+  },
+  "fact": {
+    "party": "In general: a low can still come up to 24 hours after alcohol. It helps when friends know how to recognise a low.",
+    "active": "In general: your glucose can still go low 4 to 8 hours after exercise.",
+    "trip": "In general: pack twice as much medicine as you think you need and keep it with you. Discuss time zones with your care team beforehand."
+  },
+  "source": "Source",
+  "newPlan": "New plan",
+  "editPlan": "Edit plan",
+  "kindLabel": "Kind",
+  "title": "What are you going to do?",
+  "date": "Date",
+  "untilDate": "Until",
+  "allDay": "All day",
+  "from": "From",
+  "until": "To",
+  "listLabel": "Bring or arrange, one per line",
+  "listFromLast": "This is your list from last time.",
+  "listTitle": "Bring or arrange",
+  "packed": "{done} of {total}",
+  "running": "Happening now",
+  "today": "Today",
+  "tomorrow": "Tomorrow",
+  "inDays": {
+    "one": "In {count} day",
+    "other": "In {count} days"
+  },
+  "lessons": "From last time",
+  "usual": {
+    "one": "On {count} usual day around this time: {range}, {tir} in range.",
+    "other": "On {count} usual days around this time: mostly {range}, {tir} in range."
+  },
+  "usualLows": "{count} of those {days} days had a low reading.",
+  "usualNoLows": "Without low readings.",
+  "usualFew": "Not enough usual days around this time to compare yet ({have} of {need}).",
+  "tripSupplies": "Enough for this trip?",
+  "tripNeed": "need {need}, doubled {double}",
+  "tripState": {
+    "enough": "Without a new order you have about {left} left when you leave. Enough to double.",
+    "tight": "Without a new order you have about {left} left when you leave. Enough, but not doubled.",
+    "short": "Without a new order you have about {left} left when you leave. That is not enough."
+  },
+  "agreement": "Your own agreement with your care team",
+  "calendar": "Add to calendar",
+  "remove": "Delete",
+  "confirmRemove": "Delete this plan and its notes for good?",
+  "pastTitle": "How it went",
+  "older": {
+    "one": "{count} earlier",
+    "other": "{count} earlier"
+  },
+  "review": "Look back",
+  "editReview": "Edit notes",
+  "reviewTitle": "Look back: {title}",
+  "joyTitle": "How enjoyable was it?",
+  "joyAria": "{score} out of 5, {word}",
+  "joy": {
+    "1": "Not",
+    "2": "So-so",
+    "3": "Fine",
+    "4": "Fun",
+    "5": "Great"
+  },
+  "worked": "What worked",
+  "workedHint": "For example: walked first, then ate",
+  "next": "Next time",
+  "nextHint": "What do you want to be reminded of?",
+  "during": "During",
+  "after": "12 hours after",
+  "tir": "{tir} in range",
+  "against": {
+    "one": "On {count} usual day around that time: {range}, {tir} in range.",
+    "other": "On {count} usual days around that time: mostly {range}, {tir} in range."
+  },
+  "notMeasured": "Not enough sensor readings to say anything about your glucose.",
+  "howTitle": "How it works",
+  "how1": "Pick something you look forward to. A list of what to bring is ready.",
+  "how2": "Enjoy it. No need to log, the sensor keeps going.",
+  "how3": "Tap how it was afterwards. Your lesson comes back with the next plan of that kind.",
+  "disclaimer": "Glidepath repeats your own notes, agreements and measurements. It gives no advice on insulin or medicines and does not replace your sensor alarms.",
+  "failed": "Saving failed. Check your connection and try again.",
+  "howWas": "How was {title}?",
+  "openItems": {
+    "one": "{count} thing left to arrange",
+    "other": "{count} things left to arrange"
+  },
+  "sickTitle": "Ill: this is what you agreed",
+  "spark": {
+    "night": "Last night you stayed fully in range from midnight to 6.",
+    "day": "Yesterday you were in range {tir} of the day, without lows.",
+    "active": "Yesterday you were active for {minutes} minutes."
+  },
+  "supply": {
+    "intro": "No more running out at the last moment. Count once and Glidepath keeps track.",
+    "add": "Add",
+    "edit": "Count again",
+    "name": "What",
+    "count": "How many you have now, including the one in use",
+    "countHelp": "Half a pen or a half-full box is fine, for example 2.5.",
+    "lasts": "How many days one lasts",
+    "lastsHelp": "A 14-day sensor: 14. If you use several a day, convert: 4 a day is 0.25.",
+    "order": "Order when this many days are left",
+    "received": "Received",
+    "receivedTitle": "Received: {name}",
+    "receivedCount": "How many were added?",
+    "state": {
+      "ok": "Enough",
+      "order": "Order",
+      "empty": "Used up"
+    },
+    "days": {
+      "one": "day",
+      "other": "days"
+    },
+    "until": "Until {date}, about {left} left.",
+    "orderFrom": "Order from {date}.",
+    "counted": "Counted on {date}",
+    "confirmRemove": "Remove {name} from your supplies?",
+    "preset": {
+      "sensor": "Sensors",
+      "insulin": "Insulin pens",
+      "needles": "Needles",
+      "strips": "Test strips",
+      "sugar": "Glucose tablets"
+    },
+    "start": "What do you want to start with?",
+    "more": "Keep track of something else",
+    "disclaimer": "An estimate from your own count. Check the expiry dates yourself.",
+    "empty": "Used up according to your count",
+    "daysLeft": {
+      "one": "{count} day left. Time to order",
+      "other": "{count} days left. Time to order"
+    }
+  },
+  "best": {
+    "intro": "What went well. Easy to forget when you deal with diabetes every day.",
+    "period": "Period",
+    "period_week": "7 days",
+    "period_month": "30 days",
+    "period_year": "This year",
+    "momentsBig": {
+      "one": "{count} good moment",
+      "other": "{count} good moments"
+    },
+    "moments": "that you rated 4 or 5",
+    "hours": "{value} hours",
+    "longest": "in range in one stretch",
+    "of": "{count} of {total}",
+    "goalDays": "days above 70% in range without lows",
+    "best": "in range on your best day",
+    "nights": "nights fully in range",
+    "noLow": "days without lows",
+    "workouts": {
+      "one": "{count} workout",
+      "other": "{count} workouts"
+    },
+    "sport": "{hours} hours and {km} km in total",
+    "longestSport": "Longest: {label}, {minutes} minutes on {date}",
+    "felt": "days you felt good, out of the days with a score",
+    "empty": "There are not enough measurements or plans in this period yet.",
+    "honest": {
+      "one": "{from} to {to}, {count} well measured day. This screen only shows what went well.",
+      "other": "{from} to {to}, {count} well measured days. This screen only shows what went well."
+    },
+    "whole": "See the whole picture"
+  },
+  "card": {
+    "intro": "Show this card when someone has to help you. Pick the local language.",
+    "language": "Card language",
+    "print": "Print",
+    "offline": "The app does not open without internet. Save the card as an image to always have it with you.",
+    "yours": "Your details",
+    "yoursIntro": "Everything is optional. What you enter is on the card, in your own words.",
+    "field": {
+      "name": "Name",
+      "treatment": "Treatment and medicines",
+      "allergies": "Allergies",
+      "contactName": "Who to call",
+      "contactPhone": "Phone number"
+    },
+    "insulin": "I use insulin",
+    "agreements": "My agreements",
+    "agreementsIntro": "Write down what you agreed with your care team. This is not on the card. You see it when it matters: with a plan, and on Today when you are ill.",
+    "agreementHint": "Nothing agreed yet? Add it to your questions under Check-ups.",
+    "agreement": {
+      "low": "When I am low",
+      "sick": "When I am ill",
+      "active": "Around sport",
+      "party": "With alcohol",
+      "trip": "When travelling"
+    },
+    "saved": "Saved.",
+    "image": "Save as image",
+    "imageFailed": "The image could not be made."
+  },
+  "help": {
+    "usual": {
+      "title": "Usual days around this time",
+      "what": "What your sensor showed in the same hours on the 28 days before. It shows where you usually are, not what will happen.",
+      "calc": "Median of the lowest reading, the highest reading and the share in range per day, from 5 days with at least 80% of the quarter hours and no gap over 45 minutes. Days with another plan or logged illness are left out.",
+      "limits": "Not a prediction. Food, drinks and activity can be very different this time."
+    },
+    "trip": {
+      "title": "Supplies for your trip",
+      "what": "What you use during the trip and how much you are expected to have when you leave.",
+      "calc": "Days away divided by the days one lasts, rounded up. Doubling is the CDC's general travel advice."
+    },
+    "past": {
+      "title": "Looking back on a plan",
+      "what": "The lowest and highest sensor reading and your time in range during the plan and the 12 hours after.",
+      "read": "One evening says little. After a few times you see what returns for you.",
+      "limits": "Only with enough readings. The 12 hours after appear once they have passed, and only for plans of a day or less."
+    },
+    "supply": {
+      "title": "How supplies are counted",
+      "what": "Your count minus the days since. Received adds to what is estimated to be left.",
+      "watch": "Count again when you used more or less, for example after a sensor came off."
+    },
+    "longest": {
+      "title": "Longest time in range",
+      "what": "The longest period in which every reading was within your range.",
+      "calc": "A gap of more than 45 minutes between readings ends the stretch. Shown from 12 hours."
+    },
+    "goalDays": {
+      "title": "Good days",
+      "what": "Days with more than 70% of readings in your range and not a single low.",
+      "calc": "Finished days with at least 80% of the quarter hours and no gap over 45 minutes. The 70% is a commonly used target, not necessarily yours."
+    },
+    "nights": {
+      "title": "Calm nights",
+      "what": "Nights in which every reading between midnight and 6 was within your range."
+    }
+  },
+  "skip": "Skip"
+}

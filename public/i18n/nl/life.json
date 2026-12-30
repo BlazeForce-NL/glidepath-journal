@@ -1,0 +1,262 @@
+{
+  "decimal": ",",
+  "hero": "Waar kijk je naar uit?",
+  "intro": "Bereid het in een minuut voor. Na afloop kijk je kort terug, en de volgende keer krijg je je eigen lessen terug.",
+  "kind": {
+    "dinner": "Uit eten",
+    "party": "Feest of borrel",
+    "active": "Sport of tocht",
+    "trip": "Op reis",
+    "busy": "Drukke dag",
+    "other": "Iets anders"
+  },
+  "titleHint": {
+    "dinner": "Bijvoorbeeld kerstdiner",
+    "party": "Bijvoorbeeld oud en nieuw",
+    "active": "Bijvoorbeeld boswandeling",
+    "trip": "Bijvoorbeeld weekend weg",
+    "busy": "Bijvoorbeeld beursdag",
+    "other": "Waar gaat het om?"
+  },
+  "list": {
+    "dinner": "Snelle suikers bij me\nInsuline en naalden\nTelefoon opgeladen",
+    "party": "Snelle suikers bij me\nInsuline en naalden\nTelefoon opgeladen\nIemand weet dat ik diabetes heb\nVervoer naar huis geregeld",
+    "active": "Snelle suikers bij me\nIets te eten voor onderweg\nWater\nTelefoon en horloge opgeladen\nIemand weet waar ik ben",
+    "trip": "Insuline en naalden in de handbagage\nAndere medicijnen\nReservesensor\nBloedglucosemeter en strips\nSnelle suikers\nNoodkaart in de taal van het land\nMedicijnpaspoort of verklaring\nOplader en adapter",
+    "busy": "Snelle suikers bij me\nLunch geregeld\nWater\nTelefoon opgeladen",
+    "other": "Snelle suikers bij me\nTelefoon opgeladen"
+  },
+  "fact": {
+    "party": "Algemeen: na alcohol kan een hypo tot 24 uur later nog komen. Het helpt als vrienden weten hoe ze een hypo herkennen.",
+    "active": "Algemeen: ook 4 tot 8 uur na het sporten kan je glucose nog laag worden.",
+    "trip": "Algemeen: neem twee keer zoveel medicijnen mee als je denkt nodig te hebben en houd ze bij je. Bespreek tijdzones vooraf met je zorgteam."
+  },
+  "source": "Bron",
+  "newPlan": "Nieuw plan",
+  "editPlan": "Plan aanpassen",
+  "kindLabel": "Soort",
+  "title": "Wat ga je doen?",
+  "date": "Datum",
+  "untilDate": "Tot en met",
+  "allDay": "Hele dag",
+  "from": "Van",
+  "until": "Tot",
+  "listLabel": "Meenemen of regelen, één per regel",
+  "listFromLast": "Dit is je lijst van de vorige keer.",
+  "listTitle": "Meenemen of regelen",
+  "packed": "{done} van {total}",
+  "running": "Nu bezig",
+  "today": "Vandaag",
+  "tomorrow": "Morgen",
+  "inDays": {
+    "one": "Over {count} dag",
+    "other": "Over {count} dagen"
+  },
+  "lessons": "Van de vorige keer",
+  "usual": {
+    "one": "Op {count} gewone dag rond deze tijd: {range}, {tir} in bereik.",
+    "other": "Op {count} gewone dagen rond deze tijd: meestal {range}, {tir} in bereik."
+  },
+  "usualLows": "Op {count} van die {days} dagen zat er een lage waarde bij.",
+  "usualNoLows": "Zonder lage waarden.",
+  "usualFew": "Nog te weinig gewone dagen rond deze tijd om mee te vergelijken ({have} van {need}).",
+  "tripSupplies": "Genoeg voor deze reis?",
+  "tripNeed": "nodig {need}, dubbel {double}",
+  "tripState": {
+    "enough": "Zonder bijbestellen heb je bij vertrek ongeveer {left} over. Genoeg voor dubbel.",
+    "tight": "Zonder bijbestellen heb je bij vertrek ongeveer {left} over. Genoeg, niet voor dubbel.",
+    "short": "Zonder bijbestellen heb je bij vertrek ongeveer {left} over. Dat is te weinig."
+  },
+  "agreement": "Je eigen afspraak met je zorgteam",
+  "calendar": "Zet in agenda",
+  "remove": "Verwijderen",
+  "confirmRemove": "Dit plan met je notities definitief verwijderen?",
+  "pastTitle": "Zo ging het",
+  "older": {
+    "one": "Nog {count} eerder",
+    "other": "Nog {count} eerdere"
+  },
+  "review": "Terugkijken",
+  "editReview": "Notities aanpassen",
+  "reviewTitle": "Terugkijken: {title}",
+  "joyTitle": "Hoe leuk was het?",
+  "joyAria": "{score} van 5, {word}",
+  "joy": {
+    "1": "Niet",
+    "2": "Matig",
+    "3": "Prima",
+    "4": "Leuk",
+    "5": "Geweldig"
+  },
+  "worked": "Wat werkte goed",
+  "workedHint": "Bijvoorbeeld: eerst gewandeld, daarna gegeten",
+  "next": "Volgende keer",
+  "nextHint": "Wat wil je dan terugzien?",
+  "during": "Tijdens",
+  "after": "12 uur erna",
+  "tir": "{tir} in bereik",
+  "against": {
+    "one": "Op {count} gewone dag rond die tijd: {range}, {tir} in bereik.",
+    "other": "Op {count} gewone dagen rond die tijd: meestal {range}, {tir} in bereik."
+  },
+  "notMeasured": "Te weinig sensormetingen om iets over je glucose te zeggen.",
+  "howTitle": "Zo werkt het",
+  "how1": "Kies iets waar je naar uitkijkt. Een lijst om mee te nemen staat al klaar.",
+  "how2": "Geniet ervan. Loggen hoeft niet, de sensor loopt door.",
+  "how3": "Tik na afloop aan hoe het was. Je les komt terug bij het volgende plan van die soort.",
+  "disclaimer": "Glidepath herhaalt je eigen notities, afspraken en metingen. Het geeft geen advies over insuline of medicijnen en vervangt de alarmen van je sensor niet.",
+  "failed": "Opslaan mislukt. Controleer je verbinding en probeer het opnieuw.",
+  "howWas": "Hoe was {title}?",
+  "openItems": {
+    "one": "nog {count} ding te regelen",
+    "other": "nog {count} dingen te regelen"
+  },
+  "sickTitle": "Ziek: dit heb je afgesproken",
+  "spark": {
+    "night": "Vannacht bleef je van middernacht tot 6 uur helemaal binnen bereik.",
+    "day": "Gisteren zat je {tir} van de dag binnen bereik, zonder lage waarden.",
+    "active": "Gisteren was je {minutes} minuten actief."
+  },
+  "supply": {
+    "intro": "Nooit meer op het laatste moment misgrijpen. Tel één keer, Glidepath rekent verder.",
+    "add": "Toevoegen",
+    "edit": "Opnieuw tellen",
+    "name": "Wat",
+    "count": "Hoeveel heb je nu, met wat in gebruik is",
+    "countHelp": "Een halve pen of een halfvolle doos mag, bijvoorbeeld 2,5.",
+    "lasts": "Hoeveel dagen doe je met één stuk",
+    "lastsHelp": "Een sensor van 14 dagen: 14. Gebruik je er meer op een dag, reken dan om: 4 per dag is 0,25.",
+    "order": "Bestellen als er nog zoveel dagen zijn",
+    "received": "Ontvangen",
+    "receivedTitle": "Ontvangen: {name}",
+    "receivedCount": "Hoeveel kwam erbij?",
+    "state": {
+      "ok": "Genoeg",
+      "order": "Bestellen",
+      "empty": "Op"
+    },
+    "days": {
+      "one": "dag",
+      "other": "dagen"
+    },
+    "until": "Tot {date}, nog ongeveer {left} over.",
+    "orderFrom": "Bestel vanaf {date}.",
+    "counted": "Geteld op {date}",
+    "confirmRemove": "{name} uit je voorraad verwijderen?",
+    "preset": {
+      "sensor": "Sensoren",
+      "insulin": "Insulinepennen",
+      "needles": "Naalden",
+      "strips": "Teststrips",
+      "sugar": "Druivensuiker"
+    },
+    "start": "Waarmee wil je beginnen?",
+    "more": "Nog iets bijhouden",
+    "disclaimer": "Een schatting uit je eigen telling. Let zelf op de houdbaarheid.",
+    "empty": "Volgens je telling op",
+    "daysLeft": {
+      "one": "Nog {count} dag. Tijd om te bestellen",
+      "other": "Nog {count} dagen. Tijd om te bestellen"
+    }
+  },
+  "best": {
+    "intro": "Wat er goed ging. Dat vergeet je snel als je elke dag met diabetes bezig bent.",
+    "period": "Periode",
+    "period_week": "7 dagen",
+    "period_month": "30 dagen",
+    "period_year": "Dit jaar",
+    "momentsBig": {
+      "one": "{count} mooi moment",
+      "other": "{count} mooie momenten"
+    },
+    "moments": "die je een 4 of 5 gaf",
+    "hours": "{value} uur",
+    "longest": "aan één stuk binnen bereik",
+    "of": "{count} van {total}",
+    "goalDays": "dagen met meer dan 70% in bereik en zonder lage waarden",
+    "best": "in bereik op je beste dag",
+    "nights": "nachten helemaal binnen bereik",
+    "noLow": "dagen zonder lage waarden",
+    "workouts": {
+      "one": "{count} training",
+      "other": "{count} trainingen"
+    },
+    "sport": "samen {hours} uur en {km} km",
+    "longestSport": "Langste: {label}, {minutes} minuten op {date}",
+    "felt": "dagen waarop je je goed voelde, van de dagen met een score",
+    "empty": "Er zijn nog te weinig metingen of plannen in deze periode.",
+    "honest": {
+      "one": "{from} tot en met {to}, {count} goed gemeten dag. Dit scherm laat alleen zien wat goed ging.",
+      "other": "{from} tot en met {to}, {count} goed gemeten dagen. Dit scherm laat alleen zien wat goed ging."
+    },
+    "whole": "Bekijk het hele beeld"
+  },
+  "card": {
+    "intro": "Laat deze kaart zien als iemand je moet helpen. Kies de taal van waar je bent.",
+    "language": "Taal van de kaart",
+    "print": "Afdrukken",
+    "offline": "Zonder internet opent de app niet. Bewaar de kaart als afbeelding, dan heb je hem altijd bij je.",
+    "yours": "Jouw gegevens",
+    "yoursIntro": "Alles is optioneel. Wat je invult staat op de kaart, in je eigen woorden.",
+    "field": {
+      "name": "Naam",
+      "treatment": "Behandeling en medicijnen",
+      "allergies": "Allergieën",
+      "contactName": "Wie bellen",
+      "contactPhone": "Telefoonnummer"
+    },
+    "insulin": "Ik gebruik insuline",
+    "agreements": "Mijn afspraken",
+    "agreementsIntro": "Schrijf op wat je met je zorgteam hebt afgesproken. Dit staat niet op de kaart. Je ziet het terug als het nodig is: bij een plan, en op Vandaag als je ziek bent.",
+    "agreementHint": "Nog niets afgesproken? Zet het bij je vragen onder Controles.",
+    "agreement": {
+      "low": "Bij een lage waarde",
+      "sick": "Als ik ziek ben",
+      "active": "Rond sport",
+      "party": "Bij alcohol",
+      "trip": "Op reis"
+    },
+    "saved": "Bewaard.",
+    "image": "Bewaar als afbeelding",
+    "imageFailed": "De afbeelding kon niet worden gemaakt."
+  },
+  "help": {
+    "usual": {
+      "title": "Gewone dagen rond deze tijd",
+      "what": "Wat je sensor dezelfde uren liet zien op de 28 dagen ervoor. Zo zie je waar je meestal zit, niet wat er gaat gebeuren.",
+      "calc": "Mediaan van de laagste waarde, de hoogste waarde en het deel in bereik per dag, vanaf 5 dagen met minstens 80% van de kwartieren en geen gat langer dan 45 minuten. Dagen met een ander plan of met genoteerde ziekte tellen niet mee.",
+      "limits": "Geen voorspelling. Eten, drinken en bewegen kunnen deze keer heel anders zijn."
+    },
+    "trip": {
+      "title": "Voorraad voor je reis",
+      "what": "Wat je tijdens de reis verbruikt en hoeveel je bij vertrek naar schatting nog hebt.",
+      "calc": "Aantal reisdagen gedeeld door de dagen per stuk, naar boven afgerond. Dubbel is het algemene reisadvies van de CDC."
+    },
+    "past": {
+      "title": "Terugkijken op een plan",
+      "what": "De laagste en hoogste sensorwaarde en je tijd in bereik tijdens het plan en in de 12 uur erna.",
+      "read": "Eén avond zegt weinig. Na een paar keer zie je wat voor jou terugkomt.",
+      "limits": "Alleen met genoeg metingen. De 12 uur erna verschijnen pas als ze voorbij zijn, en alleen bij plannen van hooguit een dag."
+    },
+    "supply": {
+      "title": "Hoe de voorraad telt",
+      "what": "Je telling min de dagen sindsdien. Ontvangen telt op bij wat er naar schatting nog is.",
+      "watch": "Tel opnieuw als je meer of minder hebt gebruikt, bijvoorbeeld na een losgeraakte sensor."
+    },
+    "longest": {
+      "title": "Langste tijd binnen bereik",
+      "what": "De langste periode waarin elke meting binnen je bereik lag.",
+      "calc": "Een gat van meer dan 45 minuten tussen metingen beëindigt de periode. Vanaf 12 uur getoond."
+    },
+    "goalDays": {
+      "title": "Goede dagen",
+      "what": "Dagen met meer dan 70% van de metingen in je bereik en geen enkele lage waarde.",
+      "calc": "Alleen afgelopen dagen met minstens 80% van de kwartieren en geen gat langer dan 45 minuten. De 70% is een algemeen gebruikt doel, niet per se het jouwe."
+    },
+    "nights": {
+      "title": "Rustige nachten",
+      "what": "Nachten waarin elke meting tussen middernacht en 6 uur binnen je bereik lag."
+    }
+  },
+  "skip": "Overslaan"
+}

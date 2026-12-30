@@ -1,0 +1,390 @@
+{
+  "title": "Overzicht",
+  "figuresTitle": "Kerncijfers",
+  "findings": "Wat valt op",
+  "noFindings": "Geen bevindingen om te tonen. Kijk hieronder welke controles mogelijk waren.",
+  "personal": "Eigen doelbereik {low}–{high}",
+  "more": {
+    "one": "Toon nog {count} bevinding",
+    "other": "Toon nog {count} bevindingen"
+  },
+  "less": "Toon minder",
+  "open": "Bekijk details",
+  "showDays": {
+    "one": "Toon de dag hieronder",
+    "other": "Toon de {count} dagen hieronder"
+  },
+  "coverage": "sensor {value} van de tijd gemeten",
+  "ill": {
+    "one": "{count} ziektedag telt niet mee in de vergelijkingen",
+    "other": "{count} ziektedagen tellen niet mee in de vergelijkingen"
+  },
+  "empty": "Er zijn nog geen metingen in deze periode.",
+  "emptyLink": "Naar gegevens en upload",
+  "points": "{value} punten",
+  "tooFew": "te weinig gegevens",
+  "noPrevious": "nog geen eerdere periode",
+  "change": "{value} t.o.v. eerder",
+  "noChange": "gelijk aan eerder",
+  "times": "{count}×",
+  "dose": "Op deze dagen was ook de hoeveelheid langwerkend anders. Dat kan het verschil verklaren.",
+  "interval": "Verschil waarschijnlijk tussen {low} en {high} (90%-interval).",
+  "intervalClear": "Verschil waarschijnlijk tussen {low} en {high} (99%-interval).",
+  "method": "Dit zijn samenhangen in je eigen gegevens, geen oorzaken en geen behandeladvies. Verander insuline en medicatie alleen met je zorgteam.",
+  "hub": {
+    "fallback": "Dit overzicht ondersteunt {from} dagen niet. Je ziet {to} dagen tot en met {date}.",
+    "period": "Periode",
+    "daysWord": "dagen",
+    "until": "Tot en met",
+    "morning": "Ochtend van",
+    "custom": "Eigen periode",
+    "theme": {
+      "overview": "Overzicht",
+      "glucose": "Glucose",
+      "food": "Eten",
+      "sleep": "Slaap",
+      "sport": "Sport",
+      "context": "Factoren",
+      "report": "Rapport"
+    },
+    "view": {
+      "overview": "Overzicht",
+      "dashboard": "Cijfers",
+      "timeline": "Tijdlijn",
+      "dagen": "Per dag",
+      "momenten": "Momenten",
+      "meals": "Per maaltijd",
+      "vergelijken": "Vergelijken",
+      "onderzoek": "Onderzoek",
+      "proeven": "Proeven",
+      "morning": "Ochtend",
+      "trend": "Trends",
+      "sport-glucose": "Patronen",
+      "sports": "Per training",
+      "sport": "Sport & herstel",
+      "context": "Factoren en context",
+      "experiment": "Voorspellingen",
+      "rapport": "Rapport"
+    },
+    "oneDay": "Dag",
+    "months": "{n} mnd"
+  },
+  "unit": {
+    "hours": "uur",
+    "week": "min per week",
+    "bpm": "slagen/min"
+  },
+  "figure": {
+    "tir": "Tijd in bereik",
+    "below": "Onder bereik",
+    "mean": "Gemiddelde glucose",
+    "sleep": "Slaap per nacht",
+    "hrv": "HRV in slaap",
+    "training": "Training"
+  },
+  "summary": {
+    "none": "Er is te weinig glucose gemeten om iets over deze periode te zeggen.",
+    "tir": "In {days} dagen lag je glucose {value} van de gemeten tijd binnen bereik.",
+    "same": "In {days} dagen lag je glucose {value} van de gemeten tijd binnen bereik, ongeveer gelijk aan de periode ervoor.",
+    "better": "In {days} dagen lag je glucose {value} van de gemeten tijd binnen bereik, {diff} punten hoger dan de periode ervoor.",
+    "worse": "In {days} dagen lag je glucose {value} van de gemeten tijd binnen bereik, {diff} punten lager dan de periode ervoor.",
+    "attention": {
+      "one": "{count} punt verdient je aandacht.",
+      "other": "{count} punten verdienen je aandacht."
+    },
+    "partial": "Van de afgelopen {days} dagen is {value} van de meettijd beschikbaar. Dat is te weinig voor een oordeel over de hele periode.",
+    "calm": "Bij {count} van de {total} controles was er genoeg informatie. Daarin kwam geen extra aandachtspunt naar voren."
+  },
+  "tone": {
+    "good": "Gaat goed",
+    "attention": "Let op"
+  },
+  "certainty": {
+    "clear": "Duidelijk verschil",
+    "indication": "Aanwijzing",
+    "count": "Geteld"
+  },
+  "bar": {
+    "before": "Drie weken ervoor",
+    "recent": "Laatste 7 dagen",
+    "weekday": "Doordeweeks",
+    "weekend": "Weekend",
+    "still": "Zonder beweging",
+    "moved": "Met beweging",
+    "longer": "Na langere nacht",
+    "shorter": "Na kortere nacht",
+    "later": "Laat gegeten",
+    "earlier": "Vroeger gegeten",
+    "easier": "Rustig of matig",
+    "hard": "Zwaar",
+    "otherNight": "Andere nachten",
+    "hardNight": "Na zware training",
+    "without": "Vergelijkbare dagen",
+    "with": "Met deze factor",
+    "rest": "Overig",
+    "meal": "Maaltijd",
+    "variant": "Variant"
+  },
+  "factor": {
+    "training": "Training",
+    "intense": "Zware training",
+    "shortSleep": "Korte nacht",
+    "change": "Medicatiewijziging"
+  },
+  "finding": {
+    "lows": {
+      "block": {
+        "title": "Lage waarden, vooral tussen {block}",
+        "body": "Op {count} van de {total} gemeten dagen zat er een waarde onder {lowLimit}. Op {block_days} van die dagen viel dat tussen {block}."
+      },
+      "spread": {
+        "title": "Lage waarden op {count} van de {total} dagen",
+        "body": "Ze vielen niet steeds op hetzelfde deel van de dag."
+      },
+      "none": {
+        "title": "Geen lage waarden",
+        "body": "Op {total} gemeten dagen zat geen enkele waarde onder {lowLimit}."
+      }
+    },
+    "highs": {
+      "block": {
+        "title": "Vaak hoog tussen {block}",
+        "body": "Op {count} van de {total} gemeten dagen lag je glucose in minstens twee van die drie uur boven {highLimit}."
+      }
+    },
+    "changeTir": {
+      "up": {
+        "title": "Meer tijd in bereik dan de weken ervoor",
+        "body": "De laatste zeven dagen {b} van de tijd, tegen {a} in de drie weken ervoor."
+      },
+      "down": {
+        "title": "Minder tijd in bereik dan de weken ervoor",
+        "body": "De laatste zeven dagen {b} van de tijd, tegen {a} in de drie weken ervoor."
+      }
+    },
+    "changeSleep": {
+      "up": {
+        "title": "Je slaapt langer dan de weken ervoor",
+        "body": "De laatste zeven nachten meestal {b}, tegen {a} in de drie weken ervoor."
+      },
+      "down": {
+        "title": "Je slaapt korter dan de weken ervoor",
+        "body": "De laatste zeven nachten meestal {b}, tegen {a} in de drie weken ervoor."
+      }
+    },
+    "changeHrv": {
+      "up": {
+        "title": "Je HRV is hoger dan de weken ervoor",
+        "body": "De laatste zeven nachten meestal {b}, tegen {a} in de drie weken ervoor."
+      },
+      "down": {
+        "title": "Je HRV is lager dan de weken ervoor",
+        "body": "De laatste zeven nachten meestal {b}, tegen {a} in de drie weken ervoor."
+      }
+    },
+    "changeHr": {
+      "up": {
+        "title": "Je nachthartslag ligt hoger dan de weken ervoor",
+        "body": "De laagste hartslag was de laatste zeven nachten meestal {b}, tegen {a} in de drie weken ervoor."
+      },
+      "down": {
+        "title": "Je nachthartslag ligt lager dan de weken ervoor",
+        "body": "De laagste hartslag was de laatste zeven nachten meestal {b}, tegen {a} in de drie weken ervoor."
+      }
+    },
+    "weekend": {
+      "up": {
+        "title": "Meer tijd in bereik in het weekend",
+        "body": "In het weekend meestal {b} van de dag, doordeweeks {a}."
+      },
+      "down": {
+        "title": "Minder tijd in bereik in het weekend",
+        "body": "In het weekend meestal {b} van de dag, doordeweeks {a}."
+      }
+    },
+    "mealMove": {
+      "up": {
+        "title": "Hogere stijging bij maaltijden met beweging",
+        "body": "Met beweging rond het eten steeg je glucose meestal {b}, zonder {a}."
+      },
+      "down": {
+        "title": "Lagere stijging bij maaltijden met beweging",
+        "body": "Met beweging rond het eten steeg je glucose meestal {b}, zonder {a}."
+      }
+    },
+    "mealPart": {
+      "title": "Je stijgt het meest na: {part}",
+      "body": "Zo ver steeg je glucose meestal binnen twee uur, per deel van de dag."
+    },
+    "mealRank": {
+      "title": "Groot verschil tussen je eigen maaltijden",
+      "body": "Na ‘{high}’ steeg je glucose meestal {b}, na ‘{low}’ {a}. Alle keren die je hebt vastgelegd tellen mee."
+    },
+    "shortNight": {
+      "up": {
+        "title": "Hogere glucose na een korte nacht",
+        "body": "Na je kortere nachten was het daggemiddelde meestal {b}, na de langere {a}."
+      },
+      "down": {
+        "title": "Lagere glucose na een korte nacht",
+        "body": "Na je kortere nachten was het daggemiddelde meestal {b}, na de langere {a}."
+      }
+    },
+    "lateMeal": {
+      "up": {
+        "title": "Hogere glucose in de nacht na laat eten",
+        "body": "Na laat eten was je glucose tijdens de slaap meestal {b}, na vroeger eten {a}."
+      },
+      "down": {
+        "title": "Lagere glucose in de nacht na laat eten",
+        "body": "Na laat eten was je glucose tijdens de slaap meestal {b}, na vroeger eten {a}."
+      }
+    },
+    "morningRise": {
+      "title": "Je glucose stijgt meestal na het opstaan",
+      "body": "Op {count} van de {total} ochtenden lag het gemiddelde na het wakker worden hoger, meestal met {median}."
+    },
+    "earlyRise": {
+      "title": "Je glucose stijgt al voor je wakker wordt",
+      "body": "Dat gebeurde in {count} van de {total} gemeten nachten, meestal met {median}."
+    },
+    "sportDrop": {
+      "lows": {
+        "title": "Glucose daalt rond sport, soms tot onder bereik",
+        "body": "In {total} sessies daalde je glucose meestal {median}, met het laagste punt na ongeveer {minutes} minuten. In {count} sessies kwam je onder {lowLimit}."
+      },
+      "plain": {
+        "title": "Je glucose daalt rond sport",
+        "body": "In {total} sessies daalde je glucose meestal {median}, met het laagste punt na ongeveer {minutes} minuten. Geen enkele keer onder {lowLimit}."
+      }
+    },
+    "sportHard": {
+      "up": {
+        "title": "Minder daling bij zware training",
+        "body": "Bij zware sessies daalde je glucose meestal {b}, bij rustige of matige {a}."
+      },
+      "down": {
+        "title": "Meer daling bij zware training",
+        "body": "Bij zware sessies daalde je glucose meestal {b}, bij rustige of matige {a}."
+      }
+    },
+    "hardNight": {
+      "up": {
+        "title": "Hogere HRV na een zware training",
+        "body": "In de nacht na een zware training meestal {b}, in andere nachten {a}."
+      },
+      "down": {
+        "title": "Lagere HRV na een zware training",
+        "body": "In de nacht na een zware training meestal {b}, in andere nachten {a}."
+      }
+    },
+    "factor": {
+      "up": {
+        "title": "Meer tijd in bereik op dagen met: {name}",
+        "body": "Meestal {b} van de dag, tegen {a} op vergelijkbare dagen zonder."
+      },
+      "down": {
+        "title": "Minder tijd in bereik op dagen met: {name}",
+        "body": "Meestal {b} van de dag, tegen {a} op vergelijkbare dagen zonder."
+      }
+    },
+    "trial": {
+      "running": {
+        "title": "Je proef ‘{title}’ loopt",
+        "body": "{count} van de {total} keer vastgelegd. De uitkomst zie je pas als alles binnen is."
+      },
+      "done": {
+        "title": "Uitkomst van je proef ‘{title}’",
+        "body": "De stijging was het laagst bij ‘{name}’, meestal {diff} verschil."
+      }
+    }
+  },
+  "check": {
+    "lows": "Lage waarden en hun tijdstip",
+    "highs": "Hoge waarden en hun tijdstip",
+    "changeTir": "Tijd in bereik: laatste week tegen de weken ervoor",
+    "changeSleep": "Slaapduur: laatste week tegen de weken ervoor",
+    "changeHrv": "HRV: laatste week tegen de weken ervoor",
+    "changeHr": "Nachthartslag: laatste week tegen de weken ervoor",
+    "weekend": "Weekend tegen doordeweeks",
+    "mealMove": "Beweging rond maaltijden",
+    "mealPart": "Stijging per deel van de dag",
+    "mealRank": "Verschil tussen eigen maaltijden",
+    "shortNight": "Korte nacht en de glucose overdag",
+    "lateMeal": "Laat eten en de nacht erna",
+    "morningRise": "Stijging na het opstaan",
+    "earlyRise": "Stijging voor het wakker worden",
+    "sportDrop": "Daling rond sport",
+    "sportHard": "Zware tegen rustige training",
+    "hardNight": "Zware training en de HRV erna",
+    "factor": "Factor: {name}"
+  },
+  "checked": {
+    "title": "Wat is er bekeken? {count} verbanden, {found} vielen op",
+    "intro": "Een verband verschijnt pas bij minstens {min} waarnemingen per groep. ‘Duidelijk’ vraagt er {clear} en een strengere toets. Bij zoveel vergelijkingen kan er toch een toevallige tussen zitten.",
+    "found": "valt op",
+    "none": "geen duidelijk verschil",
+    "few": "te weinig: {have} van {need}"
+  },
+  "gaps": {
+    "title": "Dit ontbreekt nog",
+    "intro": "Met deze gegevens worden de vergelijkingen betrouwbaarder.",
+    "glucose": "{count} van {total} dagen niet volledig gemeten",
+    "sleep": "{count} van {total} nachten zonder slaapgegevens",
+    "meals": "{count} van {total} dagen zonder vastgelegde maaltijd",
+    "carbs": "{count} van {total} maaltijden zonder koolhydraten"
+  },
+  "grid": {
+    "title": "Jouw dagen in één beeld",
+    "intro": "Elke kolom is een dag, van middernacht bovenaan tot middernacht onderaan. Tik op een dag voor de cijfers.",
+    "pick": "Kies een dag",
+    "low": "Laag",
+    "in": "In bereik",
+    "high": "Hoog",
+    "vhigh": "Zeer hoog",
+    "none": "Geen meting",
+    "sleep": "Slaap",
+    "training": "Training",
+    "carbs": "Koolhydraten",
+    "factors": "Factoren",
+    "max": "hoogste {value}",
+    "marked": "Gemarkeerd: {title}",
+    "clear": "Wissen",
+    "inRange": "{value} in bereik",
+    "best": "Meeste tijd in bereik",
+    "hardest": "Minste tijd in bereik",
+    "open": "nog bezig",
+    "partial": "niet volledig gemeten",
+    "below": "{value} onder bereik",
+    "range": "{min} tot {max}",
+    "noTraining": "geen",
+    "drop": "grootste daling {value}",
+    "meals": {
+      "one": "{count} maaltijd",
+      "other": "{count} maaltijden"
+    },
+    "noFactors": "geen"
+  },
+  "help": {
+    "period": {
+      "title": "Periode",
+      "what": "De gekozen periode loopt tot en met de gekozen datum en geldt op alle schermen onder Inzichten.",
+      "read": "De vergelijking gebruikt een even lange periode direct ervoor. Je ziet die alleen als toen minstens 70% van de tijd is gemeten, of bij slaap en training minstens vijf dagen.",
+      "calc": "Tijd in bereik en gemiddelde komen uit alle kwartieren samen, net als bij Glucose, Cijfers."
+    },
+    "findings": {
+      "title": "Wat valt op",
+      "what": "De app legt je glucose, eten, slaap, sport en factoren naast elkaar en zet de opvallendste verschillen bovenaan. Lage waarden gaan altijd voor.",
+      "read": "‘Geteld’ is een simpele telling. ‘Aanwijzing’ is een verschil dat nog kan veranderen. ‘Duidelijk verschil’ hield stand bij een strengere toets.",
+      "watch": "Een samenhang bewijst geen oorzaak. Op dagen met weinig slaap kan bijvoorbeeld ook je eten anders zijn.",
+      "calc": "Verschil van medianen met een bootstrapinterval (2000 herhalingen, vast startgetal). Aanwijzing: minstens 5 per groep en een 90%-interval zonder nul. Duidelijk: minstens 8 per groep en een 99%-interval zonder nul. Factoren worden per dag gekoppeld aan vergelijkbare dagen.",
+      "limits": "Er is niet gecorrigeerd voor het aantal vergelijkingen. Ziektedagen tellen bij de dagvergelijkingen niet mee."
+    },
+    "grid": {
+      "title": "Jouw dagen in één beeld",
+      "what": "Glucose per uur, met slaap, training, koolhydraten en factoren van dezelfde dag eronder.",
+      "read": "Een uur is laag zodra één meting onder je ondergrens zit. Anders telt het gemiddelde van dat uur. Een driehoek markeert de dagen bij een bevinding.",
+      "watch": "Een leeg vak betekent geen meting, niet een goede waarde. Dezelfde cijfers staan als tabel bij Glucose, Per dag."
+    }
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "measured": "Start and end measured",
+  "day_unknown": "No watch daily data",
+  "day_noTrainingLogged": "No workout logged",
+  "day_other": "Other logged activity",
+  "splitRule": "Overnight workouts appear on both days. Active minutes are allocated by elapsed time, an estimate if paused. Calories and distance count once on the start date.",
+  "kicker": "Sport & recovery",
+  "title": "Sport & recovery",
+  "intro": "From your watch, next to your glucose and what you log.",
+  "lastSync": "Last watch import: {when}.",
+  "noSync": "No watch import yet.",
+  "range": {
+    "from": "From",
+    "to": "To (inclusive)"
+  },
+  "stale": "Watch data is not up to date ({status}). Recent workouts may still be missing; that is not data loss.",
+  "staleLast": "last sync {ago}",
+  "staleNone": "no sync yet",
+  "tile": {
+    "workouts": "Workouts",
+    "workoutsSub": "on {days} of {total} days",
+    "time": "Training time",
+    "timeSub": "{n} min per training day",
+    "hoursUnit": "hours",
+    "distance": "Distance",
+    "energy": "Workout energy"
+  },
+  "insightsTitle": "What stands out",
+  "aboutTitle": "About this data",
+  "about": "Values come from your watch and are estimates, not medical measurements. Comparisons show associations in your own data, not causes. Glidepath gives no treatment or insulin advice.",
+  "chart": {
+    "trainingTir": "Training and Time in Range",
+    "trainingTirAria": "Training minutes and Time in Range per day",
+    "training": "Training",
+    "tir": "Time in Range",
+    "sleepLow": "Sleep and lowest glucose during sleep",
+    "sleepLowAria": "Sleep duration and lowest glucose during sleep per night",
+    "sleep": "Sleep",
+    "sleepLowLine": "Lowest glucose during sleep",
+    "bySport": "By sport"
+  },
+  "minutes": "{n} min",
+  "hours": "{n} hours",
+  "iqrRange": "{a} to {b}",
+  "ofN": "{a} days · {b} workouts",
+  "noWorkouts": "No workouts in this period.",
+  "workoutsTitle": "Workouts ({n})",
+  "workoutsNote": "Start = mean sensor value from 20 min before to 5 min after the start, end = 10 min before to 5 min after the end. Change only when there were also readings during the workout. Lowest within 6 h after starts at the end. Effect = Peak Training Effect from your watch (1–5). During exercise, sensor glucose lags further behind blood glucose. Glucose in {unit}.",
+  "chartLink": "chart",
+  "chartLinkAria": "Chart of {label} on {when}",
+  "daysTitle": "Per day",
+  "daysNote": "Sleep per morning you woke up; a night your watch splits into parts counts as one. Naps are not included. Daily resources = your energy according to Suunto (0–100%), not the recovery status of the Suunto app; Garmin has Body Battery for this in its own card. Stressed = share of the readings (about every 30 min) with status stressed. Resting HR = lowest 24/7 heart rate of the day. Glucose in {unit}.",
+  "parts": {
+    "one": "{count} part",
+    "other": "{count} parts"
+  },
+  "emptyData": "No watch data in this period yet. Connect Suunto or Garmin under Settings, or upload a Suunto file under Data.",
+  "feeling": {
+    "f1": "poor",
+    "f2": "average",
+    "f3": "good",
+    "f4": "very good",
+    "f5": "excellent"
+  },
+  "col": {
+    "sportName": "Sport",
+    "count": "Number",
+    "hours": "Hours",
+    "changeMedian": "Glucose change (median)",
+    "iqr": "Middle half",
+    "complete": "Usable days",
+    "when": "When",
+    "duration": "Duration",
+    "distance": "Distance",
+    "hr": "Heart rate avg./max",
+    "kcal": "kcal",
+    "pte": "Effect",
+    "feeling": "Feeling",
+    "gStart": "Glucose start",
+    "gEnd": "End",
+    "gChange": "Change",
+    "gLowDuring": "Lowest during",
+    "gLowAfter": "Lowest 6 h after",
+    "gAfter2h": "After 2 h",
+    "chartLink": "Chart",
+    "d_date": "Date",
+    "d_steps": "Steps",
+    "d_dayKcal": "kcal (day)",
+    "d_training": "Training",
+    "d_sleep": "Sleep",
+    "d_deep": "Deep",
+    "d_sleepHr": "Sleep heart rate",
+    "d_hrv": "HRV",
+    "d_quality": "Quality",
+    "d_sleepGlucoseMean": "Sleep glucose avg.",
+    "d_sleepGlucoseMin": "Lowest during sleep",
+    "d_recoveryAvg": "Daily resources avg.",
+    "d_recoveryMin": "Daily resources lowest",
+    "d_stressed": "Stressed",
+    "d_restHr": "Resting HR",
+    "d_glucoseMean": "Mean glucose",
+    "d_inRange": "In range"
+  },
+  "help": {
+    "intro": "Four tabs over the same period: your workouts, your progress, your recovery and your day. That way you also see what goes together with your glucose.",
+    "screen": {
+      "title": "Sport & recovery",
+      "what": "Workouts, 24/7 values (steps, heart rate, daily resources, stress) and sleep from your watch, combined with your sensor glucose in the same period.",
+      "read": "Training shows your workouts next to your glucose. Progress shows fitness, form and VO2max. Recovery shows recovery status, sleep, HRV, fatigue and feeling. Daily shows heart rate, steps and calories. The period at the top applies to all four.",
+      "watch": "If the watch data is not up to date, recent days may still be missing. That is not data loss. A day without watch data is unknown, not a rest day.",
+      "calc": "Suunto and Garmin arrive through their own connection under Settings, or with an uploaded Suunto file. Glucose: LibreView historic every 15 min, filled in with LibreLinkUp. Days are local calendar days; sleep belongs to the date you woke up. A workout across midnight is split over both days.",
+      "limits": "Steps, sleep, HRV, daily resources, stress and VO2max are estimates by the watch, not medical measurements. Comparisons show associations, not causes. Sensor glucose lags a few minutes behind blood glucose; during exercise, when glucose changes quickly, more.",
+      "source": "Suunto Cloud API via the Suunto connector (docs/suunto.md), Garmin Connect Personal API (docs/garmin.md), LibreView, LibreLinkUp."
+    },
+    "workouts": {
+      "title": "Workouts",
+      "what": "Number of watch workouts in the period, on how many days, and how many hours in total."
+    },
+    "energy": {
+      "title": "Workout energy",
+      "what": "Energy used during workouts according to your watch, in kcal, summed over the period.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "insights": {
+      "title": "What stands out",
+      "what": "Short comparisons within your own data, for example Time in Range on training days versus days with no logged training.",
+      "read": "Each sentence names the groups and how many days they contain. It says nothing about cause.",
+      "calc": "At least three days per group with 80% coverage and gaps up to 45 minutes. Sleep comparisons use recorded sleep periods with adequate coverage.",
+      "limits": "Descriptive, with small numbers; no statistical test."
+    },
+    "about": {
+      "title": "About this data",
+      "what": "Where these values come from and what they do and do not say."
+    },
+    "trainingTir": {
+      "title": "Training and Time in Range",
+      "what": "Per day the training minutes (bars) and the share of the day in range (line).",
+      "calc": "Training minutes per local day; a workout across midnight is split. Time in Range = share of sensor values within your limits from Settings.",
+      "limits": "Occurring together is not a cause."
+    },
+    "sleepLow": {
+      "title": "Sleep and lowest glucose during sleep",
+      "what": "Per night the sleep duration (bars) and your lowest sensor glucose during sleep (line).",
+      "watch": "A low line after a training day may be a pattern to discuss with your diabetes team.",
+      "calc": "Lowest sensor value within the sleep periods themselves, not the awake time between them. Assigned to the date you woke up.",
+      "limits": "A low sensor value during sleep can also come from pressure on the sensor. An estimate by your watch, not a medical measurement."
+    },
+    "bySport": {
+      "title": "By sport",
+      "what": "Per type of workout: how often, how many hours, and how your glucose usually changed from start to end.",
+      "read": "The median is the middle value. ‘Middle half’ shows where half of your workouts fell.",
+      "calc": "Over workouts with complete glucose (start, end, and readings during if the workout is longer than 20 min): median and 25th–75th percentile (inclusive) of end − start. Middle half only from 3 workouts.",
+      "limits": "Sensor glucose lags a few minutes behind blood glucose; during exercise, when glucose changes quickly, more."
+    },
+    "sportName": {
+      "title": "Sport",
+      "what": "The type of workout according to your watch."
+    },
+    "changeMedian": {
+      "title": "Glucose change (median)",
+      "what": "The middle value of the glucose change (end minus start) over your workouts of this type."
+    },
+    "iqr": {
+      "title": "Middle half",
+      "what": "Half of the glucose changes fell between these two values.",
+      "calc": "25th to 75th percentile (interquartile range)."
+    },
+    "complete": {
+      "title": "Fully measured",
+      "what": "For how many of the workouts there were enough glucose readings for a change."
+    },
+    "workoutsTable": {
+      "title": "Workouts",
+      "what": "All your watch workouts in the period, with heart rate, effect, feeling and your sensor glucose around the workout.",
+      "read": "Tap ‘chart’ for glucose and heart rate around that workout.",
+      "calc": "See the explanation per column.",
+      "limits": "Sensor glucose lags a few minutes behind blood glucose; during exercise, when glucose changes quickly, more."
+    },
+    "duration": {
+      "title": "Duration",
+      "what": "How long the workout lasted, in minutes."
+    },
+    "hr": {
+      "title": "Heart rate",
+      "what": "Average and maximum heart rate during the workout.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "pte": {
+      "title": "Effect",
+      "what": "Peak Training Effect from your watch, from 1 to 5: how hard the workout was according to your watch.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "feeling": {
+      "title": "Feeling",
+      "what": "How you felt about this workout, as recorded in the app of your watch (scale 1–5, from poor to excellent)."
+    },
+    "gStart": {
+      "title": "Glucose start",
+      "what": "Your sensor glucose around the start of the workout.",
+      "calc": "Mean of the sensor values from 20 min before to 5 min after the start."
+    },
+    "gEnd": {
+      "title": "Glucose end",
+      "what": "Your sensor glucose around the end of the workout.",
+      "calc": "Mean of the sensor values from 10 min before to 5 min after the end."
+    },
+    "gChange": {
+      "title": "Change",
+      "what": "End minus start.",
+      "watch": "Empty with a reason underneath when there was no start, no end or no reading during the workout.",
+      "calc": "Only when start and end exist and, for a workout longer than 20 min, there is at least one sensor value during the workout.",
+      "limits": "Sensor glucose lags a few minutes behind blood glucose; during exercise, when glucose changes quickly, more."
+    },
+    "gLowDuring": {
+      "title": "Lowest during",
+      "what": "The lowest sensor value between start and end of the workout.",
+      "limits": "Sensor glucose lags a few minutes behind blood glucose; during exercise, when glucose changes quickly, more."
+    },
+    "gLowAfter": {
+      "title": "Lowest within 6 hours after",
+      "what": "The lowest sensor value in the 6 hours after the end of the workout.",
+      "watch": "Glucose can keep falling for hours after exercise. Discuss recurring low values after exercise with your diabetes team.",
+      "calc": "Minimum of the sensor values after the end up to and including 6 hours later."
+    },
+    "gAfter2h": {
+      "title": "After 2 hours",
+      "what": "Your sensor glucose about two hours after the end.",
+      "calc": "Mean of the sensor values from 110 to 130 min after the end."
+    },
+    "daysTable": {
+      "title": "Per day",
+      "what": "Per day your steps, energy, training, sleep of the night before, daily resources, stress and glucose.",
+      "calc": "Sleep per date you woke up; a night in parts counts as one, naps do not.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "d_steps": {
+      "title": "Steps",
+      "what": "Steps that day.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "d_dayKcal": {
+      "title": "kcal (day)",
+      "what": "Energy used over the whole day according to your watch.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "d_training": {
+      "title": "Training",
+      "what": "Training minutes that day, with the types of workout.",
+      "calc": "A workout across midnight is split over both days."
+    },
+    "d_sleep": {
+      "title": "Sleep",
+      "what": "Sleep duration of the night that ended on this day (hours:minutes).",
+      "read": "‘2 parts’: your watch split the night; they count together.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "d_deep": {
+      "title": "Deep sleep",
+      "what": "Time in deep sleep (hours:minutes).",
+      "limits": "Not every watch reports light and REM sleep; then Glidepath shows deep sleep only. An estimate by your watch, not a medical measurement."
+    },
+    "d_sleepHr": {
+      "title": "Sleep heart rate",
+      "what": "Average heart rate during sleep, with the lowest in brackets.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "d_hrv": {
+      "title": "HRV",
+      "what": "Heart rate variability during sleep, in ms.",
+      "read": "Compare mainly with your own earlier values.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "d_quality": {
+      "title": "Quality",
+      "what": "Sleep quality according to your watch, 0–100.",
+      "calc": "Weighted by the duration of each sleep period.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "d_sleepGlucoseMean": {
+      "title": "Sleep glucose average",
+      "what": "Your mean sensor glucose during sleep.",
+      "calc": "Only sensor values within the sleep periods, not the awake time between them."
+    },
+    "d_sleepGlucoseMin": {
+      "title": "Lowest during sleep",
+      "what": "Your lowest sensor glucose during sleep.",
+      "watch": "A highlighted value is below your low limit.",
+      "calc": "Minimum of the sensor values within the sleep periods.",
+      "limits": "A low sensor value during sleep can also come from pressure on the sensor."
+    },
+    "d_recoveryAvg": {
+      "title": "Daily resources average",
+      "what": "Daily average of your energy according to Suunto, 0–100%. Not the recovery status of the Suunto app.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "d_recoveryMin": {
+      "title": "Daily resources lowest",
+      "what": "The lowest value of your energy according to Suunto that day.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "d_stressed": {
+      "title": "Stressed",
+      "what": "Which share of the day your watch rated you as ‘stressed’.",
+      "calc": "Share of the stress status readings (about every 30 min) with status stressed, out of relaxing + active + passive + stressed.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "d_restHr": {
+      "title": "Resting heart rate",
+      "what": "The lowest 24/7 heart rate of the day.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "d_glucoseMean": {
+      "title": "Mean glucose",
+      "what": "Your mean sensor glucose that day."
+    },
+    "d_inRange": {
+      "title": "In range",
+      "what": "Which share of the day your sensor glucose was within your target range.",
+      "read": "The consensus gives more than 70% as the target for most people with type 1 diabetes; you agree your personal target with your diabetes team.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "time": {
+      "title": "Training time",
+      "what": "Active training time in the period, without pauses.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    },
+    "distance": {
+      "title": "Distance",
+      "what": "Distance of all workouts in the period for which your watch measures distance.",
+      "limits": "An estimate by your watch, not a medical measurement."
+    }
+  },
+  "tab": {
+    "training": "Training",
+    "progress": "Progress",
+    "recovery": "Recovery",
+    "daily": "Daily"
+  }
+}

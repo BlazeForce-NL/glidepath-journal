@@ -1,0 +1,175 @@
+{
+  "kicker": "Dagoverzicht",
+  "title": "Per dag",
+  "intro": "Totalen uit je logboek, Libre-import en assistent, plus sensorwaarden per dag.",
+  "range": {
+    "from": "Van",
+    "to": "Tot en met"
+  },
+  "total": "Totaal",
+  "exerciseEstimate": "{total} ({minutes} geschat)",
+  "estimated": "({g} geschat)",
+  "note": "Ochtendwaarde = gemiddelde sensorwaarde tussen {from} en {to}, vóór het eerste gelogde eten; geen echte nuchtere meting. In bereik: {low}–{high} {unit}.",
+  "col": {
+    "date": "Datum",
+    "carbs": "KH (g)",
+    "bolus": "Snel (EH)",
+    "basal": "Basaal (EH)",
+    "otherInsulin": "Overig (EH)",
+    "insulinTotal": "Totaal (EH)",
+    "mean": "Gem. sensor",
+    "inRange": "In bereik",
+    "belowRange": "Onder bereik",
+    "morning": "Ochtendwaarde",
+    "nightLowest": "Laagste nacht 0–6",
+    "lowest": "Laagste",
+    "highest": "Hoogste",
+    "fingerMean": "Vingerprik gem.",
+    "fingerLow": "Vingerprik laag",
+    "exerciseMin": "Beweging (min)",
+    "steps": "Stappen",
+    "sleep": "Slaap (u)",
+    "recovery": "Dagelijkse bronnen",
+    "meals": "Eetmomenten",
+    "bigPeaks": "Flinke pieken"
+  },
+  "calendar": {
+    "title": "Je dagen als kalender",
+    "compare": "Doordeweeks gemiddeld {weekday}, in het weekend {weekend}.",
+    "intro": "Elk vakje is een dag van 00:00 tot 24:00. Het getal is het gemiddelde in {unit}. Tik op een dag.",
+    "partial": "Lichte dagen zijn voor minder dan 70% gemeten.",
+    "aria": "Kies een dag",
+    "high": "boven {high}",
+    "low": "dag met een waarde onder {low}",
+    "range": "{pct} in bereik · {min} tot {max}",
+    "none": "Geen metingen",
+    "open": "Bekijk deze dag",
+    "more": "Toon alle {n} weken",
+    "less": "Toon de laatste {n} weken"
+  },
+  "help": {
+    "calendar": {
+      "title": "Je dagen als kalender",
+      "what": "Je glucoselijn per dag, met dezelfde weekdagen onder elkaar.",
+      "read": "Het groene vlak is je doelbereik. Oranje is boven je bovengrens, rood onder je ondergrens. Een rode stip staat bij elke dag met minstens één waarde onder je ondergrens, ook als die in het kleine lijntje nauwelijks te zien is.",
+      "watch": "Kijk van boven naar beneden of een weekdag steeds dezelfde vorm heeft.",
+      "calc": "Gemiddelde sensorwaarde per kwartier. Alle vakjes hebben dezelfde schaal. De vergelijking tussen doordeweeks en weekend gebruikt daggemiddelden van dagen die voor minstens 70% zijn gemeten, met minstens vier dagen per groep.",
+      "limits": "Gaten in de metingen blijven leeg. Bij een lange periode gaat de kalender over de laatste 92 dagen. Een verschil tussen weekdagen en weekend zegt niets over de oorzaak."
+    },
+    "intro": "Eén regel per dag met je koolhydraten, insuline, sensorwaarden, beweging, slaap en dagelijkse bronnen. Tik op een datum om die dag in het logboek te openen.",
+    "screen": {
+      "title": "Dagoverzicht",
+      "what": "Een tabel per kalenderdag met totalen uit je logboek, de Libre-import en je assistent, en kerngetallen van je sensor. Onderaan staan de totalen van de periode.",
+      "read": "De nieuwste dag staat bovenaan. Een vette, gekleurde waarde valt op: onder je laaggrens, boven je hooggrens, minder dan 70% in bereik of 4% of meer onder bereik.",
+      "watch": "Een dag met weinig sensormetingen geeft minder betrouwbare getallen. Lege vakjes betekenen: niets gelogd of geen data.",
+      "calc": "Dagen zijn lokale kalenderdagen (00:00–24:00) in de ingestelde tijdzone. Sensorwaarden: LibreView-historie per 15 min, aangevuld met LibreLinkUp; scans tellen niet mee. Percentages zijn aandelen van de metingen; gaten tellen niet mee.",
+      "limits": "Geen controle op volledigheid per dag in deze tabel: een dag met een paar metingen telt even zwaar als een volle dag.",
+      "source": "Je logboek, Libre-app (LibreView), LibreLinkUp, Suunto, Garmin."
+    },
+    "carbs": {
+      "title": "Koolhydraten",
+      "what": "Alle koolhydraten van die dag, in gram.",
+      "read": "Tussen haakjes staat welk deel geschat is: ondergrenzen (een ingrediënt zonder KH-waarde) en niet-bevestigde voorstellen.",
+      "calc": "Som van de KH van alle momenten van de dag, bevestigd plus geschat."
+    },
+    "bolus": {
+      "title": "Snel",
+      "what": "Totaal aan snelwerkende insuline die dag, in eenheden."
+    },
+    "basal": {
+      "title": "Basaal",
+      "what": "Totaal aan langwerkende (basale) insuline die dag, in eenheden."
+    },
+    "otherInsulin": {
+      "title": "Overig",
+      "what": "Insuline die niet als snel of basaal is ingedeeld, zoals mix-insuline of insuline zonder soort.",
+      "calc": "Insulinesoorten met gebruik ‘mix’ of ‘overig’, of eenheden zonder bekende soort."
+    },
+    "insulinTotal": {
+      "title": "Totaal insuline",
+      "what": "Snel + basaal + overig, in eenheden.",
+      "limits": "Zoals gelogd; Glidepath controleert of berekent geen doses."
+    },
+    "mean": {
+      "title": "Gemiddelde sensorglucose",
+      "what": "Je gemiddelde sensorglucose die dag.",
+      "calc": "Rekenkundig gemiddelde van alle sensorwaarden van die kalenderdag."
+    },
+    "inRange": {
+      "title": "In bereik",
+      "what": "Welk deel van de dag je sensorglucose binnen je doelbereik lag.",
+      "read": "Hoger is beter. De internationale richtlijn noemt meer dan 70% als doel voor de meeste mensen met diabetes type 1; je persoonlijke doel spreek je af met je diabetesteam.",
+      "calc": "Aandeel van de sensorwaarden van die dag met laag ≤ waarde ≤ hoog (grenzen uit Instellingen, standaard 3,9–10,0 mmol/L). Gemarkeerd onder 70%.",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "belowRange": {
+      "title": "Onder bereik",
+      "what": "Welk deel van de dag je sensorglucose onder je laaggrens lag.",
+      "read": "Lager is beter. De richtlijn noemt minder dan 4% onder 3,9 mmol/L als doel; je persoonlijke doel spreek je af met je diabetesteam.",
+      "watch": "Gemarkeerd vanaf 4%.",
+      "calc": "Aandeel van de sensorwaarden van die dag onder de laaggrens uit Instellingen (inclusief zeer laag).",
+      "source": "Battelino et al., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "morning": {
+      "title": "Ochtendwaarde",
+      "what": "Je gemiddelde sensorglucose in de vroege ochtend, vóór je eerste gelogde eten.",
+      "read": "Een indruk van je ochtendglucose. Het is geen echte nuchtere meting.",
+      "calc": "Gemiddelde van de sensorwaarden binnen het ochtendvenster uit Instellingen (standaard 05:30–07:00), alleen vóór het eerste gelogde eten van die dag.",
+      "limits": "Niet gelogd eten of drinken kan erin zitten; zonder gelogd eten weet Glidepath niet of je echt nuchter was. Geen vervanging van een nuchtere bloedglucosebepaling."
+    },
+    "nightLowest": {
+      "title": "Laagste in de nacht",
+      "what": "Je laagste sensorwaarde tussen middernacht en 6 uur ’s ochtends.",
+      "watch": "Een gemarkeerde waarde ligt onder je laaggrens. Bespreek terugkerende lage nachten met je diabetesteam.",
+      "calc": "Minimum van de sensorwaarden van 00:00 tot 06:00 lokale tijd op die kalenderdatum (de nacht vóór die dag).",
+      "limits": "Een lage sensorwaarde in de nacht kan ook door druk op de sensor komen (‘compression low’). Slaap na 06:00 of vóór middernacht valt hierbuiten; Sport & herstel toont glucose tijdens de echte slaap."
+    },
+    "lowest": {
+      "title": "Laagste",
+      "what": "De laagste sensorwaarde van de dag."
+    },
+    "highest": {
+      "title": "Hoogste",
+      "what": "De hoogste sensorwaarde van de dag."
+    },
+    "fingerMean": {
+      "title": "Vingerprik gemiddeld",
+      "what": "Het gemiddelde van de vingerprikwaarden die je die dag in je logboek zette."
+    },
+    "fingerLow": {
+      "title": "Vingerprik laag",
+      "what": "Hoeveel vingerprikwaarden die dag onder je laaggrens lagen.",
+      "calc": "Aantal gelogde vingerprikwaarden < laaggrens uit Instellingen."
+    },
+    "exerciseMin": {
+      "title": "Beweging",
+      "what": "Minuten beweging die dag. Tussen haakjes zie je hoeveel minuten voor lunchwandelingen zijn geschat.",
+      "calc": "Horlogetrainingen plus zelf gelogde beweging. Een gelogde training die binnen een uur van een training van je horloge start, telt één keer (de minuten van je horloge)."
+    },
+    "steps": {
+      "title": "Stappen",
+      "what": "Stappen die dag volgens je horloge.",
+      "limits": "Schatting van het horloge, geen medische meting."
+    },
+    "sleep": {
+      "title": "Slaap",
+      "what": "Uren slaap in de nacht vóór deze dag, volgens je horloge.",
+      "calc": "Toegewezen aan de datum van wakker worden; een nacht die het horloge in delen splitst, telt samen. Dutjes tellen niet mee.",
+      "limits": "Schatting van het horloge."
+    },
+    "recovery": {
+      "title": "Dagelijkse bronnen",
+      "what": "Het daggemiddelde van je energie volgens Suunto, 0–100%. Niet de herstelstatus uit de Suunto-app.",
+      "limits": "Een schatting van je horloge, geen medische meting."
+    },
+    "meals": {
+      "title": "Eetmomenten",
+      "what": "Aantal maaltijdmomenten die dag."
+    },
+    "bigPeaks": {
+      "title": "Flinke pieken",
+      "what": "Aantal maaltijden met beoordeling ‘flinke piek’.",
+      "calc": "Maaltijden met een stijging van minstens de grens uit Instellingen (standaard 4,0 mmol/L), zonder overlap en met genoeg metingen. Zie Momenten."
+    }
+  }
+}

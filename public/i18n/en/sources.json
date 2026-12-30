@@ -1,0 +1,180 @@
+{
+  "intro": "What Libre and your watch delivered, what does not fit and which analyses that affects. A check never changes a reading.",
+  "run": "Check now",
+  "running": "Checking…",
+  "done": "Check finished: {found} findings, {opened} new or back again. {resolved} resolved.",
+  "failedRun": "The last check failed. The findings below are from the check before it.",
+  "last": "Last check {when}, covering {from} through {to}.",
+  "never": "No check has been run yet.",
+  "autoOn": "The past two weeks are checked every day, everything every week.",
+  "autoOff": "Automatic checks are off.",
+  "all": "All",
+  "unknown": "unknown",
+  "date": "Date",
+  "tile": {
+    "error": "Errors",
+    "errorSub": "certainly wrong",
+    "warning": "To check",
+    "warningSub": "may affect an analysis",
+    "info": "For information",
+    "infoSub": "good to know",
+    "known": "Set aside",
+    "knownSub": "reviewed by you"
+  },
+  "findings": "Findings",
+  "findingsNote": "A missing reading does not mean something is broken. Glidepath cannot tell whether you wore the sensor or watch. Correct a mistake in the source itself and import again.",
+  "filter": {
+    "state": "Status",
+    "source": "Source",
+    "rule": "Type"
+  },
+  "state": {
+    "open": "Open",
+    "known": "Set aside",
+    "resolved": "Resolved"
+  },
+  "severity": {
+    "error": "Error",
+    "warning": "To check",
+    "info": "For information"
+  },
+  "count": {
+    "one": "{count} finding",
+    "other": "{count} findings"
+  },
+  "more": "Show {count} more",
+  "none": "No findings.",
+  "aside": "Set aside",
+  "asideDo": "Set aside",
+  "why": "Reason (optional)",
+  "whyHint": "For example: watch was charging",
+  "reopen": "Open again",
+  "history": "History",
+  "research": "Use in research",
+  "event": {
+    "open": {
+      "audit": "found by the check",
+      "owner": "opened again by you"
+    },
+    "known": {
+      "audit": "set aside",
+      "owner": "set aside by you"
+    },
+    "resolved": {
+      "audit": "no longer found",
+      "owner": "resolved"
+    }
+  },
+  "look": {
+    "suunto": "View workout {id}",
+    "garmin": "View workout {id}",
+    "day": "View {date}"
+  },
+  "affects": "Used in: {list}",
+  "rule": {
+    "glucose_absent": "Long time without glucose",
+    "glucose_gaps": "Gaps in glucose",
+    "glucose_conflict": "Sources disagree",
+    "glucose_duplicate": "Duplicate reading",
+    "glucose_range": "Value out of range",
+    "glucose_unit": "Unit does not fit",
+    "glucose_time": "Time does not fit",
+    "workout_overlap": "Workouts overlap",
+    "workout_without_hr": "Workout without heart rate",
+    "workout_hr_partial": "Heart rate incomplete",
+    "workout_hr_count": "Heart rate readings missing",
+    "workout_hr_mismatch": "Heart rate differs",
+    "workout_time": "Workout time does not fit",
+    "workout_distance": "Distance differs",
+    "sleep_missing": "Night without sleep data",
+    "sleep_overlap": "Sleep overlaps",
+    "sleep_time": "Sleep time does not fit",
+    "import_problem": "Import incomplete",
+    "source_stale": "Source is behind"
+  },
+  "found": {
+    "glucose_absent": {
+      "text": "Nothing was received for {hours} hours, from {start} to {end}. Not worn, not started yet or not imported.",
+      "ongoing": "Nothing has been received since {start}, {hours} hours so far."
+    },
+    "glucose_gaps": "{missing} of {expected} quarter-hours without a reading, at most {longestMin} minutes in a row.",
+    "glucose_conflict": "At {slots} moments two sources give a different value. Analyses use the fixed order of precedence.",
+    "glucose_duplicate": "{count} readings are stored twice with the same value. They count once.",
+    "glucose_range": "{count} readings are outside what the Libre 2 can measure.",
+    "glucose_unit": "For {count} readings the stored value does not match the value and unit from the source.",
+    "glucose_time": "For {count} readings the time does not match the source or is in the future.",
+    "workout_overlap": "{sport} on {start} overlaps {otherSport} by {overlapMin} minutes. The same workout may be stored twice.",
+    "workout_without_hr": "{sport} on {start} ({minutes} minutes) has no heart rate. Its load is unknown, not zero.",
+    "workout_hr_partial": "{sport} on {start}: heart rate for {share} of the time, longest gap {longestGapMin} minutes.",
+    "workout_hr_count": "{sport} on {start}: the workout states {stated} heart rate readings, {stored} are stored.",
+    "workout_hr_mismatch": "{sport} on {start}: average {summary} according to the watch and {samples} according to the readings.",
+    "workout_time": {
+      "text": "{sport} on {start}: {activeMin} active minutes within {elapsedMin} minutes in total.",
+      "samples": "{sport} on {start}: heart rate readings from {samplesFrom} to {samplesTo} fall outside the workout."
+    },
+    "workout_distance": "{sport} on {start}: {summaryKm} km according to the watch and {streamKm} km according to the readings.",
+    "sleep_missing": "No sleep received for this night. The watch may have been off.",
+    "sleep_overlap": "Two sleep blocks overlap by {overlapMin} minutes.",
+    "sleep_time": {
+      "text": "{sleptMin} minutes asleep and {stagesMin} minutes in sleep stages, within {inBedMin} minutes in bed.",
+      "date": "This sleep is stored under {wakeDate} but ends on {endsOn}."
+    },
+    "import_problem": "{via}: {failed} failed imports, {rejected} rejected rows.",
+    "source_stale": "The newest value is from {latest}. Something normally arrives within {limitHours} hours."
+  },
+  "inventory": "What each source holds",
+  "inventoryNote": "Over everything that is stored. Do not compare days with data between sources: each source has its own rhythm.",
+  "source": {
+    "libreview": "LibreView",
+    "librelinkup": "LibreLinkUp",
+    "libre_scan": "Scanned by you",
+    "suunto_workout": "Workouts (Suunto)",
+    "suunto_sleep": "Sleep (Suunto)",
+    "suunto_heart_rate": "Daytime heart rate (Suunto)",
+    "suunto_movement": "Movement (Suunto)",
+    "suunto_recovery": "Daily resources and stress (Suunto)",
+    "suunto_hour": "Hourly totals (Suunto)",
+    "garmin_workout": "Workouts (Garmin)",
+    "garmin_sleep": "Sleep (Garmin)",
+    "garmin_heart_rate": "Daytime heart rate (Garmin)",
+    "garmin_body_battery": "Body Battery (Garmin)",
+    "garmin_hrv": "HRV (Garmin)",
+    "garmin_hour": "Hourly totals (Garmin)",
+    "logbook": "Logbook",
+    "journal": "Health and notes"
+  },
+  "period": "Period",
+  "records": "Readings",
+  "days": "Days with data",
+  "daysOf": "{days} of {total}",
+  "rhythm": "Rhythm",
+  "every": "every {minutes} min",
+  "noRhythm": "no fixed rhythm",
+  "silence": "Longest silence",
+  "silenceDays": {
+    "one": "{count} day",
+    "other": "{count} days"
+  },
+  "nothing": "Nothing received yet from: {list}.",
+  "limit": {
+    "history_import": "Only what you imported from LibreView.",
+    "live_only": "Only while the connection was on.",
+    "when_scanned": "Only when you scanned.",
+    "when_recorded": "A day without a workout is not a gap.",
+    "sleep_blocks": "One night can have several blocks.",
+    "not_worn_unknown": "Whether you wore the watch is not known.",
+    "missing_is_unknown": "Nothing noted means unknown, not zero."
+  },
+  "perDay": "Coverage per day",
+  "perDayNote": "A percentage is the share of expected moments with a reading. A number is a count. * This day is still in progress.",
+  "earlier": "Earlier",
+  "later": "Later",
+  "day": {
+    "future": "–",
+    "not_started": "not started",
+    "nothing_received": "nothing"
+  },
+  "help": {
+    "intro": "Glidepath checks Libre and watch data for gaps, duplicate or conflicting readings, impossible times and incomplete workouts and nights.\n\nA finding disappears by itself once the source is right. What you set aside only comes back when the data changes."
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "prompt": {
+    "portion": "1 serving · {carbs} g carbohydrates",
+    "eaten": "Eaten",
+    "saved": "{name} logged at {time}",
+    "skipped": "{name} skipped today",
+    "dismiss": "Skip today",
+    "other": "Choose another meal",
+    "changed": "The suggestion expired or a meal was already logged. Check the logbook."
+  },
+  "mealLink": {
+    "title": "No meal linked yet",
+    "logged": "{product} logged at {time} · {units} units",
+    "link": "Link meal",
+    "saved": "Meal linked",
+    "changed": "This entry has changed, been removed or already been linked. Close this window and check Today again.",
+    "hide": "Dismiss",
+    "others": "More unlinked injections ({count})"
+  },
+  "home": {
+    "lines": "Set the dashed lines",
+    "chartMore": "Records and layers",
+    "day": "Figures for this period",
+    "care": "Check-ups and measurements",
+    "insights": "More insights",
+    "at": "at {time}",
+    "pulse": "Heart rate {value} bpm, measured at {time}. Open details and sync.",
+    "pulseNone": "No recent heart rate. Open details and sync.",
+    "since": "for {duration}",
+    "sinceAtLeast": "for ≥ {duration}",
+    "lastInsulin": "Last logged insulin, long-acting excluded",
+    "lastMeal": "Last logged meal",
+    "lowCoverage": "too little for reliable figures",
+    "nightLow": "Lowest glucose",
+    "nightGap": "Too few readings last night for a lowest value.",
+    "lastTraining": "See the last workout",
+    "dextrose": "Took dextrose? Log it"
+  },
+  "title": "How you are doing",
+  "now": {
+    "glucose": "Glucose",
+    "justNow": "Just measured · {time}",
+    "within": "In range",
+    "lo": "Below range",
+    "hi": "Above range",
+    "sync": "LibreLinkUp · checked {time}",
+    "offline": "Offline · readings are not updating",
+    "failed": "LibreLinkUp · sync failed",
+    "waiting": "LibreLinkUp · waiting for the first check",
+    "title": "Now",
+    "measured": "{ago} · {time}",
+    "none": "No sensor values in the last 24 hours yet.",
+    "stale": "The latest value is from {ago}. Check your sensor app for the current value.",
+    "notAlarm": "Not an alarm: your sensor app stays in charge of warnings."
+  },
+  "trend": {
+    "rising_fast": "rising fast",
+    "rising": "rising",
+    "stable": "steady",
+    "falling": "falling",
+    "falling_fast": "falling fast"
+  },
+  "curve": {
+    "title": {
+      "24h": "Last 24 hours",
+      "today": "Today"
+    },
+    "none": "Too few sensor values to draw a line.",
+    "aria": "Sensor glucose with the target range, and below it a timeline of what you logged",
+    "nearby": "Nearby events",
+    "readingAt": "reading at {time} · {value}",
+    "tapHint": "Tap a moment on the timeline to see what it was.",
+    "noEvents": "Nothing logged in this period.",
+    "glucoseThen": "glucose then {value}",
+    "carbs": "carbs",
+    "bolus": "rapid",
+    "basal": "basal"
+  },
+  "tile": {
+    "tir": "Time in Range",
+    "noSensor": "no sensor data",
+    "below": "Below range",
+    "mean": "Average",
+    "carbs": "Carbs",
+    "insulin": "Insulin",
+    "insulinSub": "rapid {bolus} · basal {basal}",
+    "insulinNone": "not recorded"
+  },
+  "logged": {
+    "title": {
+      "24h": {
+        "one": "Logged in the last 24 hours ({count})",
+        "other": "Logged in the last 24 hours ({count})"
+      },
+      "today": {
+        "one": "Logged today ({count})",
+        "other": "Logged today ({count})"
+      }
+    },
+    "none": {
+      "24h": "Nothing logged in the last 24 hours.",
+      "today": "Nothing logged today yet."
+    },
+    "peak": "peak {value}",
+    "toLog": "Go to today's log",
+    "yesterday": "yesterday"
+  },
+  "toConfirm": {
+    "one": "{count} to confirm",
+    "other": "{count} to confirm"
+  },
+  "nutrition": {
+    "one": "The check found {count} new finding that needs attention.",
+    "other": "The check found {count} new findings that need attention."
+  },
+  "nutritionLink": "Go to Nutrition data",
+  "quick": {
+    "what": "What do you want to log",
+    "type": {
+      "meal": "Food",
+      "insulin": "Insulin",
+      "factor": "Factor",
+      "feeling": "Feeling",
+      "weight": "Weight",
+      "note": "Note",
+      "dextrose": "Dextrose"
+    },
+    "date": "Date",
+    "weight": "Weight (kg)",
+    "weightMore": "Adding body composition or blood pressure? Open Body",
+    "needWeight": "Fill in your weight (kg).",
+    "time": "Time",
+    "less": "Less",
+    "more": "More",
+    "noMeals": "No meals yet. Enter grams of carbs below, or create meals in the Library.",
+    "portion": "Portion",
+    "carbs": "Grams of carbs (extra or on their own)",
+    "carbsPlaceholder": "e.g. 30",
+    "needMealOrCarbs": "Choose a meal or enter grams of carbs.",
+    "insulinType": "Insulin type",
+    "units": "Units",
+    "noInsulin": "No insulin types yet. Add them under",
+    "needUnits": "Choose a type and enter the number of units.",
+    "lunchWalk": "Lunch walk",
+    "wellbeing": "How do you feel",
+    "energy": "Energy",
+    "scaleHint": "(1 = bad, 5 = good)",
+    "needScore": "Choose at least one score.",
+    "note": "Note",
+    "notePlaceholder": "What do you want to remember?",
+    "needText": "Write something down.",
+    "needTime": "Enter a date and time.",
+    "saved": "{what} saved.",
+    "fullEditor": "Full editor",
+    "hint": "Quick log offers no advice. Open Logbook to add details to a Libre event or use the calculator.",
+    "dayPart": "Part of day",
+    "meals": "Meals",
+    "mealSearch": "Search a meal",
+    "noMealMatch": "No meal found. Compose it, or just enter grams of carbs.",
+    "composeHint": "for recipes, whole pans and precise weighing.",
+    "carbsTotal": "Total {carbs} g carbs",
+    "carbsTotalAtLeast": "Total at least {carbs} g carbs (not known for every ingredient)",
+    "factorSearch": "Search: stress, sleep, ill, alcohol…",
+    "factorCategory": "Category",
+    "factors": "Factors",
+    "allCategories": "All",
+    "showAllFactors": "Show all {count}",
+    "noFactorMatch": "No factor found.",
+    "addFactor": "+ ‘{name}’ as your own factor",
+    "ownCategory": "Own",
+    "needFactor": "Pick at least one factor.",
+    "factorNotePlaceholder": "e.g. busy day at work",
+    "factorHint": "Select one or more factors. Leave duration empty to record a point in time. See Insights → Factors & context for comparisons.",
+    "factorsLink": "All factors with explanation",
+    "snap": {
+      "title": "Describe your meal or add a photo",
+      "earlier": "Or pick an earlier meal",
+      "addPhoto": "Take or choose a photo",
+      "otherPhoto": "Other photo",
+      "removePhoto": "Remove photo",
+      "photoAlt": "Photo of your meal",
+      "photoType": "This photo can't be opened. Try another one (JPG, PNG, HEIC or WebP).",
+      "photoTooBig": "The photo is too large to send. Try another one.",
+      "openingPhoto": "Opening photo…",
+      "textLabel": "What are you eating?",
+      "textPlaceholder": "E.g. cheese sandwich",
+      "estimate": "Estimate carbs",
+      "working": "Estimating…",
+      "asking": "{provider} is looking at your photo and text. This usually takes 5 to 20 seconds.",
+      "askingText": "{provider} is estimating from your text…",
+      "sendsText": "Estimating carbs sends only your description to {provider}. Your log and glucose stay in GlidePath.",
+      "recipeEstimate": "Estimated recipe for one serving. Ingredients and weights are suggestions based on the name. Edit the amounts and remove anything you didn't eat.",
+      "weighed": "Your stated weight was used for the whole dish from the food table.",
+      "addWeight": "Enter a weight in grams to include this product.",
+      "sendsTo": "Estimating carbs sends your resized photo, plate diameter and optional text to {provider}. Your log and glucose stay in GlidePath.",
+      "localOnly": "Without an AI connection the app estimates from your text only.",
+      "needInput": "Take a photo or type what you are eating.",
+      "needTextLocal": "Also type what you are eating. Without an AI connection the app can't read the photo.",
+      "nothingFound": "I can't find any food in this. Type what you are eating, e.g. \"2 slices of brown bread with cheese\".",
+      "failed": "Could not estimate. Choose a saved meal or enter carbs manually.",
+      "defaultName": "Meal",
+      "name": "Name",
+      "gramsFor": "Grams of {name}",
+      "remove": "Remove {name}",
+      "carbsShort": "carbs",
+      "pickProduct": "Choose product",
+      "pickFor": "Product for {name}",
+      "notFound": "Not found in the food table, not counted. Pick a product or leave it.",
+      "maybe": "Maybe also (tap to add):",
+      "total": "Together about",
+      "subtotal": "Subtotal",
+      "incomplete": "Excluded from the estimate · {names}. Pick a product or enter the weight in the highlighted rows.",
+      "checkHint": "This is an estimate. If a weight is off, change it. Save stores the meal and puts it in your logbook.",
+      "keepPhoto": "Keep the photo with this meal",
+      "again": "Start over",
+      "needItem": "Add at least one product or start over.",
+      "needName": "Give the meal a name.",
+      "reviewTitle": "Does this look right?",
+      "photoSkipped": "The photo couldn't be sent, so the estimate is based on your text.",
+      "aiFailed": "Estimating with AI failed ({reason}). This is the app's own estimate from your text.",
+      "approx": "(similar product for {name})",
+      "skippedNote": "Not counted: {items}",
+      "notCounted": "not counted"
+    },
+    "dextrose": {
+      "count": "Number of tablets",
+      "total": "≈ {carbs} g carbs, at {grams} g per tablet (RIVM)",
+      "perTablet": "Based on {grams} g per tablet (RIVM)",
+      "need": "Enter the number of tablets. A half is fine too."
+    }
+  },
+  "help": {
+    "intro": "On a computer you can choose shortcuts on Today. Use Log for a new entry and Insights to review your data.",
+    "screen": {
+      "title": "Today",
+      "what": "The start screen on your phone: your latest sensor value with its direction, the line with a timeline of what you logged, the figures and what you logged. Choose the period above the chart, from 1 hour to 48 hours or today.",
+      "read": "Start at Now at the top. Then look at the line: inside the green band means within your range. In the figures, lowest and highest are individual readings. The percentages and the average use quarter-hour values.",
+      "watch": "Glidepath receives sensor values with a delay. For alarms and decisions right now, your sensor app is in charge.",
+      "calc": "The graph includes recent LibreLinkUp readings. Summary figures count at most one additional LibreLinkUp reading per quarter hour. The figures are calculated like the dashboard (same sources and rules), but over the chosen window: the last 24 hours or today so far.",
+      "limits": "LibreLinkUp provides about 12 hours of history and is fetched periodically, so the latest value can be tens of minutes old."
+    },
+    "now": {
+      "title": "Now",
+      "what": "Your latest sensor reading and its time. Green is within your range, amber above and red below. Grey means missing or outdated data or an interrupted connection.",
+      "read": "Tap 5, 15, 30 or 60 minutes to compare two readings. In the neutral zone the tiles stay blue-grey. An orange arrow pointing straight up or down indicates a rapid change. The main card shows where your reading is relative to your target range and for how long. A ≥ means there is a gap before it. The heart shows your latest heart rate. If it is older than half an hour, its time is shown too. After three hours the number disappears. Tap it for details or to sync.",
+      "watch": "If the reading is stale or the connection fails, the arrow disappears. Check your sensor app. Below the card are your last logged insulin (long-acting excluded) and meal of the past 8 hours. If nothing is shown, nothing was logged. That does not mean nothing was used. Glidepath does not calculate active insulin here.",
+      "calc": "The main arrow compares the latest reading with one from 10 to 20 minutes earlier. Arrows tilt at 0.06 mmol/L per minute and point straight up or down at 0.11. The neutral zone runs from the lower limit plus its margin through the upper limit minus its margin, including both ends. Tap Limits to adjust it. Outside the zone, teal indicates movement towards or back in range, amber near or above a limit, red below range or rapid movement towards or past a nearby limit. This shows past changes. A dash means too few readings.",
+      "limits": "Measurement frequency depends on the source. The arrow in the Libre app may differ. Sensor glucose lags behind blood glucose."
+    },
+    "curve": {
+      "title": "Chart and timeline",
+      "what": "Where available, the line shows the average over the last five minutes. The large dot is the latest reading in the selected window. Other dots mark measured highs and lows. The green band is your target range. The dashed lines sit on your lower and upper limit unless you move them in Settings. The two thin lines at 6 and 9 mmol/L only help you read the chart. They are not limits.",
+      "read": "Move your finger or mouse across the chart to see measured glucose at the top and the reading time at the bottom. Tap Lowest, Highest or an event for details. By default you only see your glucose, target range, meals and insulin. Use Records and layers to add the rest, such as heart rate, sleep and activity. Your choice is remembered on this device. Purple marks sleep and turquoise marks activity. A dashed border indicates an estimated duration. The pink heart rate line uses the right scale in bpm. The line is an average: over 5 minutes during a training, and otherwise over three readings, because your watch then measures once every 10 minutes. Turn on the measured line to see the individual readings. Horizontal pink bars show hourly averages. Heart rate can lag because Suunto syncs hourly.",
+      "calc": "Each live update uses the current minute and the four preceding minutes, with one live reading per minute. At least three minutes with data are needed for an average. Otherwise the original value is shown. Late history points do not replace a live sample from the same minute in this chart. Gaps over 20 minutes break the line. The current value, statistics and predictions still use original data."
+    },
+    "logged": {
+      "title": "Logged",
+      "what": "Your entries and sports activities in the chart, newest first. The list follows your selected interval. For a workout that partly overlaps, you can see both the full times and how much falls inside the interval.",
+      "read": "To complete or correct something, open today's log.",
+      "calc": "The same events as on Events, without single readings. Peak = highest sensor value within the window set in Settings."
+    },
+    "basal": {
+      "title": "Long-acting insulin",
+      "what": "Your fixed daily dose from Settings. After the time, Glidepath puts it in your logbook as ‘automatic’. The prompt on Today appears only from 20:00 until midnight in the schedule’s time zone.",
+      "read": "‘Yes, taken’ confirms it. ‘Change’ opens it in the logbook (other dose or time). ‘Not taken’ removes it. If you inject earlier, tap ‘Taken now’.",
+      "limits": "No reminder or alarm: Glidepath sends no notifications. It only logs what you set and gives no dosing advice."
+    }
+  },
+  "feeling": {
+    "title": "How do you feel right now?",
+    "lead": "1 = bad, 5 = good. One tap saves it to your log.",
+    "scoreAria": "{score} out of 5",
+    "more": "With energy or a note",
+    "skip": "Not now",
+    "logged": "Feeling today: {score}/5 ({ago})",
+    "energy": "energy {energy}/5",
+    "again": "Again"
+  },
+  "basal": {
+    "title": "Long-acting insulin",
+    "today": "Today",
+    "dose": "{units} U {name}",
+    "auto": "logged automatically from your schedule",
+    "confirm": "Yes, taken",
+    "change": "Change",
+    "skip": "Not taken",
+    "planned": "planned at {time}",
+    "savedTaken": "{dose} taken",
+    "savedSkipped": "{dose} not taken",
+    "pending": "Awaiting confirmation · {units} U excluded from the total",
+    "unavailable": "The insulin schedule could not be loaded.",
+    "uncertain": "Unable to verify the save. Check the current record first.",
+    "stale": "The day, record or schedule has changed. Check the latest details.",
+    "refresh": "Refresh",
+    "invalidEdit": "Keep the date and a long-acting type with a positive amount. Use a separate entry for a different event.",
+    "activeType": "This type is used by the active schedule. Change your schedule in Settings first.",
+    "takenNow": "Taken now",
+    "status": {
+      "manual": "Already recorded in your logbook.",
+      "confirmed": "Today: {dose} taken.",
+      "skipped": "Today: not taken.",
+      "libre": "Today: the dose is already in the Libre app."
+    }
+  },
+  "range": {
+    "onlyToday": "Only today (00:00–24:00)",
+    "period": {
+      "24h": "Figures for the last 24 hours",
+      "today": "Figures for today, from 00:00"
+    }
+  }
+}

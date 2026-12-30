@@ -1,0 +1,244 @@
+{
+  "title": "Garmin",
+  "intro": "Haalt trainingen, slaap, hartslag, HRV, Body Battery en meer op via de officiële Garmin Connect Personal API. Alleen lezen, voor eigen gebruik.",
+  "step1": "Maak een API-sleutel aan bij Garmin Connect (op een computer):",
+  "keyPage": "pagina voor je API-sleutel",
+  "step2": "Kies hoe lang de sleutel geldig is. Garmin mailt je ongeveer een week voor het einde.",
+  "step3": "Plak de sleutel hieronder. Stuur hem nooit naar een chat of een assistent.",
+  "key": "API-sleutel van Garmin",
+  "valid": {
+    "label": "Geldigheid die je bij Garmin koos",
+    "unknown": "Weet ik niet",
+    "days": "{count} dagen"
+  },
+  "history": {
+    "label": "Geschiedenis ophalen",
+    "d90": "Laatste 90 dagen",
+    "y1": "Laatste jaar",
+    "all": "Alles",
+    "own": "Vanaf een datum",
+    "from": "Vanaf"
+  },
+  "keepFiles": "Originele FIT-bestanden bewaren",
+  "keepFilesHint": "Versleuteld op je eigen server. In zo'n bestand staan ook je locaties en apparaatnummers. Zonder vinkje leest GlidePath het bestand en gooit het daarna weg.",
+  "share": "Ik begrijp dat een assistent die ik toegang geef deze gegevens ook kan lezen, en dat ik zelf bepaal wie toegang heeft.",
+  "otherAccount": "Dit is een ander Garmin-account dan eerst. Ik wil toch de gegevens van dit account toevoegen.",
+  "connect": "Garmin koppelen",
+  "replace": "Sleutel vervangen",
+  "newKey": "Nieuwe sleutel",
+  "checking": "Sleutel controleren bij Garmin…",
+  "connected": "Garmin is gekoppeld. Het ophalen loopt op de achtergrond.",
+  "disconnectConfirm": "Ophalen stoppen en de sleutel van deze server verwijderen? Je geschiedenis blijft staan.",
+  "disconnected": "Garmin is ontkoppeld en de sleutel is van deze server verwijderd. Verwijder de sleutel ook bij Garmin Connect, dan werkt hij nergens meer.",
+  "keyStored": "Sleutel",
+  "fromServer": "(ingesteld op de server)",
+  "deploymentKey": "Deze sleutel staat in de serverinstellingen. Ontkoppelen kan alleen daar.",
+  "validated": "Laatst gecontroleerd",
+  "expires": "Sleutel verloopt",
+  "expiresSoon": {
+    "one": "Je sleutel verloopt over 1 dag. Maak bij Garmin een nieuwe aan en vul die hier in.",
+    "other": "Je sleutel verloopt over {count} dagen. Maak bij Garmin een nieuwe aan en vul die hier in."
+  },
+  "unavailable": "De beveiligde opslag voor de sleutel is niet beschikbaar op deze server. Garmin kan daarom nog niet worden gekoppeld.",
+  "removedPeriods": "Periodes die je eerder definitief hebt verwijderd, worden niet opnieuw opgehaald.",
+  "progress": {
+    "one": "Bezig met je geschiedenis vanaf {from}. Nog 1 soort gegevens te gaan. Dit gaat vanzelf verder.",
+    "other": "Bezig met je geschiedenis vanaf {from}. Nog {count} soorten gegevens te gaan. Dit gaat vanzelf verder."
+  },
+  "perKind": "Per soort gegevens",
+  "perKindHint": "Leeg betekent dat Garmin niets stuurde. Dat is niet hetzelfde als nul.",
+  "filesWaiting": {
+    "one": "Nog 1 trainingsbestand te lezen.",
+    "other": "Nog {count} trainingsbestanden te lezen."
+  },
+  "col": {
+    "kind": "Soort",
+    "status": "Status",
+    "history": "Geschiedenis",
+    "newest": "Nieuwste waarde",
+    "date": "Datum"
+  },
+  "state": {
+    "waiting": "wacht",
+    "ok": "in orde",
+    "empty": "niets ontvangen",
+    "partial": "deels",
+    "failed": "mislukt",
+    "unsupported": "niet beschikbaar",
+    "forbidden": "geen toestemming",
+    "not_tested": "nog niet getest",
+    "not_offered": "niet aangeboden",
+    "excluded": "bewust weggelaten"
+  },
+  "removeTitle": "Garmin-gegevens verwijderen",
+  "removeText": "Verwijdert alles wat via Garmin binnenkwam, ook bewaarde bestanden. Suunto, je logboek en je glucose blijven staan. Dit kun je niet ongedaan maken.",
+  "removeWord": "Typ Garmin om te bevestigen",
+  "removeDo": "Definitief verwijderen",
+  "removed": "De Garmin-gegevens zijn verwijderd.",
+  "error": {
+    "key": "Garmin accepteert deze sleutel niet. Controleer of hij klopt en nog geldig is, of maak een nieuwe aan.",
+    "limited": "Garmin vraagt om te wachten. GlidePath probeert het later vanzelf opnieuw.",
+    "forbidden": "Garmin geeft geen toestemming voor deze gegevens.",
+    "unsupported": "Garmin biedt dit niet aan voor dit account of horloge.",
+    "server": "Garmin heeft een storing. GlidePath probeert het later opnieuw.",
+    "offline": "Garmin is niet bereikbaar. GlidePath probeert het later opnieuw.",
+    "schema": "Garmin stuurde een onbekend antwoord. Het is niet opgeslagen.",
+    "storage": "De opslag op de server gaf een fout. Controleer de schijfruimte en de sleutelopslag.",
+    "account": "Deze sleutel hoort bij een ander Garmin-account dan eerst.",
+    "input": "Controleer de ingevulde velden.",
+    "busy": "Er loopt al een actie. Probeer het zo opnieuw.",
+    "off": "Garmin staat uit op deze server.",
+    "other": "Dit lukte niet. Probeer het later opnieuw."
+  },
+  "dataset": {
+    "daily": "Dagtotalen",
+    "activities": "Trainingen",
+    "files": "Trainingsbestanden",
+    "sleep": "Slaap",
+    "heart_rate": "Hartslag overdag",
+    "hrv": "HRV",
+    "body_battery": "Body Battery",
+    "vo2max": "VO2max",
+    "zones": "Hartslagzones",
+    "weight": "Gewicht",
+    "fitness_age": "Fitnessleeftijd",
+    "spo2": "Zuurstof",
+    "food": "Voeding en drinken",
+    "weight_goal": "Streefgewicht"
+  },
+  "evidence": {
+    "documented": "beschreven door Garmin, getest met verzonnen gegevens",
+    "call_only": "alleen de aanvraag is beschreven",
+    "not_offered": "zit niet in de officiële API",
+    "excluded": "bewust niet opgevraagd"
+  },
+  "matrix": {
+    "title": "Wat Garmin wel en niet levert",
+    "intro": "Per soort hoe zeker de koppeling is en wat jouw account tot nu toe liet zien.",
+    "proof": "Onderbouwing",
+    "seen": "Bij jou"
+  },
+  "main": {
+    "title": "Hoofdhorloge",
+    "intro": "Draag je twee horloges, dan telt per dag en per nacht één horloge. Zo telt niets dubbel. Je kiest hier welk horloge voorgaat.",
+    "watch": "Horloge",
+    "from": "Vanaf",
+    "always": "Voor mijn hele geschiedenis",
+    "start": "vanaf het begin",
+    "since": "vanaf {date}",
+    "saved": "Je keuze is opgeslagen en de dagen zijn opnieuw ingedeeld.",
+    "undo": "Laatste keuze ongedaan maken",
+    "coverage": "Van het andere horloge genomen, omdat je hoofdhorloge die dag duidelijk minder zag: {list}."
+  },
+  "domain": {
+    "day": "dag",
+    "sleep": "slaap"
+  },
+  "pair": {
+    "title": "Opgenomen met twee horloges",
+    "minutes": "{n} min",
+    "counts": "telt mee",
+    "kept": "bewaard, telt niet mee",
+    "same": "{share}% van de tijd valt samen met {brand}, dus dit telt als één training.",
+    "unsure": "{share}% van de tijd valt samen met {brand}. Dat is te weinig om er vanzelf één training van te maken.",
+    "byYou": "Door jou beslist. {share}% van de tijd valt samen met {brand}.",
+    "split": "Dit zijn twee trainingen",
+    "join": "Dit is dezelfde training",
+    "auto": "Weer automatisch",
+    "saved": "Opgeslagen. Beide opnames blijven bewaard."
+  },
+  "own": {
+    "title": "Alleen van {brand}",
+    "note": "Eigen waarden van {brand}, geschat door het horloge. Ze worden nooit gemiddeld of vergeleken met een ander merk."
+  },
+  "group": {
+    "recovery": "Body Battery, stress en ademhaling",
+    "night": "Nacht en HRV",
+    "fitness": "Conditie en beweging",
+    "logged": "Ingevuld in Garmin Connect"
+  },
+  "metric": {
+    "body_battery_max": "Body Battery hoogste",
+    "body_battery_min": "Body Battery laagste",
+    "body_battery_charged": "Opgeladen",
+    "body_battery_drained": "Verbruikt",
+    "stress_avg": "Stress gemiddeld",
+    "stress_max": "Stress hoogste",
+    "respiration_avg": "Ademhaling",
+    "spo2_min": "Zuurstof laagste",
+    "sleep_score": "Slaapscore",
+    "hrv_night_avg": "HRV nacht",
+    "hrv_week_avg": "HRV 7 dagen",
+    "hrv_baseline_low": "HRV ondergrens",
+    "hrv_baseline_high": "HRV bovengrens",
+    "hrv_status": "HRV-status",
+    "sleep_stress": "Stress in slaap",
+    "sleep_respiration": "Ademhaling in slaap",
+    "resting_hr": "Rusthartslag",
+    "vo2max_running": "VO2max lopen",
+    "vo2max_cycling": "VO2max fietsen",
+    "fitness_age": "Fitnessleeftijd",
+    "intensity_moderate_min": "Matig actief",
+    "intensity_vigorous_min": "Zwaar actief",
+    "floors_up": "Trappen",
+    "active_kcal": "Actieve energie",
+    "hydration_ml": "Drinken",
+    "food_kcal": "Energie uit voeding",
+    "food_carbs_g": "Koolhydraten",
+    "food_protein_g": "Eiwit",
+    "food_fat_g": "Vet",
+    "weight_goal_kg": "Streefgewicht"
+  },
+  "status": {
+    "BALANCED": "in balans",
+    "UNBALANCED": "uit balans",
+    "LOW": "laag",
+    "POOR": "zwak",
+    "NO_STATUS": "nog geen status"
+  },
+  "zones": {
+    "title": "Hartslagzones uit Garmin",
+    "note": "Ondergrenzen zoals ze op {date} in Garmin stonden. Je zones in GlidePath veranderen hier niet door.",
+    "link": "Neem ze zelf over in je coachprofiel als je dat wilt."
+  },
+  "filter": {
+    "label": "Horloge",
+    "all": "Alle horloges"
+  },
+  "mixed": {
+    "one": "1 nacht van het andere horloge telt niet mee in HRV, hartslag en slaapkwaliteit, omdat elk merk anders meet.",
+    "other": "{count} nachten van het andere horloge tellen niet mee in HRV, hartslag en slaapkwaliteit, omdat elk merk anders meet."
+  },
+  "help": {
+    "garmin": {
+      "title": "Garmin koppelen",
+      "what": "GlidePath haalt je Garmin-gegevens ieder uur op met een sleutel die je zelf aanmaakt. De sleutel wordt versleuteld bewaard en is daarna nergens meer te zien.",
+      "read": "Kies hoe ver terug je wilt. De recente dagen komen eerst, daarna de geschiedenis in kleine stappen.",
+      "watch": "Verwijder de sleutel ook bij Garmin Connect als je stopt. Vul hem nooit in bij een chat of assistent.",
+      "calc": "Officiële Garmin Connect Personal API, alleen leesaanvragen. Elke ronde haalt de laatste 2 dagen opnieuw op en eens per dag de laatste 7. Een lege of mislukte ronde wist niets.",
+      "limits": "Alleen voor persoonlijk, niet-commercieel gebruik. Garmin publiceert geen vaste limieten en kan de dienst wijzigen. Trainingsgereedheid, hersteltijd en trainingsstatus zitten niet in deze API.",
+      "source": "docs/garmin.md."
+    },
+    "main": {
+      "title": "Hoofdhorloge",
+      "what": "Het horloge dat voorgaat als twee horloges dezelfde dag of nacht hebben gemeten.",
+      "read": "Zag je hoofdhorloge minder dan de helft van wat het andere zag, dan telt die dag of nacht het andere horloge.",
+      "watch": "Je kunt dit altijd terugdraaien. Er wordt niets weggegooid.",
+      "calc": "Dag: aantal uren met hartslag. Nacht: duur van de slaap. Dagtotalen van twee horloges worden nooit opgeteld.",
+      "source": "docs/wearables.md."
+    },
+    "pair": {
+      "title": "Dezelfde training op twee horloges",
+      "what": "Twee opnames van verschillende merken die elkaar grotendeels overlappen, tellen als één training.",
+      "read": "Klopt het niet, kies dan zelf. Beide opnames blijven bewaard.",
+      "calc": "Eén training als minstens de helft van de kortste opname samenvalt. Trainingen die op elkaar volgen, blijven twee trainingen.",
+      "source": "docs/wearables.md."
+    },
+    "own": {
+      "title": "Eigen waarden van je horloge",
+      "what": "Wat een merk op zijn eigen manier berekent, zoals Body Battery, stress en HRV-status.",
+      "watch": "Een schatting van het horloge, geen medische meting. Body Battery is iets anders dan de dagelijkse bronnen van Suunto. Drinken zegt niets over uitdroging.",
+      "source": "docs/garmin.md."
+    }
+  }
+}

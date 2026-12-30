@@ -1,0 +1,254 @@
+{
+  "kicker": "Lichaam",
+  "title": "Gewicht, lichaamssamenstelling en bloeddruk",
+  "lead": "Je wegingen met alles wat je weegschaal of een lichaamsanalyse meet, plus je bloeddruk. Afgeleide waarden zoals BMI rekent Glidepath zelf uit.",
+  "period": {
+    "label": "Periode",
+    "d90": "90 dagen",
+    "d365": "1 jaar"
+  },
+  "addMeasurement": "+ Meting",
+  "addBloodPressure": "+ Bloeddruk",
+  "correct": "Corrigeren",
+  "decimal": ",",
+  "invalid": "Geen geldig getal bij: {fields}. Gebruik alleen cijfers, eventueel met een komma.",
+  "unit": {
+    "kg": "kg",
+    "%": "%",
+    "kcal": "kcal",
+    "years": "jaar",
+    "bpm": "bpm",
+    "cm": "cm",
+    "deg": "°",
+    "kgm2": "kg/m²",
+    "lminm2": "L/min/m²",
+    "index": ""
+  },
+  "metric": {
+    "weightKg": "Gewicht",
+    "bmi": "BMI",
+    "fatPct": "Lichaamsvet",
+    "fatMassKg": "Vetmassa",
+    "fatFreeMassKg": "Vetvrije massa",
+    "muscleMassKg": "Spiermassa",
+    "muscleRatePct": "Spieraandeel",
+    "skeletalMuscleKg": "Skeletspiermassa",
+    "skeletalMusclePct": "Skeletspier",
+    "boneMassKg": "Botmassa",
+    "proteinPct": "Eiwit",
+    "proteinKg": "Eiwitmassa",
+    "waterPct": "Lichaamswater",
+    "waterKg": "Lichaamsvocht",
+    "ecwKg": "Extracellulair vocht (ECW)",
+    "icwKg": "Intracellulair vocht (ICW)",
+    "ecwPct": "ECW/TBW",
+    "subcutaneousFatPct": "Onderhuids vet",
+    "visceralFat": "Visceraal vet",
+    "metabolicAge": "Metabole leeftijd",
+    "bmrKcal": "Ruststofwisseling (BMR)",
+    "phaseAngle": "Fasehoek",
+    "ffmi": "Vetvrije-massa-index",
+    "smi": "Spiermassa-index armen+benen",
+    "waistCm": "Tailleomtrek",
+    "waistToHeight": "Taille/lengte",
+    "hipCm": "Heupomtrek",
+    "waistToHip": "Taille/heup",
+    "heartRateBpm": "Hartslag (weegschaal)",
+    "cardiacIndex": "Cardiale index",
+    "muscleArmRKg": "Spier arm rechts",
+    "muscleArmLKg": "Spier arm links",
+    "muscleLegRKg": "Spier been rechts",
+    "muscleLegLKg": "Spier been links",
+    "muscleTrunkKg": "Spier romp",
+    "fatArmRKg": "Vet arm rechts",
+    "fatArmLKg": "Vet arm links",
+    "fatLegRKg": "Vet been rechts",
+    "fatLegLKg": "Vet been links",
+    "fatTrunkKg": "Vet romp"
+  },
+  "status": {
+    "low": "Laag",
+    "ok": "Gezond",
+    "high": "Verhoogd",
+    "veryHigh": "Hoog",
+    "age": {
+      "ok": "Niet ouder",
+      "high": "Ouder dan je leeftijd",
+      "low": "Jonger",
+      "veryHigh": "Ouder dan je leeftijd"
+    },
+    "bp": {
+      "ok": "Niet verhoogd",
+      "high": "Verhoogd",
+      "veryHigh": "Hypertensiebereik",
+      "low": "Laag"
+    }
+  },
+  "profile": {
+    "title": "Profiel",
+    "edit": "Wijzigen",
+    "age": "Leeftijd",
+    "ageValue": "{age} jaar",
+    "height": "Lengte (cm)",
+    "sex": "Geslacht",
+    "sexValue": {
+      "male": "man",
+      "female": "vrouw"
+    },
+    "target": "Doelgewicht (kg)",
+    "healthy": "Gezond gewicht bij je lengte",
+    "birthDate": "Geboortedatum",
+    "missing": "Vul je lengte, geboortedatum en geslacht in: dan rekent Glidepath je BMI uit en kiest het de juiste referentiewaarden.",
+    "why": "Lengte is nodig voor BMI en indexen, leeftijd en geslacht voor de referentie van lichaamsvet. Alles blijft op je eigen server."
+  },
+  "goal": {
+    "toLose": "Nog {kg} kg tot je doel.",
+    "toGain": "Nog {kg} kg erbij tot je doel.",
+    "reached": "Doel bereikt.",
+    "since": "Sinds de eerste weging in deze periode: {kg} kg.",
+    "aria": "{pct}% van de weg naar je doel"
+  },
+  "latest": {
+    "title": "Laatste meting",
+    "empty": "Nog geen weging in deze periode. Begin met ‘+ Meting’.",
+    "when": "{when}",
+    "whenDevice": "{when} · {device}",
+    "compared": "Verschillen ten opzichte van {date}, met hetzelfde apparaat.",
+    "derived": "berekend",
+    "showTrend": "Toon verloop",
+    "note": "Tik op een tegel voor het verloop. Statussen zijn indicatieve referenties voor volwassenen, geen diagnose. Groen pijltje: de goede kant op."
+  },
+  "trend": {
+    "title": "Verloop",
+    "metric": "Waarde",
+    "device": "Apparaat",
+    "allDevices": "Alle apparaten",
+    "dayMonth": "{d}-{m}",
+    "target": "doel",
+    "aria": "Verloop van {metric}",
+    "few": "Nog te weinig metingen voor een lijn (minimaal twee).",
+    "note": "Lichaamssamenstelling vergelijk je alleen binnen één apparaat: een weegschaal thuis en een analyse in een sportcentrum meten anders. Weeg bij voorkeur op hetzelfde moment van de dag, nuchter."
+  },
+  "segments": {
+    "title": "Per lichaamsdeel",
+    "right": "Rechts",
+    "left": "Links",
+    "diff": "Verschil",
+    "muscle": {
+      "arm": "Spier armen",
+      "leg": "Spier benen",
+      "trunk": "Spier romp"
+    },
+    "fat": {
+      "arm": "Vet armen",
+      "leg": "Vet benen",
+      "trunk": "Vet romp"
+    }
+  },
+  "bp": {
+    "title": "Bloeddruk",
+    "empty": "Nog geen bloeddruk in deze periode. Meet je thuis, voeg hem toe met ‘+ Bloeddruk’.",
+    "last": "Laatste",
+    "average": "Gemiddeld",
+    "count": {
+      "one": "over {count} meting",
+      "other": "over {count} metingen"
+    },
+    "pulse": "Hartslag",
+    "pulseSub": "gemiddeld bij het meten",
+    "aria": "Bovendruk per meting",
+    "list": "Alle metingen",
+    "systolic": "Bovendruk (mmHg)",
+    "diastolic": "Onderdruk (mmHg)",
+    "newTitle": "Bloeddruk toevoegen",
+    "editTitle": "Bloeddruk corrigeren",
+    "textPlaceholder": "Bijv. ochtend, linkerarm, na 5 min rust",
+    "note": "Eén meting zegt weinig. Meet een week lang ’s ochtends en ’s avonds twee keer na vijf minuten rust; het gemiddelde telt. Grenzen volgens de ESC-richtlijn 2024. Bespreek waarden met je arts."
+  },
+  "history": {
+    "title": "Alle wegingen",
+    "when": "Moment",
+    "device": "Apparaat",
+    "note": "Je eerdere versies blijven bewaard. Je kunt deze registratie ook later terugzetten via Logboek → Meer opties → Toon verwijderde regels."
+  },
+  "group": {
+    "fat": "Vet",
+    "muscle": "Spieren, bot en eiwit",
+    "water": "Vocht",
+    "metabolism": "Stofwisseling",
+    "size": "Omtrek",
+    "heart": "Hart (weegschaal)",
+    "segments": "Per lichaamsdeel (professionele analyse)"
+  },
+  "form": {
+    "newTitle": "Meting toevoegen",
+    "editTitle": "Meting corrigeren",
+    "lead": "Alleen gewicht is verplicht. Vul in wat je weegschaal of rapport laat zien; BMI, vetmassa en indexen rekent Glidepath zelf uit.",
+    "date": "Datum",
+    "time": "Tijd",
+    "device": "Apparaat",
+    "devicePlaceholder": "Bijv. Weegschaal thuis",
+    "text": "Notitie",
+    "textPlaceholder": "Bijv. nuchter, na het sporten"
+  },
+  "paste": {
+    "title": "Plak tekst uit je weegschaal-app",
+    "how": "Op iPhone: open de screenshot, houd je vinger op de tekst, kies ‘Selecteer alles’ en ‘Kopieer’, en plak hier. Glidepath zoekt de waarden op je telefoon; er gaat niets naar buiten. Controleer daarna de velden.",
+    "placeholder": "Gewicht 82,4 kg  Lichaamsvet 21,5 %  Spiermassa 61,0 kg …",
+    "fill": "Vul de velden in",
+    "found": {
+      "one": "{count} waarde herkend. Controleer de velden en sla op.",
+      "other": "{count} waarden herkend. Controleer de velden en sla op."
+    },
+    "none": "Geen waarden herkend. Typ ze zelf in, of stuur de screenshot naar je assistent: die kan de meting als voorstel klaarzetten."
+  },
+  "help": {
+    "intro": "Je wegingen met lichaamssamenstelling en je bloeddruk op één plek. Bovenaan je profiel en de laatste meting met status per waarde, daaronder het verloop, per lichaamsdeel, bloeddruk en alle wegingen.",
+    "profile": {
+      "title": "Profiel",
+      "what": "Je lengte, geboortedatum, geslacht en doelgewicht.",
+      "read": "Gezond gewicht is het gewicht bij een BMI van 18,5 tot 25 voor jouw lengte.",
+      "watch": "BMI zegt niets over spieren: met veel spiermassa valt hij hoger uit. Kijk daarom ook naar vet% en taille.",
+      "calc": "Leeftijd volgt uit de geboortedatum op de dag van de meting. Gezond gewicht = 18,5 × L² tot 24,9 × L² (L in m).",
+      "source": "WHO BMI-klassen voor volwassenen."
+    },
+    "latest": {
+      "title": "Laatste meting",
+      "what": "Alle waarden van je laatste weging, gemeten en berekend.",
+      "read": "‘berekend’ betekent dat Glidepath de waarde uitrekende uit andere waarden. De gekleurde streep en het label geven een indicatieve status; het getal eronder is het verschil met de vorige meting van hetzelfde apparaat.",
+      "watch": "Vocht, eten en sporten verschuiven vet% en spiermassa per dag. Kijk naar de trend over weken, niet naar één meting.",
+      "calc": "BMI = gewicht/L². Vetmassa = gewicht × vet%. Vetvrije massa = gewicht − vetmassa. Spieraandeel = spiermassa/gewicht. FFMI = vetvrije massa/L². Spiermassa-index = spier armen+benen/L². ECW/TBW = ECW/(ECW+ICW). Gemeten waarden gaan altijd voor.",
+      "limits": "Statussen alleen waar een bekende referentie voor volwassenen bestaat: BMI (WHO), vet% naar leeftijd en geslacht (Gallagher 2000), visceraal vet (Tanita-schaal: 1–12 gezond), taille/lengte (onder 0,5 gezond). Andere merken gebruiken soms een eigen schaal voor visceraal vet.",
+      "source": "Bio-impedantie (BIA) schat lichaamssamenstelling via weerstand; dat hangt af van apparaat, vochtbalans en tijdstip."
+    },
+    "trend": {
+      "title": "Verloop",
+      "what": "Eén waarde door de tijd, één punt per meting.",
+      "read": "Kies de waarde en eventueel het apparaat. Bij gewicht staat je doel als stippellijn.",
+      "watch": "Gewicht vergelijk je over apparaten heen, samenstelling alleen binnen één apparaat."
+    },
+    "segments": {
+      "title": "Per lichaamsdeel",
+      "what": "Spier- en vetmassa per arm, been en romp, uit een professionele analyse (bijv. Tanita MC-780).",
+      "read": "Het verschil laat zien hoeveel links en rechts uit elkaar liggen.",
+      "calc": "Verschil = |rechts − links| / grootste van de twee."
+    },
+    "bp": {
+      "title": "Bloeddruk",
+      "what": "Je bloeddrukmetingen: laatste, gemiddelde en verloop van de bovendruk.",
+      "read": "Onder 120/70 niet verhoogd, tot 139/89 verhoogd, vanaf 140/90 het hypertensiebereik.",
+      "watch": "Bij diabetes telt bloeddruk extra mee voor hart, nieren en ogen. Bespreek je gemiddelde met je arts.",
+      "source": "ESC-richtlijn 2024 voor verhoogde bloeddruk en hypertensie."
+    },
+    "history": {
+      "title": "Alle wegingen",
+      "what": "Al je wegingen in de gekozen periode, nieuwste eerst, met de belangrijkste waarden."
+    },
+    "paste": {
+      "title": "Plakken uit je weegschaal-app",
+      "what": "Snelste manier om twintig waarden over te nemen: kopieer de tekst uit een screenshot en plak hem.",
+      "read": "Glidepath herkent Nederlandse en Engelse namen van de meeste weegschaal-apps en het Tanita-rapport. Wat niet herkend wordt, vul je zelf in.",
+      "watch": "Controleer de velden voor je opslaat. Alternatief: stuur de screenshot naar je assistent (via de Glidepath-koppeling); die zet de meting klaar als voorstel dat jij bevestigt."
+    }
+  }
+}

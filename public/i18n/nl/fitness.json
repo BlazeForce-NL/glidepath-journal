@@ -1,0 +1,233 @@
+{
+  "weekOf": "Week {from} tot en met {to}, gemiddeld",
+  "soFar": "tot nu toe",
+  "perDay": "gemiddeld per dag",
+  "thisDay": "deze dag",
+  "week": "Gemiddelde van 7 dagen",
+  "mean": "gemiddeld {v}",
+  "bpm": "slagen/min",
+  "hoursMin": "{h} u {m} min",
+  "tooFew": "Nog te weinig gegevens in deze periode.",
+  "tooFewShort": "te weinig gegevens",
+  "noWatch": "Geen horlogegegevens in deze periode.",
+  "widened": "Eén dag zegt hier weinig. Je ziet daarom de laatste 14 dagen.",
+  "building": "Je conditieniveau is nog in opbouw. Glidepath telt vanaf nul en heeft nu {days} dagen. Een stijging komt dus deels door de opbouw zelf. Na ongeveer vier maanden is dat effect klein.",
+  "level": {
+    "title": "Conditieniveau en trainingsvermoeidheid",
+    "short": "Conditie"
+  },
+  "fatigue": {
+    "title": "Trainingsvermoeidheid",
+    "short": "Vermoeidheid",
+    "load": "Belasting per dag",
+    "lead": "Vermoeidheid {fatigue} naast conditie {fitness}. Ligt vermoeidheid hoger, dan trainde je de laatste week meer dan je gewend bent."
+  },
+  "form": {
+    "title": "Vorm",
+    "short": "Vorm",
+    "far": "veel zwaarder",
+    "lead": "{pct}% van je conditie: {word}.",
+    "is": {
+      "far": "veel zwaarder dan gewend",
+      "above": "zwaarder dan gewend",
+      "even": "in balans",
+      "fresh": "uitgerust",
+      "rest": "veel minder dan gewend"
+    }
+  },
+  "change": {
+    "title": "Verandering in conditie",
+    "short": "Verandering",
+    "sub": "ten opzichte van een week eerder"
+  },
+  "vo2max": {
+    "title": "VO2max",
+    "short": "VO2max",
+    "none": "Geen schatting in deze periode."
+  },
+  "status": {
+    "title": "Herstelstatus",
+    "short": "Herstelstatus",
+    "own": "Eigen schatting van Glidepath, niet het getal uit de Suunto-app. Suunto geeft dat getal en de weging niet door. 75% is zoals je gewend bent.",
+    "is": {
+      "high": "Goed hersteld",
+      "middle": "Deels hersteld",
+      "low": "Weinig hersteld"
+    },
+    "part": {
+      "hrv": "HRV",
+      "sleep": "Slaap",
+      "form": "Trainingsbalans"
+    },
+    "hrv": "{avg} ms, normaal voor jou {low} tot {high}",
+    "sleep": "gemiddeld {avg} per nacht",
+    "form": "{pct}%, {word}"
+  },
+  "trend": {
+    "title": "Herstelstatus in de tijd"
+  },
+  "sleep": {
+    "title": "Slaap",
+    "short": "Slaap",
+    "lead": "Gemiddeld {avg} over {n} nachten.",
+    "guide": "7 uur"
+  },
+  "hrv": {
+    "title": "HRV",
+    "lead": "Je weekgemiddelde is {avg} ms. Normaal voor jou is {low} tot {high} ms.",
+    "band": "Normaal voor jou",
+    "night": "Per nacht"
+  },
+  "feeling": {
+    "title": "Gevoel",
+    "training": "Na je training",
+    "day": "In je dagboek",
+    "none": "Nog geen gevoel vastgelegd in deze periode. Je kunt het kiezen op je horloge na een training, of loggen in Glidepath.",
+    "missing": "Nog zonder gevoel op je horloge, terugblikken kan bij Coach:"
+  },
+  "heart": {
+    "title": "Hartslag",
+    "short": "Hartslag",
+    "sub": "laagste {low}, hoogste {high}",
+    "range": "Laagste tot hoogste",
+    "mean": "Gemiddeld"
+  },
+  "steps": {
+    "title": "Stappen",
+    "short": "Stappen"
+  },
+  "burned": {
+    "short": "Verbrand",
+    "sub": "waarvan {n} door beweging",
+    "active": "alleen beweging: {n}"
+  },
+  "eaten": {
+    "short": "Gegeten",
+    "sub": "gelogd op {n} van {total} dagen",
+    "meals": {
+      "one": "{count} maaltijd gelogd",
+      "other": "{count} maaltijden gelogd"
+    },
+    "none": "geen maaltijden met kcal gelogd"
+  },
+  "energy": {
+    "title": "Calorieën: verbrand en gegeten",
+    "rest": "In rust",
+    "active": "Door beweging",
+    "eaten": "Gegeten, gelogd",
+    "partial": "Op {n} van {total} dagen miste bij een maaltijd de energiewaarde (open stip, ≥).",
+    "note": "Gegeten is alleen wat je hebt gelogd. Zie het verschil met verbrand dus niet als tekort of overschot.",
+    "rest_scale": "Verbruik in rust: {kcal} kcal per dag, van je weegschaal.",
+    "rest_formula": "Verbruik in rust: {kcal} kcal per dag, berekend uit je profiel en gewicht.",
+    "noRest": "Verbruik in rust is onbekend, daarom ontbreekt het totaal.",
+    "addBody": "Vul je profiel en gewicht aan"
+  },
+  "help": {
+    "level": {
+      "title": "Conditieniveau en trainingsvermoeidheid",
+      "what": "Conditie is je gemiddelde trainingsbelasting over ongeveer zes weken. Vermoeidheid is hetzelfde over ongeveer een week.",
+      "read": "Stijgt conditie, dan train je meer dan de weken ervoor. Vermoeidheid beweegt sneller mee.",
+      "watch": "De getallen zijn niet gelijk aan die in de Suunto-app. Suunto rekent met TSS, Glidepath met minuten per hartslagzone. Vergelijk dus de lijn, niet het getal.",
+      "calc": "Belasting per dag = minuten per hartslagzone maal 1 tot 5. Conditie en vermoeidheid zijn exponentiële gemiddelden met 42 en 7 dagen, beginnend bij nul. Een dag zonder gegevens telt niet mee en laat het gemiddelde staan. Na meer dan zeven zulke dagen op rij begint de opbouw opnieuw.",
+      "limits": "Alleen trainingen met hartslagzones tellen. Krachttraining weegt licht, omdat de hartslag daar weinig over zegt.",
+      "source": "Zelfde berekening als bij Coach (docs/athlete.md)."
+    },
+    "fatigue": {
+      "title": "Trainingsvermoeidheid",
+      "what": "Je gemiddelde trainingsbelasting van ongeveer de laatste week, met de belasting per dag als staven.",
+      "read": "Na een zware dag stijgt de lijn. Met rust daalt hij binnen enkele dagen.",
+      "calc": "Exponentieel gemiddelde met 7 dagen over de belasting per dag (minuten per hartslagzone maal 1 tot 5).",
+      "limits": "Gaat alleen over training. Werk, ziekte en slecht slapen zitten er niet in."
+    },
+    "form": {
+      "title": "Vorm",
+      "what": "Conditie min vermoeidheid, als deel van je conditie. Het laat zien of je de laatste week meer of minder deed dan je gewend bent.",
+      "read": "Onder nul trainde je meer dan gewend, erboven minder. Rond nul is het in balans. Het is normaal dat vorm daalt in een opbouwweek.",
+      "watch": "De woorden bij de percentages zijn een indicatie. Alleen de grens bij -30% is gangbaar.",
+      "calc": "Vorm van vandaag = conditie min vermoeidheid aan het eind van gisteren, gedeeld door die conditie. Grenzen: -30, -10, 5 en 20%.",
+      "limits": "Zegt niets over hoe je je voelt. Geen trainingsadvies."
+    },
+    "change": {
+      "title": "Verandering in conditie",
+      "what": "Hoeveel je conditieniveau verschilt van een week eerder.",
+      "read": "Boven nul groeide je conditie, onder nul zakte die.",
+      "watch": "In de eerste maanden stijgt de lijn ook doordat de berekening bij nul begint.",
+      "calc": "Conditieniveau van de dag min dat van zeven dagen eerder."
+    },
+    "vo2max": {
+      "title": "VO2max",
+      "what": "De schatting van je maximale zuurstofopname, per training waarin je horloge er een gaf.",
+      "read": "Kijk naar de richting over maanden. Een verschil van één punt zegt weinig.",
+      "calc": "Ongewijzigd van het horloge, van één merk tegelijk. Bij meer trainingen op een dag telt de laatste.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "status": {
+      "title": "Herstelstatus",
+      "what": "Een schatting van hoe hersteld je bent, uit drie dingen: je HRV, je slaap en je trainingsbalans van de laatste week.",
+      "read": "75% is zoals je gewend bent. Kijk vooral welk van de drie onderdelen laag staat.",
+      "watch": "Dit is niet het getal uit de Suunto-app. Suunto gebruikt dezelfde drie onderdelen, maar geeft het getal en de weging niet door. Verschillen van tientallen procenten kunnen. Dagelijkse bronnen is weer iets anders: je energie van dit moment.",
+      "calc": "Elk onderdeel loopt van 0 tot 100, met 75 als normaal. HRV: weekgemiddelde tegenover je 60 nachten daarvoor, 50 punten per standaarddeviatie. Slaap: weekgemiddelde, 75 bij 7 uur en 25 punten per uur. Trainingsbalans: 75 bij een vorm van 0%, 0 bij -45%. De status is het gewone gemiddelde en vraagt minstens twee onderdelen. Per week zijn vier nachten nodig, voor je normaal veertien.",
+      "limits": "De schaal en de weging zijn een keuze van Glidepath en niet getoetst. Geen medische meting en geen trainingsadvies."
+    },
+    "trend": {
+      "title": "Herstelstatus in de tijd",
+      "what": "De herstelstatus van elke dag in de periode.",
+      "read": "De lijn beweegt langzaam, omdat elk punt over een week gaat.",
+      "limits": "Eigen schatting van Glidepath, niet het getal uit de Suunto-app."
+    },
+    "sleep": {
+      "title": "Slaap",
+      "what": "Je slaap per nacht, met het gemiddelde van de laatste zeven nachten als lijn.",
+      "read": "De stippellijn is 7 uur, de ondergrens die voor volwassenen meestal wordt aangeraden.",
+      "calc": "Per datum van wakker worden. Een nacht in delen telt samen, dutjes niet. Het weekgemiddelde vraagt minstens vier nachten.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "hrv": {
+      "title": "HRV",
+      "what": "De variatie tussen je hartslagen tijdens je slaap. Stippen zijn losse nachten, de lijn is je weekgemiddelde.",
+      "read": "De band is wat voor jou normaal is. Ligt de lijn eronder, dan kan je lichaam meer belast zijn dan gewoonlijk, bijvoorbeeld door training, weinig slaap, alcohol of ziekte.",
+      "watch": "HRV verschilt sterk tussen mensen. Vergelijk alleen met jezelf.",
+      "calc": "Band = gemiddelde van de 60 nachten vóór de laatste week, plus en min 0,75 standaarddeviatie, vanaf veertien nachten en van één horlogemerk.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "feeling": {
+      "title": "Gevoel",
+      "what": "Hoe je je voelde: na een training op je horloge, en in je dagboek in Glidepath.",
+      "read": "Beide lopen van 1 (slecht) tot 5 (heel goed). Leg ze naast je slaap en vermoeidheid.",
+      "calc": "Gemiddelde per dag als je meer dan één keer iets koos. Een dag zonder keuze blijft leeg."
+    },
+    "heart": {
+      "title": "Hartslag",
+      "what": "Je hartslag over de dag: de balk loopt van de laagste naar de hoogste waarde, de lijn is het gemiddelde.",
+      "read": "Een lager gemiddelde of een lagere bodem dan normaal past vaak bij rust. Een training trekt de top omhoog.",
+      "calc": "Dagwaarden zoals het horloge ze levert, bij één dag per uur. Bij een lange periode het gemiddelde van de laagste, gemiddelde en hoogste waarden per week.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "steps": {
+      "title": "Stappen",
+      "what": "Je stappen per dag, met het gemiddelde als stippellijn.",
+      "calc": "Gemiddelde over afgeronde dagen met gegevens. Bij één dag zie je de stappen per uur.",
+      "limits": "Schatting van je horloge, geen medische meting."
+    },
+    "burned": {
+      "title": "Verbrande calorieën",
+      "what": "Wat je lichaam per dag gebruikt: in rust plus door beweging.",
+      "calc": "Suunto levert alleen de energie door beweging. Het verbruik in rust komt van je laatste weging met BMR, of anders uit de formule van Mifflin-St Jeor met je gewicht, lengte, leeftijd en geslacht. Bij Garmin zit rust al in het dagtotaal.",
+      "limits": "Schatting. Horloges zitten er bij energie al snel een flink stuk naast."
+    },
+    "eaten": {
+      "title": "Gegeten calorieën",
+      "what": "De energie van de maaltijden die je in Glidepath hebt gelogd, gemiddeld over dagen met een gelogde maaltijd.",
+      "watch": "Niet gelogd is onbekend, niet nul. Een ≥ betekent dat een product geen energiewaarde heeft.",
+      "calc": "Som per dag uit etiketten en NEVO."
+    },
+    "energy": {
+      "title": "Verbrand en gegeten",
+      "what": "Per dag de verbrande calorieën als staaf en de gelogde maaltijden als stip.",
+      "read": "Vergelijk alleen dagen waarop je alles hebt gelogd. Een open stip betekent dat het minstens zoveel was.",
+      "calc": "Zie de uitleg bij Verbrand en Gegeten. Vandaag telt rust mee tot nu.",
+      "limits": "Beide kanten zijn schattingen. Geen voedings- of insulineadvies.",
+      "source": "Horloge, weegschaal of profiel, en je maaltijden (RIVM NEVO en etiketten)."
+    }
+  }
+}

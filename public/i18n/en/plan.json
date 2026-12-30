@@ -1,0 +1,531 @@
+{
+  "help": {
+    "glucose": {
+      "title": "Glucose",
+      "what": "Your time in range, mean and time below your lower limit over fully measured days.",
+      "calc": "28 days against the 28 days before. A day counts with at least 80% of its quarter-hours and no gap over 45 minutes. A figure appears from 5 days.",
+      "limits": "Sick days are left out. A difference says nothing about its cause."
+    },
+    "heart": {
+      "title": "Heart and vessels",
+      "what": "The average of your blood pressure readings and your latest LDL cholesterol.",
+      "read": "Look at the average of several readings, not at a single value.",
+      "limits": "Glidepath does not judge these values. Discuss them with your care team."
+    },
+    "fitness": {
+      "title": "Fitness",
+      "what": "Your training minutes per week and the share in the highest heart rate zones.",
+      "calc": "Average over four weeks. The hard share is time in zones 4 and 5, from three sessions with enough heart rate data.",
+      "source": "The general guideline for adults is at least 150 minutes of moderate activity a week."
+    },
+    "strength": {
+      "title": "Strength",
+      "what": "Days per week with strength training and the sets you record.",
+      "calc": "Days with a strength or CrossFit workout from your watch, or with sets you recorded. A day counts once.",
+      "source": "The general guideline is muscle-strengthening activity on at least two days a week."
+    },
+    "body": {
+      "title": "Weight and waist",
+      "what": "Your recent weight against the start of the period, and your last two waist measurements.",
+      "calc": "The median of the last seven days against the first seven days of the period."
+    },
+    "sleep": {
+      "title": "Sleep",
+      "what": "Your usual sleep duration and how much your bedtime varies.",
+      "calc": "The median night of the period. Variation is the median distance from your usual bedtime, from five nights. Naps are left out."
+    },
+    "checks": {
+      "title": "Check-ups",
+      "what": "When you were last checked and when the next time is agreed.",
+      "watch": "Glidepath does not suggest an interval. Ask your care team when a check is due."
+    },
+    "hba1c": {
+      "title": "HbA1c",
+      "what": "A lab value that reflects your average glucose over about 8 to 12 weeks.",
+      "limits": "Can differ from the GMI estimated by your sensor. Discuss a large difference."
+    },
+    "ldl": {
+      "title": "LDL cholesterol",
+      "what": "Cholesterol that matters for your blood vessels. Your doctor decides which target suits you."
+    },
+    "nonHdl": {
+      "title": "Non-HDL cholesterol",
+      "what": "Your total cholesterol minus HDL cholesterol."
+    },
+    "egfr": {
+      "title": "eGFR",
+      "what": "An estimate of how well your kidneys filter, based on a blood test."
+    },
+    "acr": {
+      "title": "Albumin-creatinine ratio",
+      "what": "Shows whether there is protein in your urine. This is part of checking your kidneys."
+    },
+    "b12": {
+      "title": "Vitamin B12",
+      "what": "Your vitamin B12 in blood. Ask your doctor whether checking makes sense with your medication."
+    },
+    "trial": {
+      "title": "Personal experiment",
+      "what": "You do the same thing in two ways, at least five times each, and compare your glucose.",
+      "read": "Follow the order Glidepath gives. That spreads good and bad days over both variants.",
+      "calc": "The measure is the rise: the highest value within four hours minus the value just before eating. We compare the median rise per variant with a 90% margin from 2,000 resamples.",
+      "limits": "A run does not count with other food within four hours, rapid-acting insulin, illness, unexpected activity, another long-acting dose or missing readings. Five times is few, so a result remains a clue for you alone."
+    },
+    "cards": {
+      "title": "Your meals ranked",
+      "what": "Your saved meals, from the smallest to the largest median rise in four hours.",
+      "read": "Under ‘How it went down’, what you said went down well comes first. That is separate from your glucose. Meals you count together share one line.",
+      "limits": "From three usable times. Portion, time of day and activity may differ. A small rise does not by itself make a meal healthier. A complaint after eating can also have another cause. If one keeps coming back, discuss it with your care team."
+    }
+  },
+  "compass": {
+    "thisWeek": "This week",
+    "makeGoal": "Make this my goal",
+    "open": "Open",
+    "alternatives": "Choose something else",
+    "pausedTitle": "Recover first",
+    "paused": "You recorded illness. No goal this week. Follow your sick day agreements and contact your care team if in doubt.",
+    "running": "Your current goal until {date}.",
+    "goalOpen": "Track in Coach",
+    "injured": "You have an open injury, so we do not suggest extra training.",
+    "noTreatment": "A habit or a measurement, not treatment advice. Change insulin and medication only with your care team.",
+    "goalTitle": "Goal",
+    "goalPlan": "When and how",
+    "goalFallback": "If it does not work out",
+    "fallbackHint": "For example a shorter version",
+    "goalLength": "How long",
+    "weeks": {
+      "one": "{count} week",
+      "other": "{count} weeks"
+    },
+    "goalFailed": "Saving failed. Check your entry and try again.",
+    "target": {
+      "habit": "{value} times a week, tick it off in Coach.",
+      "minutes": "{value} training minutes a week, counted from your watch."
+    },
+    "illness": {
+      "one": "{count} sick day is left out of the comparison.",
+      "other": "{count} sick days are left out of the comparison."
+    },
+    "method": "Each part compares the last {days} days with the {days} days before. Certainty is about the number of measurements, not about how good a value is.",
+    "previous": "before {value}",
+    "noPrevious": "no comparison yet",
+    "fresh": {
+      "one": "Latest data: yesterday",
+      "other": "Latest data: {date}, {count} days ago"
+    },
+    "availableThrough": "Available through {date}",
+    "includedThrough": "Included through {date}",
+    "noEligible": "No eligible day in this period",
+    "whyExcluded": "Why were days excluded?",
+    "excluded": {
+      "illness": "Illness recorded",
+      "missing": "No readings",
+      "open_day": "Today is still in progress",
+      "coverage": "Less than 80% coverage or a gap longer than 45 minutes"
+    },
+    "freshToday": "Latest data: today",
+    "details": "View details",
+    "never": {
+      "glucose": "No fully measured day yet.",
+      "heart": "No blood pressure or LDL in this period yet.",
+      "fitness": "No workouts in this period.",
+      "strength": "No strength training recorded yet.",
+      "body": "No weight or waist in this period yet.",
+      "sleep": "No sleep data in this period yet."
+    },
+    "certainty": {
+      "good": "enough data",
+      "limited": "first impression",
+      "few": "too little",
+      "none": "missing"
+    },
+    "domain": {
+      "glucose": "Glucose",
+      "heart": "Heart and vessels",
+      "fitness": "Fitness",
+      "strength": "Strength",
+      "body": "Weight and waist",
+      "sleep": "Sleep"
+    },
+    "metric": {
+      "tir": "Time in range",
+      "mean": "Mean",
+      "low": "Below your lower limit",
+      "pressure": "Average blood pressure",
+      "ldl": "LDL, latest",
+      "minutes": "Training per week",
+      "hard": "Hard share",
+      "days": "Days per week",
+      "sets": "Sets per week",
+      "weight": "Weight",
+      "waist": "Waist",
+      "hours": "Sleep per night",
+      "bedtime": "Bedtime variation"
+    },
+    "unit": {
+      "minutes": "{value} min",
+      "days": "{value}×",
+      "hours": "{value} h",
+      "spread": "±{value} min"
+    },
+    "action": {
+      "checkup": {
+        "title": "Book your check-up",
+        "why": {
+          "one": "The agreed date has passed for {count} check-up.",
+          "other": "The agreed date has passed for {count} check-ups."
+        },
+        "plan": "Call for an appointment"
+      },
+      "bloodPressure": {
+        "title": "Measure your blood pressure 3 times",
+        "why": "No blood pressure was recorded in the past {days} days. Without readings this part stays empty.",
+        "plan": "Sit quietly, wait five minutes, then measure and record"
+      },
+      "sleep": {
+        "title": "Go to bed half an hour earlier four nights",
+        "why": "You usually sleep {hours} hours, over {nights} nights. For adults, seven hours or more is the general advice.",
+        "plan": "Phone away and lights out at a fixed time"
+      },
+      "strength": {
+        "title": "Do strength training this week",
+        "why": "You now average {days} days a week. The general guideline is two.",
+        "plan": "A short session with exercises you already know"
+      },
+      "minutes": {
+        "title": "Move a little more this week",
+        "why": "You average {minutes} training minutes a week. A step of about 15% is manageable.",
+        "plan": "Make one easy session a bit longer"
+      },
+      "easy": {
+        "title": "Keep two sessions truly easy",
+        "why": "{share} of your training time is in the hardest zones. Easy hours help you build fitness and recover.",
+        "plan": "A pace at which you can still talk"
+      },
+      "bedtime": {
+        "title": "Keep the same bedtime five nights",
+        "why": "Your bedtime usually varies by {minutes} minutes.",
+        "plan": "Choose a fixed time and set a reminder"
+      },
+      "trial": {
+        "title": "Start an experiment with your lunch",
+        "why": "You have enough glucose data for a fair comparison of two lunches.",
+        "plan": "Choose two lunches"
+      },
+      "waist": {
+        "title": "Measure your waist once",
+        "why": "Waist tells you something other than weight and is still missing.",
+        "plan": "Measure at navel height"
+      },
+      "keep": {
+        "title": "Keep doing what you do",
+        "why": "Nothing stands out this week. Keep recording and choose what matters to you.",
+        "plan": "Continue as now"
+      }
+    },
+    "allDomains": "All six parts of your health, last {days} days"
+  },
+  "quick": {
+    "medication": "Medication today",
+    "taken": "Taken",
+    "skip": "Skipped",
+    "takenLabel": "{name} taken",
+    "skippedLabel": "{name} skipped",
+    "confirmed": "{name}: recorded as taken",
+    "skipped": "{name}: recorded as skipped",
+    "today": {
+      "confirmed": "Already recorded as taken today",
+      "skipped": "Recorded as skipped today"
+    },
+    "notToday": "Nothing recorded today",
+    "failed": "Saving failed. Try again.",
+    "strength": "Repeat strength",
+    "set": "{sets} × {reps} · {kg} kg",
+    "doneToday": "done today",
+    "noStrength": "Record your first exercise in Coach. After that you repeat it here in two taps.",
+    "newExercise": "New exercise",
+    "sets": "Sets",
+    "reps": "Reps",
+    "kg": "Kilos",
+    "saveSet": "Record for today"
+  },
+  "care": {
+    "kicker": "Care",
+    "intro": "Your lab results, check-ups and questions for your care team in one place.",
+    "test": {
+      "hba1c": "HbA1c",
+      "ldl": "LDL cholesterol",
+      "nonHdl": "Non-HDL cholesterol",
+      "egfr": "Kidney function (eGFR)",
+      "acr": "Protein in urine (ACR)",
+      "b12": "Vitamin B12"
+    },
+    "check": {
+      "bloodUrine": "Blood and urine",
+      "eyes": "Eyes",
+      "feet": "Feet",
+      "review": "Visit with your care team"
+    },
+    "state": {
+      "unknown": "unknown",
+      "ask": "ask when",
+      "overdue": "date passed",
+      "soon": "soon",
+      "planned": "planned"
+    },
+    "checks": "Check-ups",
+    "record": "Record",
+    "lastOn": "Last on {date}",
+    "nextOn": "next {date}",
+    "neverChecked": "Not recorded yet",
+    "lastDate": "Last check-up",
+    "nextDate": "Next appointment or check (optional)",
+    "nextHelp": "Only enter a date you agreed.",
+    "addLab": "Add result",
+    "editLab": "Correct result",
+    "which": "Test",
+    "value": "Value",
+    "date": "Date of the test",
+    "note": "Note (optional)",
+    "remove": "Remove",
+    "confirmRemove": "Remove this from the overview? The original stays in your export.",
+    "noResult": "No result yet",
+    "before": "before {value}",
+    "history": {
+      "one": "{count} result",
+      "other": "{count} results"
+    },
+    "corrected": "corrected",
+    "chart": "Course of {test}",
+    "noTarget": "No target recorded",
+    "atMost": "Agreed: at most {value}",
+    "atLeast": "Agreed: at least {value}",
+    "atMostLabel": "At most",
+    "atLeastLabel": "At least",
+    "setTarget": "Target",
+    "targetTitle": "Target {test}",
+    "targetHelp": "Only enter what you agreed with your doctor or nurse. Glidepath never suggests a target.",
+    "withWhom": "For example: agreed with my GP",
+    "agreedOn": "Agreed on",
+    "within": "within target",
+    "outside": "outside target",
+    "questions": "Questions for your next visit",
+    "question": "New question",
+    "questionHint": "Write a question as soon as you think of it",
+    "add": "Add",
+    "answered": "Answered",
+    "failed": "Saving failed. Try again.",
+    "disclaimer": "Glidepath does not judge your lab results and only compares them with the target you entered.",
+    "empty": {
+      "one": "{count} test without a result",
+      "other": "{count} tests without a result"
+    }
+  },
+  "trial": {
+    "kicker": "Discover",
+    "intro": "Compare two ways of eating or moving on your own glucose.",
+    "startTitle": "New experiment",
+    "startHelp": "Pick an example and adjust it. Change only this one thing and keep the rest as equal as you can.",
+    "question": "What do you want to know?",
+    "howOften": "How often per variant",
+    "times": "{count} times",
+    "start": "Start experiment",
+    "template": {
+      "lunch": {
+        "name": "Two lunches",
+        "title": "Which lunch gives a smaller rise?",
+        "a": "My usual lunch",
+        "b": "Lunch with more protein and fibre"
+      },
+      "order": {
+        "name": "Eating order",
+        "title": "Does eating order matter?",
+        "a": "Everything together",
+        "b": "Vegetables and protein first, then carbs"
+      },
+      "walk": {
+        "name": "Walk after eating",
+        "title": "Does a short walk after lunch help?",
+        "a": "Stay seated after lunch",
+        "b": "Walk 15 minutes within 30 minutes"
+      }
+    },
+    "walkSafety": "Walking can lower your glucose, especially if you use insulin. Follow your own agreements on low glucose and stop if you feel unwell.",
+    "lows": {
+      "one": "In {count} run your glucose went below your lower limit. Discuss this with your care team before you continue.",
+      "other": "In {count} runs your glucose went below your lower limit. Discuss this with your care team before you continue."
+    },
+    "running": "Current experiment",
+    "next": "Next time:",
+    "enough": "You have enough runs. Look at the result and finish the experiment.",
+    "count": "{n} of {total}",
+    "spread": "from {low} to {high}, starting around {start}",
+    "collecting": "No result yet. It appears once both variants have been done often enough, so chance does not mislead you.",
+    "unclear": "No clear difference found. The margin runs from {low} to {high} {unit}.",
+    "clear": "For you, ‘{name}’ gave a rise about {value} {unit} smaller. Difference B minus A, margin {low} to {high}. A clue, not proof.",
+    "link": "Link a meal",
+    "meal": "Meal",
+    "done": "How I did it",
+    "linkButton": "Link",
+    "noMeals": "No meal since the start yet.",
+    "logMeal": "Log a meal",
+    "unnamed": "Unnamed meal",
+    "runs": {
+      "one": "{count} run linked",
+      "other": "{count} runs linked"
+    },
+    "counted": "counts",
+    "noWalk": "no activity recorded",
+    "swapped": "other variant than planned",
+    "keepRun": "Count",
+    "exclude": "Reason to leave out",
+    "unlink": "Unlink",
+    "reason": {
+      "pending": "four hours not over yet",
+      "later_food": "other food within four hours",
+      "prior_meal": "shortly after another meal",
+      "missing_glucose": "too few glucose readings",
+      "rapid_insulin": "rapid-acting insulin",
+      "illness": "ill",
+      "basal_change": "other long-acting dose",
+      "activity": "activity within the four hours",
+      "unavailable": "meal not found",
+      "manual_other_portion": "other portion",
+      "manual_extra_food": "ate something extra",
+      "manual_ill": "not well",
+      "manual_stress": "a lot of stress",
+      "manual_sensor": "sensor was off",
+      "manual_other": "other reason"
+    },
+    "close": "Finish experiment",
+    "early": "There are not enough runs yet. You can stop, but there will be no result.",
+    "closeNote": "What do you take away? (optional)",
+    "confirmClose": "Finish the experiment? The result is then fixed.",
+    "choose": {
+      "a": "Continue with A",
+      "b": "Continue with B",
+      "none": "No choice"
+    },
+    "decision": {
+      "a": "continued with A",
+      "b": "continued with B",
+      "none": "no choice"
+    },
+    "finished": "Finished experiments",
+    "failed": "Saving failed. Try again.",
+    "cards": "Your meals ranked",
+    "cardsHelp": "The median rise in four hours, from small to large. Choose two for a fair comparison.",
+    "cardDetail": "{count} times, from {low} to {high}, peak after {peak} min",
+    "compare": "Compare",
+    "noCards": "No meal with three usable times yet. Log more often with your saved meals.",
+    "few": {
+      "one": "{count} meal with too little data",
+      "other": "{count} meals with too little data"
+    },
+    "sortGlucose": "Glucose",
+    "sortTolerance": "How it went down",
+    "sortLabel": "Order",
+    "toleranceHelp": "By how you said it went down, separate from your glucose. A few ratings weigh less.",
+    "noRatings": "No ratings yet. After a meal, Today asks how it went down. You can also do it in your Logbook.",
+    "rated": "{good} well, {ok} so-so, {bad} not well",
+    "carbsRange": "note: from {low} to {high} g carbs",
+    "together": "Counted together: {names}",
+    "group": "Count meals together",
+    "groupHelp": "Do you log nearly the same thing under different names? Count them together to reach three usable times sooner. Your recipes stay separate.",
+    "suggest": "Look alike",
+    "yes": "Count together",
+    "no": "Keep apart",
+    "choose": "Choose yourself",
+    "groupName": "Name of the group",
+    "groupNeed": "Choose at least two meals.",
+    "leave": "Take {name} out",
+    "carbs": "{grams} g carbs",
+    "usable": "{n} of {times} usable",
+    "disclaimer": "Experiments are only about eating and moving. Do not change insulin or medication for an experiment, and never ignore an alarm from your sensor."
+  },
+  "brief": {
+    "open": "Visit on one page",
+    "kicker": "Visit",
+    "title": "Your visit on one page",
+    "intro": "Created on {date}. Figures over the past {days} days.",
+    "edit": "Edit",
+    "full": "Full report",
+    "questions": "My questions",
+    "noQuestions": "No questions noted.",
+    "labs": "Lab results",
+    "checks": "Check-ups",
+    "medication": "Medication, self-recorded",
+    "medicationNote": "Only what was recorded in the app in the past 90 days. Insulin is in the full report.",
+    "lastLogged": "last on {date}",
+    "trials": "Completed comparisons",
+    "none": "Nothing recorded.",
+    "footer": "Self-collected data from Glidepath, not a medical record."
+  },
+  "speak": {
+    "title": "Tell it",
+    "label": "What did you eat, do or measure?",
+    "placeholder": "For example: lunch, salmon bagel, walked twenty minutes",
+    "hint": "Tap the microphone on your keyboard to dictate. Glidepath makes no recording. You check everything before it is saved.",
+    "make": "Make proposal",
+    "again": "Propose again",
+    "nothing": "I could not get anything from this. Try it shorter, with commas in between.",
+    "save": {
+      "one": "Save one moment",
+      "other": "Save {count} moments"
+    },
+    "saved": {
+      "one": "One moment saved",
+      "other": "{count} moments saved"
+    },
+    "type": {
+      "meal": "Food",
+      "exercise": "Exercise",
+      "weight": "Weight",
+      "blood_pressure": "Blood pressure",
+      "feeling": "Feeling",
+      "note": "Note",
+      "insulin": "Insulin",
+      "medication": "Medication"
+    },
+    "ownForm": "I do not take this from text or speech, because a misheard number is risky. Its own form opens after saving.",
+    "estimateNext": "Not found in your meals. After saving you estimate the carbs in the next step.",
+    "watch": "Is this workout already on your watch? Then untick it.",
+    "food": "What you ate",
+    "portion": "Portions",
+    "sport": "Activity",
+    "minutes": "Minutes",
+    "startTime": "Start time",
+    "kg": "Weight (kg)",
+    "systolic": "Systolic",
+    "diastolic": "Diastolic",
+    "score": "Feeling (1 to 5)",
+    "energy": "Energy (1 to 5)",
+    "note": "Note",
+    "range": "Enter a number from {min} to {max}.",
+    "future": "This time is in the future. Change the time.",
+    "sports": {
+      "walking": "Walking",
+      "running": "Running",
+      "cycling": "Cycling",
+      "strength": "Strength training",
+      "crossfit": "CrossFit",
+      "swimming": "Swimming",
+      "other": "Sport"
+    },
+    "next": "Continue"
+  },
+  "usage": {
+    "title": "Which screens you use",
+    "hint": "Counts per day how often you open a screen. Only on your own server, without time or content, and cleared after 180 days. It shows what can go.",
+    "enabled": "Keep track of the screens I open",
+    "screen": "Screen",
+    "days": "Days",
+    "opens": "Opened",
+    "last": "Last",
+    "empty": "Nothing counted in the past 28 days yet.",
+    "unused": "Not opened in 28 days:",
+    "since": "Counted since {date}. The table covers the last 28 days.",
+    "clear": "Clear count"
+  }
+}

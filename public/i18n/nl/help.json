@@ -1,0 +1,598 @@
+{
+  "kicker": "Uitleg",
+  "title": "Zo werkt Glidepath",
+  "intro": "Wat elk scherm laat zien, hoe je begint, waar je gegevens vandaan komen en hoe Glidepath rekent.",
+  "backToIndex": "Alle onderwerpen",
+  "allTopics": "Alle onderwerpen",
+  "screensTitle": "Schermen",
+  "guidesTitle": "Gidsen",
+  "fieldsTitle": "Uitleg per onderdeel",
+  "fieldsIntro": "Open een onderdeel voor uitleg en de berekening.",
+  "infoHint": "Tik op het vraagteken bovenaan om infoknoppen bij grafieken en tabellen aan te zetten.",
+  "links": {
+    "inzichten": "Naar Inzichten",
+    "experiment": "Naar Voorspellingen",
+    "vandaag": "Naar Vandaag",
+    "logboek": "Naar het Logboek",
+    "dashboard": "Naar Glucosecijfers",
+    "rapport": "Naar het rapport",
+    "momenten": "Naar Momenten",
+    "dagen": "Naar het Dagoverzicht",
+    "sport": "Naar Sport & herstel",
+    "sport-glucose": "Sport & glucose",
+    "trainingen": "Naar Trainingen",
+    "maaltijden": "Naar Maaltijden",
+    "ingredienten": "Naar Ingrediënten",
+    "voedingsdata": "Naar Voedingsdata",
+    "insuline": "Naar Insuline",
+    "factoren": "Naar Factoren",
+    "gegevens": "Naar Gegevens",
+    "broncontrole": "Naar Broncontrole",
+    "instellingen": "Naar Instellingen",
+    "uitleg": "Naar de uitleg",
+    "controles": "Naar Controles",
+    "proeven": "Naar Proeven",
+    "leven": "Naar Plannen",
+    "terugblik": "Naar Terugblik",
+    "voorraad": "Naar Voorraad",
+    "noodkaart": "Naar de noodkaart",
+    "kracht": "Naar Kracht"
+  },
+  "screens": {
+    "personal": {
+      "title": "Inzichten",
+      "summary": "Alles wat opvalt in je glucose, eten, slaap, sport en factoren, met de details per thema.",
+      "body": "Overzicht begint met je kerncijfers en de opvallendste verschillen. Daaronder staan al je dagen in één beeld: glucose per uur, met slaap, training, koolhydraten en factoren eronder. Tik op een dag voor de cijfers.\n\nBovenaan kies je een thema: Glucose, Eten, Slaap, Sport of Factoren. De periode en datum die je kiest gaan mee naar het volgende scherm.\n\nBij Factoren kies je een factor of een combinatie om metingen rond je registratie en vergelijkbare dagen te bekijken. Let op het aantal waarnemingen, ontbrekende metingen en andere omstandigheden. Samenhang bewijst geen oorzaak."
+    },
+    "forecasts": {
+      "title": "Voorspellingen",
+      "summary": "De proef en de gemeten nauwkeurigheid.",
+      "body": "Deze proef vergelijkt eerdere voorspellingen met latere metingen. Resultaten uit het verleden en de lopende proef staan apart. Een toekomstwaarde wordt alleen getoond als de automatische controles slagen. Je sensorapp blijft leidend voor alarmen."
+    },
+    "today": {
+      "title": "Vandaag",
+      "summary": "Je glucose van vandaag in één oogopslag en snel iets loggen.",
+      "body": "Vandaag is het startscherm. Bekijk je glucose, de laatste hartslag en de bijbehorende meettijden. Tik op het hartje met het horloge voor de details en om je horloge te synchroniseren. Onder de grafiek staan meldingen, de kaart ‘Klopt dit?’ met alles wat je met één tik bevestigt (voorstellen van je assistent, je vaste maaltijd en ’s avonds je langwerkende insuline), de cijfers en één regel per onderwerp. Onder Registraties en lagen vind je je registraties en kies je wat de grafiek toont.\n\nOp de computer staan ook snelknoppen, die je met Aanpassen kiest. Loggen opent een keuzemenu. Via Menu vind je alle schermen en kun je ook zoeken op woorden als slaap of medicatie."
+    },
+    "logbook": {
+      "title": "Logboek",
+      "summary": "Je eigen registraties, bevestigde voorstellen, Libre en je horloge staan op één tijdlijn. Gewicht, bloeddruk en welzijn krijgen geen glucosereactie.",
+      "body": "Kies een dag of periode. Zoek op tekst of soort. Tik op Bewerken of de prullenbak bij je eigen registratie. Met Aanvullen voeg je iets toe aan Libre of je horloge.\n\nBij een gezondheidsregistratie met eerdere versies kun je de geschiedenis openen. Voor een verwijderde maaltijd of training uit het logboek heb je 30 seconden om die terug te zetten. Je kunt deze registratie ook later terugzetten via Logboek → Meer opties → Toon verwijderde regels."
+    },
+    "body": {
+      "title": "Lichaam",
+      "summary": "Gewicht, lichaamssamenstelling, profiel en bloeddruk.",
+      "body": "Wegingen met alles wat je weegschaal of een lichaamsanalyse meet (vet, spieren, vocht, visceraal vet, stofwisseling, per lichaamsdeel), je profiel (lengte, leeftijd, doelgewicht) en je bloeddruk. BMI en indexen rekent Glidepath zelf uit.\n\nWaarden overnemen gaat het snelst door tekst uit een screenshot te plakken, of door de screenshot naar je assistent te sturen."
+    },
+    "dashboard": {
+      "title": "Glucosecijfers en rapport",
+      "summary": "Tijd in bereik, gemiddelde, GMI, variatie en grafieken over een periode.",
+      "body": "Kies één dag of de laatste 7, 28 of 90 dagen: tijd in bereik, gemiddelde, GMI, variatie, KH en insuline, met grafieken. Je ziet ook de periode ervoor. De nacht- en daggrafiek met hartslag en slaap staat bij Tijdlijn.\n\nHet rapport zet de belangrijkste cijfers van 14 dagen op één pagina, handig voor je consult."
+    },
+    "events": {
+      "title": "Momenten",
+      "summary": "Alles wat je logt, met wat je glucose daarna deed.",
+      "body": "Alles wat je logt, met wat je glucose daarna deed: start, piek, na 2 uur, stijging, laagste punt en een beoordeling.\n\nEen moment met te weinig metingen erna of met ander eten vlak ervoor of erna telt niet mee in gemiddelden; de reden staat erbij."
+    },
+    "days": {
+      "title": "Dagoverzicht",
+      "summary": "Tabel per dag: totalen, sensorwaarden, ochtendwaarde en meer.",
+      "body": "Tabel per dag: totalen, sensorwaarden, ochtendwaarde (nuchtere glucose), laagste nachtwaarde en basaal.\n\nOp een telefoon zie je de belangrijkste kolommen; ‘Alle kolommen’ toont de rest."
+    },
+    "sport": {
+      "title": "Sport & herstel",
+      "summary": "Je trainingen, voortgang in conditie, herstel en dagelijkse gezondheid van je horloge.",
+      "body": "Vier tabs over dezelfde periode. Training toont je trainingen met glucosereactie. Voortgang toont conditie, vorm en VO2max. Herstel toont herstelstatus, slaap, HRV, vermoeidheid en gevoel. Dagelijks toont hartslag, stappen en verbrande en gegeten calorieën. Bij Lichaam vind je gewicht en bloeddruk. Het beschrijft je eigen gegevens en geeft geen advies."
+    },
+    "sportglucose": {
+      "title": "Sport & glucose",
+      "summary": "Wat trainingen met je glucose doen, per sessie en als patroon.",
+      "body": "Kies een training om glucose en hartslag te bekijken. Open Alle details bij een sessie of kies Alle kolommen om te vergelijken. De nacht erna vind je bij Slaap.\n\nPer sessie het glucoseverloop van een uur voor tot vier uur na de start, de nacht en de dag erna. Daarnaast patronen over al je trainingen (sport, intensiteit, duur, startwaarde, eten en insuline vooraf), elk met het aantal waarnemingen en een betrouwbaarheidslabel.\n\nAlleen beschrijvend: geen insuline-, correctie- of koolhydraatadvies. Sensorglucose loopt tijdens inspanning extra achter op bloedglucose."
+    },
+    "training": {
+      "title": "Trainingen",
+      "summary": "Glucose en hartslag rond één training van je horloge.",
+      "body": "Glucose en hartslag rond een training van je horloge. Kies hoeveel tijd voor en na de training je wilt zien.\n\nSensorglucose loopt enkele minuten achter op bloedglucose, tijdens inspanning meer."
+    },
+    "library": {
+      "title": "Maaltijden, ingrediënten, insuline en factoren",
+      "summary": "Je eigen lijsten: recepten, ingrediënten, insulinesoorten en factoren.",
+      "body": "Stel een maaltijd samen met portiematen (zoals ‘1 snee’ of ‘1 eetlepel’) of gewichten in gram. Glidepath telt de koolhydraten op. Bij het loggen bewaart Glidepath de samenstelling van dat moment; een recept later aanpassen verandert je geschiedenis niet.\n\nMaaltijd uit tekst of foto: kies ‘Beschrijf of fotografeer’ bij Maaltijden, of open de assistent in een logboekmoment. Probeer ‘150 g kwark met 40 g havermout’. Fotoanalyse gebeurt op je apparaat en downloadt bij het eerste gebruik circa 101 MB. De foto helpt één hoofdproduct te kiezen. Controleer de bereiding en het gewicht en voeg ontbrekende producten toe. Bewaar daarna de maaltijd en sla het logboekmoment apart op.\n\nZoeken in keuzelijsten: typ een deel van de naam of meerdere woorden. Klik op een optie of gebruik de pijltjes en Enter. Met Escape of door weg te klikken behoud je de vorige keuze.\n\nInsulinesoorten met werkingstijden, en factoren: wat je glucose laat stijgen of dalen, met ruimte voor je eigen ervaring. KH-waarden zijn indicatief; het etiket is leidend."
+    },
+    "nevo": {
+      "title": "NEVO",
+      "summary": "Nederlandse voedingsmiddelen opzoeken en als ingrediënt bewaren.",
+      "body": "Bij Ingrediënten zoek je in de NEVO-tabel (Nederlands Voedingsstoffenbestand) op naam, synoniem of NEVO-code. Bij een eigen ingrediënt vergelijk je met NEVO.\n\nKies de juiste variant (rauw of bereid, met of zonder schil) en vul het eetbare gewicht in gram in. Je kunt het product als nieuw ingrediënt bewaren. Bij merkproducten is het actuele etiket leidend.\n\nDe rekenhulp geeft voor maaltijden met NEVO-ingrediënten geen uitkomst."
+    },
+    "quality": {
+      "title": "Voedingsdata",
+      "summary": "Fouten in voedingswaarden vinden en in één keer verbeteren.",
+      "body": "Glidepath controleert producten, recepten en gelogde maaltijden. Je ziet onder andere ontbrekende koolhydraten, waarden per portie in plaats van per 100 gram, dubbele producten en porties die te zwaar zijn.\n\nKies bevindingen en maak er een lijst van. In die lijst zie je elke wijziging met de oude en nieuwe waarde. Je past toe wat klopt en wijst de rest af. Lukt één wijziging niet, dan gaan de andere gewoon door. Alles wat je hebt toegepast kun je terugdraaien, zolang het daarna niet opnieuw is aangepast.\n\nWat je afwijst of opzij zet, komt niet terug zolang de gegevens hetzelfde blijven. Een aangepaste maaltijd houdt de eerdere versie, die je ziet als je de maaltijd in het Logboek opent. Insuline en medicatie veranderen nooit mee."
+    },
+    "data": {
+      "title": "Gegevens",
+      "summary": "Exports toevoegen, bronnen, voorstellen, exporteren en verwijderen.",
+      "body": "LibreView- en Suunto-exports toevoegen, de status van LibreLinkUp, Suunto en Garmin, voorstellen van je assistent bevestigen en koppelingen met je assistent beheren.\n\nOnderaan zie je wat Glidepath bewaart, exporteer je alles als JSON en kun je een periode definitief verwijderen."
+    },
+    "sources": {
+      "title": "Broncontrole",
+      "summary": "Gaten, dubbele metingen en andere fouten in je Libre- en horlogegegevens.",
+      "body": "Bovenaan staat wat de laatste controle vond. Een fout klopt zeker niet, bij Nakijken kan een analyse geraakt zijn en Ter info is alleen goed om te weten. Bij elke bevinding staat welke analyses de gegevens gebruiken.\n\nGlidepath past zelf niets aan. Klopt een bron niet, verbeter die dan daar en importeer opnieuw. Bij de volgende controle verdwijnt de bevinding. Wat je weglegt, komt alleen terug als de gegevens veranderen.\n\nBij Dekking per dag zie je welke dagen wel en niet zijn ontvangen. Glidepath kan niet zien of je de sensor of het horloge droeg."
+    },
+    "settings": {
+      "title": "Instellingen",
+      "summary": "Taal, glucose-eenheid, grenzen, vensters, maaltijdassistent, servies en de rekenhulp.",
+      "body": "Taal en glucose-eenheid, je glucosegrenzen (standaard {low}–{high} {unit}), de vensters rond eten en beweging, standaardmaaltijden, de maaltijdassistent met AI (standaard uit), je servies en wegingen, en de rekenhulp voor een dosis (standaard uit).\n\nAlle schermen rekenen met deze waarden. Je persoonlijke grenzen spreek je af met je diabetesteam."
+    },
+    "compass": {
+      "title": "Controles en weekactie",
+      "summary": "Labwaarden, afspraken en één actie voor deze week.",
+      "body": "De weekactie staat onderaan Inzichten, Overzicht. Hij vergelijkt zes onderdelen van je gezondheid over de laatste 28 dagen met de 28 dagen ervoor. Per onderdeel zie je hoe vers en hoe zeker de gegevens zijn. De actie is een gewoonte of meting, nooit een behandeladvies.\n\nBij Controles bewaar je labwaarden, afspraken en vragen, en van daaruit open je het consult op één pagina."
+    },
+    "trials": {
+      "title": "Proeven",
+      "summary": "Vergelijk twee manieren van eten of bewegen op je eigen glucose.",
+      "body": "Je kiest twee varianten en doet elk minstens vijf keer, in een gelote volgorde. Elke keer koppel je de maaltijd die je hebt gelogd. Keren met bijvoorbeeld ziekte, snelwerkende insuline of ander eten tellen niet mee, met de reden erbij. Pas na genoeg keren zie je de uitkomst."
+    },
+    "life": {
+      "title": "Leven",
+      "summary": "Plannen, terugblik, voorraad en noodkaart.",
+      "body": "Bij Plannen bereid je iets voor waar je naar uitkijkt, zoals uit eten, een feest, een tocht of een reis. Je krijgt een lijst om mee te nemen, wat er op gewone dagen rond die tijd gebeurt en je eigen lessen van de vorige keer. Na afloop geef je aan hoe leuk het was en wat je wilt onthouden.\n\nTerugblik laat alleen zien wat goed ging. Voorraad rekent uit wanneer je moet bestellen. De noodkaart is er in zes talen, met daaronder je eigen afspraken met je zorgteam.\n\nMet Zet in agenda gaat alleen de titel en de tijd naar je agenda, zodat je telefoon je herinnert."
+    },
+    "strength": {
+      "title": "Kracht",
+      "summary": "Programma, training loggen, oefeningen en voortgang.",
+      "body": "Kies bij Kracht een startprogramma of laat je coach er een voorstellen. Bij Start training staat elke oefening klaar met een bewegende tekening, je vorige sets en een voorgesteld gewicht. Vink een set af en de rusttijd loopt. Je kunt altijd wisselen, overslaan of iets toevoegen.\n\nJe sets staan eerst op je telefoon en daarna op je server. Valt de verbinding weg, laat het scherm dan open en ga gewoon door. Opnieuw openen lukt pas weer met verbinding.\n\nBij Oefeningen zet je uit welke apparaten jouw sportschool niet heeft. Bij Voortgang zie je je records en hoeveel sets elke spier krijgt. Start je op je horloge ook een krachttraining, dan komen hartslag en glucose er vanzelf bij."
+    }
+  },
+  "guides": {
+    "start": {
+      "title": "Aan de slag",
+      "summary": "In zes stappen van lege app naar een logboek dat bijloopt.",
+      "intro": "Glidepath zet je sensorglucose (FreeStyle Libre 2), je horlogetrainingen, eten, insuline en hoe je je voelt op één tijdlijn. Zo zie je wat er rond een maaltijd, training of nacht met je glucose gebeurde. Het is een persoonlijk logboek, geen medisch hulpmiddel.",
+      "stepsTitle": "Stap voor stap",
+      "s1": "Kies bij Instellingen je taal, je glucose-eenheid en je grenzen. Standaard is dat {low}–{high} {unit}; je persoonlijke grenzen spreek je af met je diabetesteam.",
+      "s2": "Zorg dat je glucose binnenkomt. LibreLinkUp haalt je sensorwaarden automatisch op als dat op de server is ingesteld. Daarnaast voeg je af en toe de LibreView-export toe bij Gegevens: dat is de volledige referentie.",
+      "s3": "Koppel Suunto of Garmin bij Instellingen voor de automatische import van trainingen, slaap en hartslag. Een losse training kun je ook uploaden bij Gegevens.",
+      "s4": "Kies Loggen voor een nieuwe registratie. Staat het moment al in Libre, kies dan Aanvullen in het Logboek.",
+      "s5": "Houd in het Logboek je gewicht, welzijn, klachten en stress bij. Dat kan ook via je assistent: die zet een voorstel klaar dat jij bevestigt.",
+      "s6": "Kijk terug. Vandaag laat zien hoe het nu gaat, Inzichten toont een periode, Momenten wat je glucose na elk moment deed. Voor je consult maak je het rapport.",
+      "tipsTitle": "Handig om te weten",
+      "t1": "Tik op het vraagteken voor een korte uitleg. Zet daar desgewenst ook de infoknoppen bij grafieken en getallen aan.",
+      "t2": "Op een toetsenbord opent / het zoekmenu, n het logmenu en ? de uitleg.",
+      "t3": "Bovenaan elk scherm staat ‘Wat zie je hier’. Klap je het dicht, dan blijft het dicht tot je het weer opent."
+    },
+    "sources": {
+      "title": "Waar je gegevens vandaan komen",
+      "summary": "LibreView, LibreLinkUp, Suunto, Garmin, je eigen invoer en je assistent.",
+      "intro": "Glidepath haalt niets zelf uit je telefoon. Gegevens komen binnen via een export, een automatische koppeling, je assistent of wat je zelf invult. Bij Gegevens zie je per bron hoe recent alles is.",
+      "items": {
+        "libreview": {
+          "term": "LibreView-export (CSV)",
+          "text": "De volledige export van je Libre-app: sensorwaarden per 15 minuten, scans en wat je in de app noteerde (eten, insuline, notities). Dit is de referentie. Voeg hem toe bij Gegevens; gebruik de Nederlandstalige export."
+        },
+        "llu": {
+          "term": "LibreLinkUp (automatisch)",
+          "text": "De server haalt periodiek je recente sensorwaarden op via een volgaccount, standaard elke 15 minuten. Dat vult de tijd tussen twee exports. Het is een onofficiële koppeling die zonder waarschuwing kan stoppen; daarom blijft de export leidend."
+        },
+        "finger": {
+          "term": "Vingerprik",
+          "text": "Een glucosewaarde die je zelf meet en in het Logboek zet. Zonder sensordata in een periode rekent het dashboard met je vingerprikken."
+        },
+        "suunto": {
+          "term": "Suunto via je assistent",
+          "text": "Je AI-assistent leest Suunto via de Suunto-connector en zet trainingen, stappen, slaap en dagelijkse bronnen in Glidepath. De Glidepath-server praat zelf nooit met Suunto. GPS-posities en serienummers worden niet bewaard."
+        },
+        "garmin": {
+          "term": "Garmin",
+          "text": "Met een sleutel die je bij Garmin Connect aanmaakt, haalt GlidePath ieder uur je trainingen, slaap, hartslag, HRV en Body Battery op. Je vult de sleutel alleen in bij Instellingen. GPS-posities en serienummers komen niet in de database."
+        },
+        "upload": {
+          "term": "Suunto-bestand",
+          "text": "Een workout uit de Suunto-app (JSON) of een Suunto-bundel kun je ook zelf uploaden bij Gegevens. Kwam dezelfde training al via de koppeling binnen, dan wordt hij aangevuld in plaats van dubbel opgeslagen."
+        },
+        "own": {
+          "term": "Je eigen invoer",
+          "text": "Logboekregels en gezondheidsregistraties, maaltijden, ingrediënten, insulinesoorten, factoren en instellingen die je in de app invult."
+        },
+        "assistant": {
+          "term": "Voorstellen van je assistent",
+          "text": "Vertel je je assistent wat je at, je gewicht of hoe je je voelt, dan zet die een voorstel klaar op Vandaag. Pas als jij het bevestigt, komt het in Glidepath."
+        }
+      },
+      "dupTitle": "Dubbel en overlap",
+      "dup": "Hetzelfde bestand twee keer inlezen kan geen kwaad: regels die er al zijn worden overgeslagen. Waar zowel de LibreView-export als LibreLinkUp een waarde heeft, telt de export. Elk ingelezen bestand wordt als origineel bewaard, met de import als herkomst.",
+      "tz": "Tijden in de Libre-export zijn lokale apparaattijden zonder tijdzone. Glidepath leest ze in de tijdzone van de server (standaard Europe/Amsterdam)."
+    },
+    "meals": {
+      "title": "Eten en koolhydraten loggen",
+      "summary": "Libre-moment aanvullen, maaltijd kiezen, beschrijven, fotograferen of opzoeken.",
+      "intro": "Er zijn meerdere manieren om eten met koolhydraten (KH) vast te leggen. Kies wat het snelst is; de uitkomst is altijd een moment in je Logboek.",
+      "items": {
+        "complement": {
+          "term": "Een Libre-moment aanvullen",
+          "text": "Noteerde je eten in de Libre-app, kies dan in het Logboek ‘Aanvullen’ en koppel een maaltijd uit je lijst, een portie of extra KH. Jouw KH tellen dan in plaats van die uit Libre, dus niets telt dubbel."
+        },
+        "quick": {
+          "term": "Snel loggen",
+          "text": "Kies Loggen en daarna wat je wilt vastleggen. Bij Meer registraties vind je onder andere beweging, klachten en werkplek. Controleer de invoer en tik op Opslaan."
+        },
+        "recipe": {
+          "term": "Je eigen maaltijden",
+          "text": "Bij Maaltijden stel je een vaste maaltijd samen uit ingrediënten in gram of portiematen. Glidepath telt de KH op. Een ‘≥’ betekent dat een ingrediënt nog geen KH-waarde heeft en het totaal een ondergrens is."
+        },
+        "describe": {
+          "term": "Beschrijven",
+          "text": "Kies bij Maaltijden ‘Beschrijf of fotografeer’ en typ bijvoorbeeld ‘150 g kwark met 40 g havermout’. Glidepath herkent producten, hoeveelheden en huismaten met de lokale NEVO-tabel. Onbekende onderdelen blijven zichtbaar zodat je ze kunt aanvullen."
+        },
+        "photo": {
+          "term": "Foto (op je apparaat)",
+          "text": "Een foto helpt een hoofdproduct te kiezen. De analyse gebeurt op je apparaat; bij het eerste gebruik wordt het beeldmodel gedownload (circa 101 MB). Een foto bepaalt geen betrouwbaar gewicht: controleer bereiding en grammen."
+        },
+        "ai": {
+          "term": "Recept en portie via AI (optioneel)",
+          "text": "Zet je bij Instellingen de maaltijdassistent aan, dan kan Glidepath met de gerechtnaam en een verkleinde foto een recept zoeken en je portie schatten via OpenAI, of een losse analyse doen via Claude. Dit staat standaard uit, kan geld kosten en deelt alleen naam en verkleinde foto. Je controleert het voorstel altijd voor je bewaart."
+        },
+        "nevo": {
+          "term": "Opzoeken in NEVO",
+          "text": "Bij Ingrediënten zoek je in het Nederlands Voedingsstoffenbestand. Kies de juiste variant (rauw of bereid) en bewaar het product als ingrediënt. Bij merkproducten is het etiket leidend."
+        },
+        "weigh": {
+          "term": "Wegen helpt",
+          "text": "Vul bij een fotovoorstel je gewogen portie in en kies ‘Onthoud als weging’. Bij hetzelfde recept en servies gebruikt Glidepath daarna je eigen wegingen. Je servies stel je in bij Instellingen."
+        }
+      },
+      "note": "Geschatte porties (uit een foto of zonder controle bewaard) blijven een schatting en tellen niet mee in de rekenhulp voor een dosis. Maaltijden met NEVO-ingrediënten geven daar ook geen uitkomst."
+    },
+    "assistant": {
+      "title": "Werken met je AI-assistent",
+      "summary": "ChatGPT, Claude en Codex koppelen en hun rechten beheren.",
+      "intro": "Kies voor ChatGPT voorbeeldgegevens, je weekvergelijking of volledige leestoegang. Met volledige toegang kun je eerdere maanden vergelijken en glucose combineren met voeding, medicatie, klachten, sport, slaap en hartslag. Ook je vrije tekst is dan leesbaar voor OpenAI. Voor Claude en Codex gelden de rechten hieronder.",
+      "canTitle": "Wat Claude en Codex kunnen met toestemming",
+      "c1": "Samenvattingen lezen: glucose over een periode, wat er rond een training gebeurde, sport en herstel, en je gezondheidsregistraties.",
+      "c2": "Je Suunto-gegevens ophalen en in Glidepath zetten.",
+      "c3": "Een maaltijd, recept, product of gezondheidsregistratie voorstellen uit wat jij zegt, een gelogde maaltijd verbeteren of een gezondere variant van een recept maken. Jij bevestigt of gooit weg op Vandaag.",
+      "c4": "Uitleggen wat een cijfer betekent of patronen in je eigen gegevens beschrijven.",
+      "cannotTitle": "Wat je assistent niet doet",
+      "n1": "Geen insuline-, correctie- of behandeladvies. Wat je aanpast, bespreek je met je diabetesteam.",
+      "n2": "Zelf iets opslaan in je logboek zonder jouw bevestiging.",
+      "n3": "De alarmen van je sensor vervangen.",
+      "setupTitle": "Koppelen en beheren",
+      "setup": "Kopieer bij Gegevens het MCP-adres en gebruik OAuth in ChatGPT. Controleer of je teruggaat naar chatgpt.com. Kies bij een bestaande koppeling Opnieuw verbinden om je keuze te wijzigen. Vernieuw daarna de tools. Bij Gegevens kun je de toegang intrekken.",
+      "examplesTitle": "Voorbeelden om te vragen",
+      "e1": "Hoe was mijn tijd in bereik de afgelopen 14 dagen, vergeleken met de twee weken daarvoor?",
+      "e2": "Wat deed mijn glucose tijdens en na mijn rit van zaterdag?",
+      "e3": "Haal mijn Suunto-gegevens van deze week op.",
+      "e4": "Zet in mijn logboek dat ik me vandaag moe voelde, een 2 uit 5.",
+      "e5": "Ik at vanavond om half zeven chili, maar met 150 gram rijst in plaats van 200. Zet dat klaar.",
+      "e6": "Zoek een recept voor linzensoep en maak een variant met meer eiwit en minder koolhydraten."
+    },
+    "glossary": {
+      "title": "Woordenlijst",
+      "summary": "Begrippen en afkortingen, in het Nederlands en Engels.",
+      "intro": "De begrippen die je in Glidepath en in rapporten van je zorgverlener tegenkomt, met de Nederlandse en de Engelse naam.",
+      "note": "De standaardgrenzen volgen de internationale consensus. Je persoonlijke doelen spreek je af met je diabetesteam."
+    },
+    "agp": {
+      "title": "Zo lees je het glucoseprofiel (AGP)",
+      "summary": "Wat de lijn en de banden in het glucoseprofiel betekenen.",
+      "body": "Het glucoseprofiel legt al je dagen uit een periode op elkaar, alsof het één dag is. Zo zie je op welke tijden van de dag je glucose meestal hoog, laag of wisselend is.\n\nDe donkere lijn is de mediaan: de helft van je waarden op dat tijdstip ligt eronder, de helft erboven. De donkere band (25–75%) laat zien waar de middelste helft van je waarden ligt. De lichte band laat de spreiding zien zonder de uitschieters.",
+      "stepsTitle": "Stap voor stap",
+      "s1": "Kijk eerst of er genoeg gegevens zijn: bij weinig sensordekking zegt het profiel minder.",
+      "s2": "Volg de mediaan: ligt die meestal tussen {low} en {high} {unit}?",
+      "s3": "Kijk naar de breedte van de banden: een smalle band betekent dat je dagen op elkaar lijken, een brede band dat ze verschillen.",
+      "s4": "Let op tijden waarop de onderkant van de band onder {low} {unit} komt: daar komen lage waarden voor.",
+      "s5": "Zoek tijden waarop de band omhoog gaat, bijvoorbeeld na maaltijden, en bespreek die met je diabetesteam.",
+      "pro": "Per half uur van de dag (48 blokken) over alle sensorwaarden in de periode: mediaan (p50), interkwartielbereik (p25–p75) en p10–p90. Percentielen met de inclusieve methode (lineaire interpolatie). Het standaard-AGP (Bergenstal et al., Diabetes Care 2018) toont p5–p95 als buitenste band; Glidepath toont p10–p90. Lokale tijd in de ingestelde tijdzone. Battelino et al. 2019 adviseert minstens 14 dagen met ten minste 70% sensordekking."
+    },
+    "calc": {
+      "title": "Hoe Glidepath rekent",
+      "summary": "Glucosebron, percentages, GMI, ochtendwaarde en reactie na een moment.",
+      "intro": "Glidepath rekent met vaste, naspeurbare regels, zodat je de cijfers zelf kunt naleggen. Hieronder staan ze precies.",
+      "items": {
+        "source": {
+          "term": "Glucosebron",
+          "text": "Sensorwaarden per 15 minuten uit LibreView, aangevuld met LibreLinkUp waar de export nog niet komt. Geen sensordata in een periode? Dan rekent het dashboard met je vingerprikken uit het logboek."
+        },
+        "shares": {
+          "term": "Percentages",
+          "text": "Aandeel van de metingen (gaten tellen niet mee). Sensordekking = gemeten kwartieren gedeeld door de verstreken kwartieren van de periode (zomer-/wintertijddag 92 of 100). Oordelen als ‘boven het doel’ alleen bij minstens 70% dekking; beste en slechtste dag alleen uit afgesloten dagen met genoeg metingen."
+        },
+        "gmi": {
+          "term": "GMI",
+          "text": "12,71 + 4,70587 × gemiddelde (mmol/mol), Bergenstal 2018. Alleen getoond bij minstens 14 dagen en 70% dekking."
+        },
+        "morning": {
+          "term": "Ochtendwaarde",
+          "text": "Gemiddelde sensorwaarde in het ochtendvenster uit Instellingen, alleen vóór het eerste gelogde eten. Geen echte nuchtere meting."
+        },
+        "duplicates": {
+          "term": "Dubbele metingen",
+          "text": "Liggen twee bronnen binnen 5 minuten, dan telt één waarde. Verschillen ze meer dan {delta} {unit}, dan tellen ze niet mee en meldt het dashboard dat."
+        },
+        "reaction": {
+          "term": "Reactie na een moment",
+          "text": "Start = gemiddelde van 20 min voor tot 5 min na. Piek en laagste binnen het venster uit Instellingen. Eten met ander eten binnen 1,5 uur ervoor of erna ‘overlapt’ en telt niet mee in gemiddelden, net als momenten met minder dan 90 minuten metingen erna."
+        },
+        "kind": {
+          "term": "Soort moment",
+          "text": "Libre-insuline is Insuline; een Libre-eetregel is altijd Maaltijd; notities met woorden als oefening, hardlopen, wandelen worden Beweging, met ontbijt, lunch, gegeten Maaltijd."
+        },
+        "double": {
+          "term": "Dubbel tellen",
+          "text": "Vul je een Libre-moment aan, dan tellen jouw KH en insuline in plaats van die uit Libre. Log je alles dubbel, zet ‘KH en insuline uit de Libre-app meetellen’ uit. Je hoeft een training van je horloge niet ook in de Libre-app te registreren. Glidepath toont de beschikbare sensormetingen op basis van de trainingstijd. Dubbele regels? Kies ‘Samenvoegen’ in het Logboek. ‘Loskoppelen’ toont alle bronnen weer apart. Bij een passende training van je horloge binnen een uur tellen de minuten van je eigen invoer maar één keer mee."
+        },
+        "carbs": {
+          "term": "Koolhydraten",
+          "text": "Bevestigd = door jou ingevuld of uit een complete maaltijd. ‘≥’ = ondergrens, omdat een ingrediënt geen KH-waarde had. Voorstellen tellen niet mee in totalen."
+        },
+        "complement": {
+          "term": "Aanvullen van een Libre-moment",
+          "text": "Een aanvulling hangt direct aan het Libre-moment (aan het id van de bronregel). Een nieuwe import verschuift daardoor niets en de Libre-regel zelf blijft ongewijzigd."
+        },
+        "snapshot": {
+          "term": "Vastgelegde koolhydraten",
+          "text": "Kies je een maaltijd, dan bewaart Glidepath de samenstelling en KH van dat moment. Een recept later aanpassen of verwijderen verandert je geschiedenis niet."
+        },
+        "dayParts": {
+          "term": "Dagdelen",
+          "text": "Op lokale tijd: vóór 05:00 tussendoor, 05:00–10:30 ontbijt, 10:30–15:00 lunch, 16:30–20:30 avondeten, overige tijden tussendoor."
+        }
+      }
+    },
+    "consult": {
+      "title": "Je consult voorbereiden",
+      "summary": "Wat je meeneemt en welke vragen je kunt stellen.",
+      "body": "Een consult met je diabetesverpleegkundige of internist gaat beter als je je gegevens bij de hand hebt en je vragen vooraf opschrijft.",
+      "bringTitle": "Neem mee",
+      "b1": "Het rapport van de laatste 14 dagen (tijd in bereik, glucoseprofiel, GMI en variatie op één pagina).",
+      "b2": "Momenten of dagen die je opvielen, met wat je toen at, deed of voelde.",
+      "b3": "Je huidige instellingen: grenzen en, als je de rekenhulp gebruikt, je KH-ratio’s en correctiefactoren.",
+      "questionsTitle": "Vragen die je kunt stellen",
+      "q1": "Welke doelen voor tijd in bereik en tijd onder bereik passen bij mij?",
+      "q2": "Kloppen de grenzen in mijn Instellingen met wat we hebben afgesproken?",
+      "q3": "Wat valt je op in mijn glucoseprofiel, en op welke tijden?",
+      "q4": "Zijn mijn KH-ratio’s en correctiefactoren nog actueel?",
+      "q5": "Wat zie je rond mijn trainingen en in de nacht?",
+      "q6": "Wat wil je dat ik tot het volgende consult bijhoud?",
+      "note": "Glidepath geeft geen behandeladvies. Wat je aanpast, bespreek je met je diabetesteam."
+    },
+    "safety": {
+      "title": "Let op",
+      "summary": "Wat Glidepath wel en niet is, en hoe de rekenhulp werkt.",
+      "notice": "Glidepath is een persoonlijk hulpmiddel om bij te houden en patronen te zien, geen medisch hulpmiddel. Het vervangt de alarmen van je sensor niet. KH-waarden zijn indicatief; het etiket is leidend. Je insulinedosis, KH-ratio en correctiefactor stem je af met je diabetesteam.",
+      "doseTitle": "Rekenhulp dosis",
+      "dose": "De rekenhulp voor een dosis staat standaard uit. Aangezet rekent hij KH ÷ KH-ratio + (glucose − streefwaarde) ÷ correctiefactor, afgerond op je pen-stap, met je eigen waarden. Actieve insuline wordt niet afgetrokken maar als waarschuwing getoond. Hij geeft geen getal zonder glucosewaarde, als je vingerprik of een sensorwaarde rond dat moment onder je laaggrens ligt (nooit lager dan {floor}), als het moment meer dan 30 minuten van nu af ligt, als je KH niet als compleet hebt bevestigd, als er onbevestigde insuline uit de Libre-app in de werkingsduur staat, of als de uitkomst boven je maximum komt.",
+      "lag": "Sensorglucose loopt enkele minuten achter op bloedglucose, bij snelle veranderingen (zoals tijdens inspanning) meer."
+    },
+    "privacy": {
+      "title": "Privacy en je gegevens",
+      "summary": "Waar je gegevens staan, wie erbij kan, exporteren en verwijderen.",
+      "intro": "Glidepath is gemaakt voor één persoon. Je gegevens staan op je eigen server, niet bij een app-bedrijf.",
+      "items": {
+        "where": {
+          "term": "Waar het staat",
+          "text": "Op je eigen server (VPS). De app is alleen bereikbaar na inloggen via Cloudflare Access met je eigen account."
+        },
+        "originals": {
+          "term": "Originelen blijven bewaard",
+          "text": "Elk ingelezen bestand wordt ongewijzigd bewaard, met de import als herkomst. Aanvullingen en correcties staan ernaast; het origineel wordt nooit overschreven."
+        },
+        "external": {
+          "term": "Wat de server verlaat",
+          "text": "Standaard niets met gezondheidswaarden, behalve wat je zelf aanzet: LibreLinkUp haalt waarden op bij Abbott, en je assistent leest wat je vraagt. Zoeken in NEVO en fotoanalyse op je apparaat blijven lokaal."
+        },
+        "ai": {
+          "term": "Maaltijdassistent via AI",
+          "text": "Alleen als je dit bij Instellingen aanzet. Dan gaan de gerechtnaam en een verkleinde foto naar OpenAI of Anthropic. Je servies en wegingen gaan niet mee. Tijdelijke AI-schattingen worden versleuteld bewaard, zijn 30 dagen bruikbaar en kun je wissen."
+        },
+        "export": {
+          "term": "Exporteren",
+          "text": "Bij Gegevens download je alles, of een periode, als één leesbaar JSON-bestand. Toegangsgegevens gaan nooit mee."
+        },
+        "delete": {
+          "term": "Definitief verwijderen",
+          "text": "Bij Gegevens zie je eerst wat er van een periode weg zou gaan; daarna kun je het definitief verwijderen. Dat kun je in Glidepath niet ongedaan maken. Back-ups, LibreView, Suunto, Garmin en gesprekken met je assistent vallen erbuiten."
+        }
+      }
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "summary": "Oude waarde, dubbele maaltijd, geen GMI, ontbrekende training en meer.",
+      "intro": "Korte antwoorden op wat het vaakst opvalt.",
+      "items": {
+        "stale": {
+          "q": "Mijn laatste glucosewaarde is oud.",
+          "a": "LibreLinkUp haalt periodiek op, dus de laatste waarde kan tientallen minuten oud zijn. Kijk bij Gegevens → Status of er een fout staat. Voor een beslissing op dit moment is je sensor-app leidend."
+        },
+        "double": {
+          "q": "Een maaltijd of insuline staat dubbel.",
+          "a": "Waarschijnlijk staat hij in de Libre-app én als losse regel in het Logboek. Vul liever het Libre-moment aan. Log je bewust alles dubbel, zet dan bij Instellingen ‘KH en insuline uit de Libre-app meetellen’ uit."
+        },
+        "gmi": {
+          "q": "Ik zie geen GMI.",
+          "a": "GMI verschijnt pas bij minstens 14 dagen met minstens 70% sensordekking. Kies een langere periode of wacht tot er meer gegevens zijn."
+        },
+        "excluded": {
+          "q": "Een moment is ‘niet meegeteld’.",
+          "a": "Er waren te weinig sensorwaarden erna (minder dan 90 minuten), of je at binnen 1,5 uur nog iets anders. Het moment staat er wel, maar telt niet mee in gemiddelden en ranglijsten."
+        },
+        "workout": {
+          "q": "Een training ontbreekt.",
+          "a": "Suunto-gegevens komen binnen via je assistent of een upload. Vraag je assistent om je Suunto-gegevens op te halen, of upload de workout bij Gegevens. Kijk bij Gegevens → Status wanneer de laatste sync was."
+        },
+        "noGlucose": {
+          "q": "Bij een training staat geen glucose.",
+          "a": "Glucose is er alleen voor de periode die in een export of via LibreLinkUp binnenkwam. Oudere trainingen hebben daardoor soms geen glucosecurve."
+        },
+        "lower": {
+          "q": "Wat betekent ‘≥’ bij koolhydraten?",
+          "a": "Minstens: een ingrediënt heeft nog geen KH-waarde. Vul die aan bij Ingrediënten, dan klopt het totaal."
+        },
+        "dose": {
+          "q": "De rekenhulp geeft geen getal.",
+          "a": "Dat is bewust. Hij geeft geen getal als je vingerprik of een sensorwaarde rond dat moment onder je laaggrens ligt, als er geen glucosewaarde is, als het moment meer dan 30 minuten van nu ligt, als je KH niet bevestigd zijn of als er onbevestigde insuline in de werkingsduur staat. De reden staat erbij."
+        },
+        "language": {
+          "q": "Hoe verander ik taal of eenheid?",
+          "a": "Bij Instellingen, bovenaan. De keuze geldt op al je apparaten."
+        },
+        "phone": {
+          "q": "Kan ik Glidepath als app op mijn iPhone zetten?",
+          "a": "Ja. Open Glidepath in Safari, kies Delen en dan ‘Zet op beginscherm’. Hij opent dan als losse app."
+        }
+      }
+    }
+  },
+  "glossary": {
+    "tir": {
+      "abbr": "TIR",
+      "nl": "Tijd in bereik",
+      "en": "Time in Range",
+      "meaning": "Aandeel van je sensorwaarden tussen {low} en {high} {unit}."
+    },
+    "tbr": {
+      "abbr": "TBR",
+      "nl": "Tijd onder bereik",
+      "en": "Time Below Range",
+      "meaning": "Aandeel onder {low} {unit}; apart geteld onder {veryLow} {unit} (zeer laag)."
+    },
+    "tar": {
+      "abbr": "TAR",
+      "nl": "Tijd boven bereik",
+      "en": "Time Above Range",
+      "meaning": "Aandeel boven {high} {unit}; apart geteld boven {veryHigh} {unit} (zeer hoog)."
+    },
+    "titr": {
+      "abbr": "TITR",
+      "nl": "Tijd in strak bereik",
+      "en": "Time in Tight Range",
+      "meaning": "Aandeel tussen {low} en {tight} {unit}: een strengere maatstaf dan tijd in bereik."
+    },
+    "gmi": {
+      "abbr": "GMI",
+      "nl": "Glucose Management Indicator",
+      "en": "Glucose Management Indicator",
+      "meaning": "Schatting van je HbA1c uit je gemiddelde sensorglucose; geen labwaarde."
+    },
+    "cv": {
+      "abbr": "CV",
+      "nl": "Variatie",
+      "en": "Variability (CV)",
+      "meaning": "Hoe sterk je glucose schommelt: standaarddeviatie gedeeld door het gemiddelde, in procenten."
+    },
+    "coverage": {
+      "abbr": "–",
+      "nl": "Sensordekking",
+      "en": "Sensor coverage",
+      "meaning": "Welk deel van de tijd je sensor waarden gaf; onder 70% zeggen de cijfers minder."
+    },
+    "agp": {
+      "abbr": "AGP",
+      "nl": "Glucoseprofiel",
+      "en": "Glucose profile (AGP)",
+      "meaning": "Al je dagen op elkaar gelegd: mediaan en spreiding per tijd van de dag."
+    },
+    "carbs": {
+      "abbr": "KH",
+      "nl": "Koolhydraten",
+      "en": "Carbohydrates (carbs)",
+      "meaning": "Koolhydraten in gram, uit je maaltijden of zelf ingevuld."
+    },
+    "units": {
+      "abbr": "EH",
+      "nl": "Eenheden insuline",
+      "en": "Units (U)",
+      "meaning": "Eenheden insuline, zoals je ze in je logboek of de Libre-app noteert."
+    },
+    "event": {
+      "abbr": "–",
+      "nl": "Moment",
+      "en": "Event",
+      "meaning": "Iets wat je logde op een tijdstip: maaltijd, insuline, beweging, notitie of meting."
+    },
+    "journal": {
+      "abbr": "–",
+      "nl": "Gezondheidsregistraties",
+      "en": "Health entries",
+      "meaning": "Gewicht, welzijn, klachten, stress en notities in je logboek."
+    },
+    "iob": {
+      "abbr": "IOB",
+      "nl": "Actieve insuline",
+      "en": "Insulin on Board",
+      "meaning": "Insuline die je eerder spoot en die nog werkt. Glidepath trekt die niet af, maar waarschuwt erbij."
+    },
+    "carbRatio": {
+      "abbr": "–",
+      "nl": "KH-ratio",
+      "en": "Insulin-to-carb ratio (ICR)",
+      "meaning": "Hoeveel gram koolhydraten één eenheid snelle insuline dekt. Een afspraak met je diabetesteam."
+    },
+    "isf": {
+      "abbr": "–",
+      "nl": "Correctiefactor",
+      "en": "Insulin sensitivity factor (ISF)",
+      "meaning": "Hoeveel {unit} je glucose ongeveer daalt per eenheid snelle insuline. Een afspraak met je diabetesteam."
+    },
+    "hrv": {
+      "abbr": "HRV",
+      "nl": "Hartslagvariabiliteit",
+      "en": "Heart rate variability",
+      "meaning": "Hoeveel de tijd tussen hartslagen varieert, gemeten door je horloge in de nacht. Hoger is meestal beter hersteld; vergelijk vooral met jezelf."
+    },
+    "resources": {
+      "abbr": "Dagelijkse bronnen",
+      "nl": "Dagelijkse bronnen",
+      "en": "Daily resources",
+      "meaning": "Je energie van nu volgens Suunto, van 0 tot 100%, als een batterij. Iets anders dan de herstelstatus in de Suunto-app, die naar je HRV en slaap van zeven dagen en je trainingsbalans kijkt."
+    },
+    "nevo": {
+      "abbr": "NEVO",
+      "nl": "Nederlands Voedingsstoffenbestand",
+      "en": "Dutch Food Composition Database",
+      "meaning": "Tabel van het RIVM met de voedingswaarden van Nederlandse producten. Glidepath gebruikt versie 2025/9.0."
+    },
+    "llu": {
+      "abbr": "LLU",
+      "nl": "LibreLinkUp",
+      "en": "LibreLinkUp",
+      "meaning": "App van Abbott om iemands glucose te volgen. Glidepath gebruikt een volgaccount om je recente sensorwaarden op te halen."
+    },
+    "mcp": {
+      "abbr": "MCP",
+      "nl": "Koppeling met je AI-assistent",
+      "en": "Model Context Protocol",
+      "meaning": "De manier waarop een AI-assistent zoals Claude veilig met Glidepath praat: alleen met de rechten die jij geeft."
+    }
+  },
+  "help": {
+    "intro": "Zoek hieronder op een woord, of kies een scherm of gids. Nieuw hier? Begin bij ‘Aan de slag’."
+  },
+  "startCta": {
+    "title": "Nieuw hier?",
+    "text": "In zes stappen van lege app naar een logboek dat bijloopt.",
+    "button": "Aan de slag"
+  },
+  "search": {
+    "label": "Zoek in de uitleg",
+    "placeholder": "Bijvoorbeeld GMI, dubbel, foto of LibreLinkUp",
+    "none": "Niets gevonden voor ‘{q}’. Probeer een ander woord of kijk in de Woordenlijst.",
+    "results": {
+      "one": "{count} resultaat",
+      "other": "{count} resultaten"
+    },
+    "kind": {
+      "screen": "Scherm",
+      "guide": "Gids",
+      "item": "Onderdeel",
+      "term": "Begrip"
+    }
+  },
+  "guideGroups": {
+    "begin": "Beginnen",
+    "understand": "Cijfers begrijpen",
+    "care": "Zorg, veiligheid en privacy",
+    "questions": "Vragen"
+  }
+}

@@ -1,0 +1,107 @@
+151|banana|banaan,bananen
+875|apple|appel,appels
+2748|pear|peer,peren
+148|strawberries|aardbei,aardbeien
+152|blueberries|blauwe bessen,blauwe bes
+161|raspberries|frambozen
+165|mandarin oranges|mandarijn,mandarijnen
+171|orange fruit|sinaasappel,sinaasappels
+150|pineapple|ananas
+160|grapes|druiven
+5120|kiwi fruit|kiwi,kiwis
+1105|watermelon|watermeloen
+692|mango|mango
+689|avocado|avocado
+246|sliced whole wheat bread|boterham,boterhammen,brood,volkorenbrood,volkoren brood,volkoren boterhammen,volkoren boterham
+2818|butter croissant|croissant,croissants
+227|dutch rusk|beschuit
+3325|puffed rice cake|rijstwafel,rijstwafels
+455|peanut butter|pindakaas
+513|slices of yellow gouda cheese|kaas,goudse kaas
+310|butter|boter,roomboter
+443|honey|honing
+213|rolled oats|havermout,havervlokken
+3050|oatmeal porridge|havermoutpap
+2809|muesli cereal|muesli
+5593|granola|granola,cruesli
+305|quark fresh cheese in a bowl|kwark,magere kwark,kwark mager
+1502|plain yogurt|yoghurt,yogurt
+5271|greek yogurt|griekse yoghurt,magere griekse yoghurt
+286|glass of milk|melk,halfvolle melk
+84|boiled eggs|ei,eieren,eitje,eitjes,gekookt ei,gekookte eieren
+1314|fried egg sunny side up|gebakken ei,gebakken eieren
+5321|scrambled eggs or omelet|omelet,roerei
+1391|cooked bacon strips|spek,bacon
+1551|grilled pork sausages|braadworst,gebakken braadworst
+197|baked beans in tomato sauce|witte bonen in tomatensaus
+207|mixed nuts|noten,gemengde noten
+204|peanuts|pindas,pinda
+3207|hummus|hummus,hoemoes
+601|olive oil|olijfolie
+60|sliced fresh tomatoes|tomaat,tomaten
+2739|cucumber|komkommer
+884|red bell pepper|rode paprika,paprika
+71|raw carrots|wortel,wortels,wortelen
+72|cooked carrots|gekookte wortels,gekookte wortelen
+1399|iceberg lettuce|ijsbergsla,sla
+920|cooked broccoli|broccoli,gekookte broccoli
+951|green beans|sperziebonen
+963|green peas|doperwten
+52|cooked spinach|spinazie
+57|sweet corn kernels|mais
+5609|sauteed mushrooms|champignons,gebakken champignons
+63|onion|ui,uien
+830|garlic cloves|knoflook
+658|cooked white rice|rijst,witte rijst,gekookte witte rijst,gekookte rijst,rijst gekookt
+1014|cooked brown rice|zilvervliesrijst,gekookte zilvervliesrijst
+3154|cooked quinoa|quinoa
+5539|couscous|couscous
+659|plain cooked pasta|pasta,macaroni,spaghetti,gekookte pasta
+2157|whole wheat pasta|volkoren pasta,volkorenpasta
+982|boiled potatoes|aardappelen,aardappels,aardappel,gekookte aardappelen,gekookte aardappels
+1457|roasted potatoes|gebakken aardappelen,gebakken aardappels
+121|mashed potatoes|aardappelpuree
+2112|slices of cooked orange sweet potato|zoete aardappel,zoete aardappelen
+2108|french fries|patat,friet,frietjes,frites
+1392|cooked chicken breast|kipfilet,kip,gegrilde kip,gebakken kipfilet
+1633|roasted chicken leg or drumstick|gebraden kip,kippenpoot,kipdrumstick
+1536|grilled beef steak|biefstuk,steak
+1390|beef meatballs|gehaktbal,gehaktballen
+1610|cooked salmon fillet|zalm,zalmfilet,bereide zalm
+1096|smoked salmon|gerookte zalm
+3070|tuna|tonijn
+3320|cooked shrimp|garnalen
+5519|tofu cubes|tofu
+5432|margherita pizza|pizza,pizza margherita
+5355|hamburger on a bun|hamburger,broodje hamburger
+5363|chicken wrap|wrap met kip,kipwrap
+5360|salmon sushi rolls|sushi
+5531|spaghetti bolognese|spaghetti bolognese,pasta bolognese
+5393|pasta carbonara|pasta carbonara
+1491|lasagna|lasagne
+471|fried rice with egg|nasi,nasi goreng
+5358|greek salad|griekse salade
+5532|chicken pasta salad|pastasalade met kip
+5062|tomato soup|tomatensoep
+326|dutch meat croquette|kroket
+467|pancakes|pannenkoek,pannenkoeken
+122|potato chips|chips
+431|milk chocolate bar|chocolade,melkchocolade
+5236|apple pie|appeltaart
+5237|slice of cake|cake
+5345|vanilla ice cream|vanille ijs,vanilleijs
+713|stroopwafel|stroopwafel,stroopwafels
+644|black coffee|koffie
+2476|cappuccino|cappuccino
+645|cup of tea|thee
+390|glass of beer|bier,pils
+15|cooked cauliflower|bloemkool
+198|almonds|amandel,amandelen
+206|walnut kernels|walnoot,walnoten
+229|crispbread crackers|cracker,crackers,knackebrod
+236|sliced brown bread|bruin brood,bruine boterhammen
+2351|sliced white bread|wit brood,witbrood,witte boterhammen
+0|empty plate or table without food|
+0|person or face|
+0|landscape or room or object that is not food|
+0|text document screenshot or food packaging|

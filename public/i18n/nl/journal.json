@@ -1,0 +1,186 @@
+{
+  "kicker": "Logboek",
+  "allDay": "Hele dag",
+  "illnessNote": "Wat merk je? (optioneel)",
+  "oneDay": "Laat de einddatum leeg voor één dag.",
+  "title": "Gewicht, welzijn en klachten",
+  "lead": "Wat je zelf bijhoudt naast je glucose en sport. Correcties bewaren altijd de vorige versie; verwijderen kun je terugdraaien.",
+  "until": "Tot en met",
+  "period": { "label": "Periode", "d30": "30 dagen", "d90": "90 dagen", "d365": "1 jaar" },
+  "toLogbook": "Naar Logboek van deze dag",
+  "toBody": "Lichaamssamenstelling of meer waarden? Gebruik Lichaam",
+  "dayInLogbook": "Logboek van deze dag",
+  "addKind": "+ {kind}",
+  "kind": {
+    "weight": "Gewicht",
+    "wellbeing": "Welzijn",
+    "symptom": "Klacht",
+    "stress": "Stress",
+    "note": "Notitie",
+    "meal": "Maaltijd",
+    "insulin": "Insuline",
+    "blood_pressure": "Bloeddruk"
+  },
+  "scale": {
+    "option": "{value} · {label}",
+    "score": { "1": "slecht", "2": "matig", "3": "gaat wel", "4": "goed", "5": "heel goed" },
+    "energy": { "1": "leeg", "2": "weinig", "3": "gemiddeld", "4": "goed", "5": "veel" },
+    "severity": { "1": "licht", "2": "merkbaar", "3": "flink", "4": "zwaar", "5": "heel zwaar" }
+  },
+  "describe": {
+    "weight": "{value} kg",
+    "score": "voelt: {label} ({value}/5)",
+    "energy": "energie: {label} ({value}/5)",
+    "severity": "ernst: {label} ({value}/5)",
+    "carbs": "{value} g KH",
+    "insulin": "{value} EH",
+    "insulinRapid": "{value} EH snelwerkend",
+    "insulinLong": "{value} EH langwerkend",
+    "bp": "{sys}/{dia} mmHg",
+    "pulse": "hartslag {value}",
+    "fat": "vet {value}%",
+    "body": { "one": "+{count} lichaamswaarde", "other": "+{count} lichaamswaarden" }
+  },
+  "insulinType": { "rapid": "snelwerkend", "long": "langwerkend" },
+  "unit": { "kg": "kg" },
+  "tile": {
+    "weight": "Gewicht",
+    "weightLast": "laatst gewogen {date}",
+    "weightNone": "nog niet gewogen in deze periode",
+    "change7": "Verschil 7 dagen",
+    "change7Sub": "t.o.v. weging een week eerder",
+    "change7None": "geen weging rond een week eerder",
+    "change30": "Verschil 30 dagen",
+    "change30Sub": "t.o.v. weging 30 dagen eerder",
+    "change30None": "geen weging rond 30 dagen eerder",
+    "wellbeing": "Welzijn",
+    "outOf5": "/ 5",
+    "wellbeingSub": { "one": "gemiddeld over {count} keer", "other": "gemiddeld over {count} keer" },
+    "wellbeingNone": "nog niets ingevuld",
+    "complaints": "Klachten",
+    "complaintDays": { "one": "{count} dag met een klacht", "other": "{count} dagen met een klacht" }
+  },
+  "chart": {
+    "title": "Gewicht",
+    "aria": "Gewicht per dag",
+    "dayMonth": "{d}-{m}",
+    "note": "Per dag telt de laatste weging. Dagen zonder weging worden niet ingevuld; de lijn verbindt alleen echte metingen."
+  },
+  "list": { "title": "Alles in deze periode" },
+  "empty": "Nog niets in deze periode. Begin met je gewicht of hoe je je voelt.",
+  "showDeleted": "Toon verwijderde regels",
+  "source": { "app": "Zelf ingevuld", "assistant": "Assistent, bevestigd" },
+  "corrected": "gecorrigeerd",
+  "deleted": "verwijderd",
+  "restore": "Terugzetten",
+  "correct": "Corrigeren",
+  "history": {
+    "summary": { "one": "{count} eerdere versie", "other": "{count} eerdere versies" },
+    "line": "{when} {action}; daarvoor: {before}",
+    "quoted": "“{text}”",
+    "action": { "edit": "gecorrigeerd", "delete": "verwijderd", "restore": "teruggezet" }
+  },
+  "field": {
+    "kind": "Wat",
+    "date": "Datum",
+    "time": "Tijd",
+    "text": "Tekst",
+    "weightKg": "Gewicht (kg)",
+    "score": "Hoe voel je je?",
+    "energy": "Energie",
+    "severity": "Ernst",
+    "carbsG": "KH (g)",
+    "insulinUnits": "Eenheden",
+    "insulinType": "Soort",
+    "systolic": "Bovendruk (mmHg)",
+    "diastolic": "Onderdruk (mmHg)",
+    "pulse": "Hartslag"
+  },
+  "placeholder": {
+    "weight": "Opmerking (optioneel), bijv. ochtend, nuchter",
+    "wellbeing": "Toelichting (optioneel)",
+    "symptom": "Wat voel je? Bijv. hoofdpijn, trillerig, misselijk",
+    "stress": "Waar komt het van?",
+    "note": "Notitie",
+    "meal": "Wat at je?",
+    "insulin": "Toelichting",
+    "blood_pressure": "Opmerking (optioneel), bijv. ochtend, linkerarm"
+  },
+  "editor": {
+    "titleNew": "Gezondheid vastleggen",
+    "titleEdit": "{kind} corrigeren",
+    "keepsVersion": "De huidige versie blijft bewaard onder ‘eerdere versies’."
+  },
+  "invalid": "Geen geldig getal bij: {fields}. Gebruik alleen cijfers, eventueel met een komma.",
+  "help": {
+    "intro": "Hier houd je bij wat niet uit je sensor of horloge komt: gewicht, hoe je je voelt, klachten, stress en notities. Je kunt alles corrigeren; de vorige versie blijft bewaard en verwijderen kun je terugzetten.",
+    "screen": {
+      "title": "Gezondheid over deze periode",
+      "what": "Je eigen registraties, bevestigde voorstellen, Libre en je horloge staan op één tijdlijn. Gewicht, bloeddruk en welzijn krijgen geen glucosereactie.",
+      "read": "Kies in het Logboek een periode van meerdere dagen en open Gezondheid over deze periode. Daar zie je je gewicht, welzijn en het aantal klachten.",
+      "watch": "Ook voorstellen van je assistent die je hebt bevestigd staan hier. Klopt er iets niet, dan corrigeer je het hier.",
+      "calc": "GET /api/v1/journal?from&to (lokale dagen) geeft de regels en een gewichtsamenvatting. Elke correctie, verwijdering en terugzetting bewaart de versie ervóór (journal_revision). Verwijderen verbergt een regel overal: schermen, totalen, momenten, de rekenhulp en de assistent.",
+      "limits": "Nog geen trends van welzijn of klachten tegen glucose, slaap of training; alleen aantallen en gemiddelden. Definitief wissen gaat via Gegevens, niet hier.",
+      "source": "Eigen invoer (bron app) en bevestigde voorstellen van een AI-assistent via MCP (bron mcp_proposal). Zie docs/journal.md."
+    },
+    "kinds": {
+      "title": "Gezondheidsregistraties",
+      "what": "Je eigen registraties, bevestigde voorstellen, Libre en je horloge staan op één tijdlijn. Gewicht, bloeddruk en welzijn krijgen geen glucosereactie.",
+      "read": "Kies een dag of periode. Zoek op tekst of soort. Tik op Bewerken of de prullenbak bij je eigen registratie. Met Aanvullen voeg je iets toe aan Libre of je horloge.",
+      "watch": "Bij gewicht is het getal verplicht, bij welzijn hoe je je voelt. Bij klacht, stress en notitie schrijf je kort wat er was.",
+      "calc": "weight: weightKg 25–300 (verplicht); wellbeing: score 1–5 (verplicht), energy 1–5; symptom en stress: severity 1–5; note: geen waarden; meal: carbsG 0–500; insulin: insulinUnits 0–100, insulinType rapid of long. Tekst max. 500 tekens, verplicht behalve bij gewicht en welzijn. Waarden die niet bij de soort horen en tekst in een getalveld worden geweigerd.",
+      "source": "validateData in src/journal.ts, dezelfde regels voor app en assistent."
+    },
+    "scales": {
+      "title": "Schalen 1 tot 5",
+      "what": "Hoe je je voelt, je energie en de ernst van een klacht of stress geef je een cijfer van 1 tot 5.",
+      "read": "Voelen: 1 slecht, 2 matig, 3 gaat wel, 4 goed, 5 heel goed. Energie: 1 leeg tot 5 veel. Ernst: 1 licht tot 5 heel zwaar.",
+      "watch": "Kies wat voor jou op dat moment klopt. Het gaat om je eigen verloop, niet om een vergelijking met anderen.",
+      "limits": "Eigen schaal van Glidepath, geen gevalideerde vragenlijst."
+    },
+    "weight": {
+      "title": "Gewicht",
+      "what": "Je laatste weging in de gekozen periode.",
+      "read": "Eronder staat de datum van die weging.",
+      "calc": "Per lokale dag telt de laatste weging (meerdere per dag zouden kleding en eten als trend laten zien)."
+    },
+    "change": {
+      "title": "Verschil 7 en 30 dagen",
+      "what": "Hoeveel je laatste gewicht verschilt met een weging ongeveer een week of 30 dagen eerder.",
+      "read": "Een plus is zwaarder, een min lichter.",
+      "watch": "Woog je toen niet, dan staat er een streepje. Er wordt nooit iets geschat.",
+      "calc": "Laatste daggewicht in de periode min het laatste daggewicht op of vóór 7 (of 30) dagen eerder, tot 12 uur later en tot 7 dagen ouder. Er wordt tot 31 dagen vóór de periode teruggekeken."
+    },
+    "wellbeing": {
+      "title": "Welzijn",
+      "what": "Het gemiddelde van hoe je je voelde, op de schaal 1 tot 5, in de gekozen periode.",
+      "read": "Eronder staat hoe vaak je het invulde.",
+      "calc": "Rekenkundig gemiddelde van score over alle niet-verwijderde welzijnsregels in de periode; energie telt niet mee."
+    },
+    "complaints": {
+      "title": "Klachten",
+      "what": "Hoeveel klachten je noteerde in de gekozen periode, en op hoeveel dagen.",
+      "calc": "Aantal niet-verwijderde regels van de soort klacht; stress telt niet mee."
+    },
+    "weightChart": {
+      "title": "Gewicht per dag",
+      "what": "Je gewicht over de gekozen periode, één punt per dag waarop je woog.",
+      "read": "De lijn verbindt alleen echte wegingen. Dagen zonder weging worden niet ingevuld.",
+      "calc": "Laatste weging per lokale dag; de grafiek verschijnt vanaf twee wegingen."
+    },
+    "list": {
+      "title": "Alles in deze periode",
+      "what": "Gezondheidsregistraties staan tussen je andere momenten. Elke regel heeft een bron en een tijdstip.",
+      "read": "‘Zelf ingevuld’ typte je in de app; ‘Assistent, bevestigd’ is een voorstel van je assistent dat jij hebt goedgekeurd. ‘gecorrigeerd’ betekent dat er een eerdere versie is.",
+      "watch": "Je kunt deze registratie ook later terugzetten via Logboek → Meer opties → Toon verwijderde regels."
+    },
+    "history": {
+      "title": "Correcties en terugzetten",
+      "what": "Bij elke correctie, verwijdering of terugzetting bewaart Glidepath hoe de regel ervóór was. Zo raak je nooit het origineel kwijt.",
+      "read": "Klap ‘eerdere versies’ open: je ziet wanneer er iets veranderde en hoe de regel daarvoor was.",
+      "watch": "Je kunt deze registratie ook later terugzetten via Logboek → Meer opties → Toon verwijderde regels.",
+      "calc": "Elke edit, delete en restore schrijft de vorige versie naar journal_revision (before_json), nieuwste eerst. Het oorspronkelijke voorstel van de assistent blijft ongewijzigd, ook na een correctie. De export bevat journal_revision.",
+      "limits": "De geschiedenis geldt voor gezondheidsregistraties, notities en bevestigde voorstellen. Gewone logboekmomenten kun je na verwijderen 30 seconden terugzetten."
+    }
+  }
+}

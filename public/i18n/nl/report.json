@@ -1,0 +1,117 @@
+{
+  "confirmClear": "Dit lokale concept definitief wissen?",
+  "clear": "Concept wissen",
+  "legacy": "Ouder lokaal concept zonder periode · alleen voor jou",
+  "includeNotes": "Deze tekst tonen in het afdrukvoorbeeld en de afdruk",
+  "journalLimit": "De laadlimiet is bereikt. Er kunnen oudere regels ontbreken.",
+  "journalScope": "Nieuwste {shown} van {total} geladen regels. Maximaal 40 zichtbaar en in de afdruk.",
+  "retry": "Opnieuw proberen",
+  "journalEmpty": "Geen gezondheidsregistraties van de genoemde soorten in deze periode.",
+  "journalError": "Gezondheidsnotities niet geladen. Dit rapport is onvolledig.",
+  "endDate": "Tot en met",
+  "personalNote": "Alle grafieken en percentages gebruiken jouw ingestelde grenzen. Algemene doelen worden hier niet toegepast.",
+  "personal": "Eigen grenzen",
+  "kicker": "Rapport voor je consult",
+  "title": "{from} – {to} ({days} dagen)",
+  "subtitle": "Glucose in {unit} · gemaakt op {created} · Glidepath, persoonlijk logboek",
+  "period": "Periode",
+  "periods": { "last7": "7 dagen", "last28": "28 dagen", "last14": "14 dagen", "last30": "30 dagen", "last90": "90 dagen" },
+  "includeJournal": "Gezondheidsnotities tonen",
+  "consult": "Consultmodus",
+  "leaveConsult": "Consultmodus uit",
+  "print": "Afdrukken of PDF",
+  "lowCoverage": "Minder dan 70% sensordekking: de percentages zijn niet representatief voor de hele periode.",
+  "metricsTitle": "Kerncijfers",
+  "metricsNote": "Doelen zijn de algemene internationale consensus (Battelino e.a., Diabetes Care 2019). Persoonlijke doelen spreek je af met je diabetesteam.",
+  "col": { "metric": "Maat", "value": "Waarde", "target": "Algemeen doel" },
+  "metric": {
+    "coverage": "Sensordekking",
+    "mean": "Gemiddelde glucose",
+    "gmi": "GMI",
+    "cv": "Variatie (CV)",
+    "veryHigh": "Zeer hoog",
+    "high": "Boven bereik (totaal)",
+    "inRange": "Tijd in bereik",
+    "low": "Onder bereik (totaal)",
+    "veryLow": "Zeer laag"
+  },
+  "target": {
+    "coverage": "≥ 70% van de tijd",
+    "cv": "≤ 36%",
+    "veryHigh": "< 5% boven {limit}",
+    "high": "< 25% boven bereik",
+    "inRange": "> 70% tussen {low} en {high}",
+    "low": "< 4% onder {limit}",
+    "veryLow": "< 1% onder {limit}"
+  },
+  "tirTitle": "Tijd in bereik",
+  "agpTitle": "Glucoseprofiel (AGP)",
+  "agpNote": "Alle dagen over elkaar per half uur: mediaan, 25–75% en 10–90% van de waarden. Glidepath toont 10–90%, het standaard AGP-rapport 5–95%.",
+  "perDayTitle": "Per dag: gemiddelde glucose en tijd in bereik",
+  "perDayAria": "Gemiddelde glucose en tijd in bereik per dag",
+  "insightsTitle": "Wat opvalt",
+  "risesTitle": "Grootste stijgingen na eten",
+  "risesNone": "Geen losse eetmomenten met sensordata in deze periode.",
+  "journalTitle": "Gezondheid (klachten, stress, welzijn, gewicht, notities)",
+  "journalNone": "Geen gezondheidsregistraties in deze periode.",
+  "notesTitle": "Wat ik wil bespreken",
+  "notesPlaceholder": "Vragen en punten voor je zorgverlener",
+  "notesHint": "Alleen op dit apparaat bewaard, niet op de server.",
+  "footer": "Glidepath is een persoonlijk logboek, geen medisch hulpmiddel. Sensorwaarden uit LibreView en LibreLinkUp; Glidepath is niet gevalideerd tegen het officiële LibreView-rapport.",
+  "help": {
+    "coverage": {
+      "title": "Sensordekking",
+      "what": "Hoeveel van de tijd er sensorwaarden zijn.",
+      "read": "Onder 70% zeggen de andere cijfers minder over de hele periode.",
+      "calc": "Gemeten kwartieren gedeeld door de verstreken kwartieren van de periode (96 per dag, 92 of 100 op een dag met zomer-/wintertijd).",
+      "source": "Consensus: minimaal 70% van 14 dagen (Battelino e.a., Diabetes Care 2019)."
+    },
+    "gmi": {
+      "title": "GMI",
+      "what": "Een schatting van je HbA1c op basis van het gemiddelde van de sensor.",
+      "read": "Kan afwijken van je HbA1c uit het lab; dat verschil is normaal.",
+      "calc": "GMI (mmol/mol) = 12,71 + 4,70587 × gemiddelde (mmol/L); GMI (%) = 3,31 + 0,02392 × gemiddelde (mg/dL). Alleen bij minstens 14 dagen en 70% dekking.",
+      "source": "Bergenstal e.a., Diabetes Care 2018 (doi 10.2337/dc18-1581)."
+    },
+    "cv": {
+      "title": "Variatie (CV)",
+      "what": "Hoeveel je glucose schommelt ten opzichte van het gemiddelde.",
+      "read": "Lager is rustiger. Het zegt niets over het niveau zelf.",
+      "calc": "CV = standaarddeviatie / gemiddelde van de sensorwaarden in de periode.",
+      "source": "Consensus: ≤ 36% (Battelino e.a., Diabetes Care 2019)."
+    },
+    "inRange": {
+      "title": "Tijd in bereik",
+      "what": "Deel van de gemeten tijd binnen je doelbereik.",
+      "read": "Lees samen met tijd onder bereik: veel tijd in bereik met veel lage waarden is niet hetzelfde als zonder.",
+      "calc": "Aandeel van de sensorwaarden (gaten tellen niet mee) tussen de grenzen uit Instellingen.",
+      "source": "Battelino e.a., Diabetes Care 2019 (doi 10.2337/dci19-0028)."
+    },
+    "low": {
+      "title": "Onder bereik",
+      "what": "Deel van de gemeten tijd onder je ondergrens, inclusief zeer laag.",
+      "watch": "Bespreek lage waarden altijd met je diabetesteam.",
+      "calc": "Aandeel van de sensorwaarden onder de ondergrens uit Instellingen."
+    },
+    "veryLow": {
+      "title": "Zeer laag",
+      "what": "Deel van de gemeten tijd onder de grens voor zeer laag (standaard 3,0 mmol/L, 54 mg/dL).",
+      "calc": "Aandeel van de sensorwaarden onder de grens uit Instellingen."
+    },
+    "high": {
+      "title": "Boven bereik",
+      "what": "Deel van de gemeten tijd boven je bovengrens, inclusief zeer hoog.",
+      "calc": "Aandeel van de sensorwaarden boven de bovengrens uit Instellingen."
+    },
+    "veryHigh": {
+      "title": "Zeer hoog",
+      "what": "Deel van de gemeten tijd boven de grens voor zeer hoog (standaard 13,9 mmol/L, 250 mg/dL).",
+      "calc": "Aandeel van de sensorwaarden boven de grens uit Instellingen."
+    },
+    "mean": {
+      "title": "Gemiddelde glucose",
+      "what": "Het gemiddelde van alle sensorwaarden in de periode.",
+      "read": "Een goed gemiddelde kan lage en hoge waarden verbergen; kijk ook naar de verdeling."
+    }
+  }
+}

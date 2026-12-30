@@ -1,0 +1,186 @@
+{
+  "allDay": "All day",
+  "illnessNote": "How do you feel? (optional)",
+  "oneDay": "For a single day, leave the end date blank.",
+  "kicker": "Log",
+  "title": "Weight, wellbeing and symptoms",
+  "lead": "What you keep track of alongside your glucose and exercise. Corrections always keep the previous version; deleting can be undone.",
+  "until": "Up to and including",
+  "period": { "label": "Period", "d30": "30 days", "d90": "90 days", "d365": "1 year" },
+  "toLogbook": "To the Log for this day",
+  "toBody": "Body composition or more values? Use Body",
+  "dayInLogbook": "Log for this day",
+  "addKind": "+ {kind}",
+  "kind": {
+    "weight": "Weight",
+    "wellbeing": "Wellbeing",
+    "symptom": "Symptom",
+    "stress": "Stress",
+    "note": "Note",
+    "meal": "Meal",
+    "insulin": "Insulin",
+    "blood_pressure": "Blood pressure"
+  },
+  "scale": {
+    "option": "{value} · {label}",
+    "score": { "1": "bad", "2": "poor", "3": "okay", "4": "good", "5": "very good" },
+    "energy": { "1": "empty", "2": "low", "3": "average", "4": "good", "5": "lots" },
+    "severity": { "1": "mild", "2": "noticeable", "3": "considerable", "4": "severe", "5": "very severe" }
+  },
+  "describe": {
+    "weight": "{value} kg",
+    "score": "feeling: {label} ({value}/5)",
+    "energy": "energy: {label} ({value}/5)",
+    "severity": "severity: {label} ({value}/5)",
+    "carbs": "{value} g carbs",
+    "insulin": "{value} U",
+    "insulinRapid": "{value} U rapid-acting",
+    "insulinLong": "{value} U long-acting",
+    "bp": "{sys}/{dia} mmHg",
+    "pulse": "pulse {value}",
+    "fat": "fat {value}%",
+    "body": { "one": "+{count} body value", "other": "+{count} body values" }
+  },
+  "insulinType": { "rapid": "rapid-acting", "long": "long-acting" },
+  "unit": { "kg": "kg" },
+  "tile": {
+    "weight": "Weight",
+    "weightLast": "last weighed {date}",
+    "weightNone": "not weighed in this period yet",
+    "change7": "Change over 7 days",
+    "change7Sub": "compared with a weighing a week earlier",
+    "change7None": "no weighing around a week earlier",
+    "change30": "Change over 30 days",
+    "change30Sub": "compared with a weighing 30 days earlier",
+    "change30None": "no weighing around 30 days earlier",
+    "wellbeing": "Wellbeing",
+    "outOf5": "/ 5",
+    "wellbeingSub": { "one": "average of {count} entry", "other": "average of {count} entries" },
+    "wellbeingNone": "nothing entered yet",
+    "complaints": "Symptoms",
+    "complaintDays": { "one": "{count} day with a symptom", "other": "{count} days with a symptom" }
+  },
+  "chart": {
+    "title": "Weight",
+    "aria": "Weight per day",
+    "dayMonth": "{d}/{m}",
+    "note": "The last weighing of each day counts. Days without a weighing are not filled in; the line only connects real measurements."
+  },
+  "list": { "title": "Everything in this period" },
+  "empty": "Nothing in this period yet. Start with your weight or how you feel.",
+  "showDeleted": "Show deleted entries",
+  "source": { "app": "Entered yourself", "assistant": "Assistant, confirmed" },
+  "corrected": "corrected",
+  "deleted": "deleted",
+  "restore": "Restore",
+  "correct": "Correct",
+  "history": {
+    "summary": { "one": "{count} earlier version", "other": "{count} earlier versions" },
+    "line": "{when} {action}; before: {before}",
+    "quoted": "“{text}”",
+    "action": { "edit": "corrected", "delete": "deleted", "restore": "restored" }
+  },
+  "field": {
+    "kind": "What",
+    "date": "Date",
+    "time": "Time",
+    "text": "Text",
+    "weightKg": "Weight (kg)",
+    "score": "How do you feel?",
+    "energy": "Energy",
+    "severity": "Severity",
+    "carbsG": "Carbs (g)",
+    "insulinUnits": "Units",
+    "insulinType": "Type",
+    "systolic": "Systolic (mmHg)",
+    "diastolic": "Diastolic (mmHg)",
+    "pulse": "Pulse"
+  },
+  "placeholder": {
+    "weight": "Comment (optional), e.g. morning, fasting",
+    "wellbeing": "Explanation (optional)",
+    "symptom": "What do you feel? E.g. headache, shaky, nauseous",
+    "stress": "Where does it come from?",
+    "note": "Note",
+    "meal": "What did you eat?",
+    "insulin": "Explanation",
+    "blood_pressure": "Note (optional), e.g. morning, left arm"
+  },
+  "editor": {
+    "titleNew": "Log health",
+    "titleEdit": "Correct {kind}",
+    "keepsVersion": "The current version is kept under ‘earlier versions’."
+  },
+  "invalid": "Not a valid number: {fields}. Use digits only, with a decimal point or comma if needed.",
+  "help": {
+    "intro": "Here you keep track of what does not come from your sensor or watch: weight, how you feel, symptoms, stress and notes. You can correct anything; the previous version is kept and deleting can be undone.",
+    "screen": {
+      "title": "Health over this period",
+      "what": "Your own entries, confirmed proposals, Libre and your watch share one timeline. Weight, blood pressure and wellbeing have no glucose response attached.",
+      "read": "In Log, choose a period of several days and open Health over this period for weight, wellbeing and symptom counts.",
+      "watch": "Suggestions from your assistant that you confirmed are here too. If something is wrong, correct it here.",
+      "calc": "GET /api/v1/journal?from&to (local days) returns the entries and a weight summary. Every correction, deletion and restore keeps the version before it (journal_revision). Deleting hides an entry everywhere: screens, totals, events, the dose calculator and the assistant.",
+      "limits": "No trends of wellbeing or symptoms against glucose, sleep or training yet; only counts and averages. Permanent removal goes through Data, not here.",
+      "source": "Your own input (source app) and confirmed suggestions from an AI assistant via MCP (source mcp_proposal). See docs/journal.md."
+    },
+    "kinds": {
+      "title": "Health entries",
+      "what": "Your own entries, confirmed proposals, Libre and your watch share one timeline. Weight, blood pressure and wellbeing have no glucose response attached.",
+      "read": "Pick a day or period. Search by text or type. Edit your own entries or tap the bin. Use Add details to add information to Libre or your watch.",
+      "watch": "For weight the number is required, for wellbeing how you feel. For symptom, stress and note, write briefly what happened.",
+      "calc": "weight: weightKg 25–300 (required); wellbeing: score 1–5 (required), energy 1–5; symptom and stress: severity 1–5; note: no values; meal: carbsG 0–500; insulin: insulinUnits 0–100, insulinType rapid or long. Text max. 500 characters, required except for weight and wellbeing. Values that do not belong to the kind and text in a number field are refused.",
+      "source": "validateData in src/journal.ts, the same rules for the app and the assistant."
+    },
+    "scales": {
+      "title": "Scales from 1 to 5",
+      "what": "How you feel, your energy and the severity of a symptom or stress get a score from 1 to 5.",
+      "read": "Feeling: 1 bad, 2 poor, 3 okay, 4 good, 5 very good. Energy: 1 empty to 5 lots. Severity: 1 mild to 5 very severe.",
+      "watch": "Choose what is right for you at that moment. It is about your own course over time, not a comparison with others.",
+      "limits": "Glidepath's own scale, not a validated questionnaire."
+    },
+    "weight": {
+      "title": "Weight",
+      "what": "Your latest weighing in the chosen period.",
+      "read": "The date of that weighing is shown below it.",
+      "calc": "Per local day the last weighing counts (several per day would show clothing and meals as a trend)."
+    },
+    "change": {
+      "title": "Change over 7 and 30 days",
+      "what": "How much your latest weight differs from a weighing about a week or 30 days earlier.",
+      "read": "Plus is heavier, minus is lighter.",
+      "watch": "If you did not weigh yourself then, a dash is shown. Nothing is ever estimated.",
+      "calc": "Last daily weight in the period minus the last daily weight on or before 7 (or 30) days earlier, up to 12 hours later and up to 7 days older. It looks back up to 31 days before the period."
+    },
+    "wellbeing": {
+      "title": "Wellbeing",
+      "what": "The average of how you felt, on the 1 to 5 scale, in the chosen period.",
+      "read": "Below it is how often you filled it in.",
+      "calc": "Arithmetic mean of score over all non-deleted wellbeing entries in the period; energy is not included."
+    },
+    "complaints": {
+      "title": "Symptoms",
+      "what": "How many symptoms you noted in the chosen period, and on how many days.",
+      "calc": "Number of non-deleted entries of kind symptom; stress is not included."
+    },
+    "weightChart": {
+      "title": "Weight per day",
+      "what": "Your weight over the chosen period, one point per day you weighed yourself.",
+      "read": "The line only connects real weighings. Days without a weighing are not filled in.",
+      "calc": "Last weighing per local day; the chart appears from two weighings."
+    },
+    "list": {
+      "title": "Everything in this period",
+      "what": "Health entries appear alongside other events. Each record has a source and time.",
+      "read": "‘Entered yourself’ was typed in the app; ‘Assistant, confirmed’ is a suggestion from your assistant that you approved. ‘corrected’ means there is an earlier version.",
+      "watch": "You can restore this entry later in Log → More options → Show deleted entries."
+    },
+    "history": {
+      "title": "Corrections and restoring",
+      "what": "With every correction, deletion or restore, Glidepath keeps how the entry was before. So you never lose the original.",
+      "read": "Open ‘earlier versions’: you see when something changed and what the entry was like before.",
+      "watch": "You can restore this entry later in Log → More options → Show deleted entries.",
+      "calc": "Every edit, delete and restore writes the previous version to journal_revision (before_json), newest first. The assistant's original suggestion stays unchanged, even after a correction. The export includes journal_revision.",
+      "limits": "History covers health entries, notes and confirmed proposals. Regular log entries have a 30-second undo window after deletion."
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "kicker": "Body",
+  "title": "Weight, body composition and blood pressure",
+  "lead": "Your weighings with everything your scale or a body analysis measures, plus your blood pressure. Derived values such as BMI are worked out by Glidepath.",
+  "period": {
+    "label": "Period",
+    "d90": "90 days",
+    "d365": "1 year"
+  },
+  "addMeasurement": "+ Measurement",
+  "addBloodPressure": "+ Blood pressure",
+  "correct": "Correct",
+  "decimal": ".",
+  "invalid": "Not a valid number: {fields}. Use digits only, with a decimal point if needed.",
+  "unit": {
+    "kg": "kg",
+    "%": "%",
+    "kcal": "kcal",
+    "years": "years",
+    "bpm": "bpm",
+    "cm": "cm",
+    "deg": "°",
+    "kgm2": "kg/m²",
+    "lminm2": "L/min/m²",
+    "index": ""
+  },
+  "metric": {
+    "weightKg": "Weight",
+    "bmi": "BMI",
+    "fatPct": "Body fat",
+    "fatMassKg": "Fat mass",
+    "fatFreeMassKg": "Fat-free mass",
+    "muscleMassKg": "Muscle mass",
+    "muscleRatePct": "Muscle share",
+    "skeletalMuscleKg": "Skeletal muscle mass",
+    "skeletalMusclePct": "Skeletal muscle",
+    "boneMassKg": "Bone mass",
+    "proteinPct": "Protein",
+    "proteinKg": "Protein mass",
+    "waterPct": "Body water",
+    "waterKg": "Body water mass",
+    "ecwKg": "Extracellular water (ECW)",
+    "icwKg": "Intracellular water (ICW)",
+    "ecwPct": "ECW/TBW",
+    "subcutaneousFatPct": "Subcutaneous fat",
+    "visceralFat": "Visceral fat",
+    "metabolicAge": "Metabolic age",
+    "bmrKcal": "Basal metabolic rate (BMR)",
+    "phaseAngle": "Phase angle",
+    "ffmi": "Fat-free mass index",
+    "smi": "Limb muscle index",
+    "waistCm": "Waist",
+    "waistToHeight": "Waist-to-height",
+    "hipCm": "Hip",
+    "waistToHip": "Waist-to-hip",
+    "heartRateBpm": "Heart rate (scale)",
+    "cardiacIndex": "Cardiac index",
+    "muscleArmRKg": "Muscle right arm",
+    "muscleArmLKg": "Muscle left arm",
+    "muscleLegRKg": "Muscle right leg",
+    "muscleLegLKg": "Muscle left leg",
+    "muscleTrunkKg": "Muscle trunk",
+    "fatArmRKg": "Fat right arm",
+    "fatArmLKg": "Fat left arm",
+    "fatLegRKg": "Fat right leg",
+    "fatLegLKg": "Fat left leg",
+    "fatTrunkKg": "Fat trunk"
+  },
+  "status": {
+    "low": "Low",
+    "ok": "Healthy",
+    "high": "Raised",
+    "veryHigh": "High",
+    "age": {
+      "ok": "Not older",
+      "high": "Older than your age",
+      "low": "Younger",
+      "veryHigh": "Older than your age"
+    },
+    "bp": {
+      "ok": "Not raised",
+      "high": "Raised",
+      "veryHigh": "Hypertension range",
+      "low": "Low"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "edit": "Edit",
+    "age": "Age",
+    "ageValue": "{age} years",
+    "height": "Height (cm)",
+    "sex": "Sex",
+    "sexValue": {
+      "male": "male",
+      "female": "female"
+    },
+    "target": "Target weight (kg)",
+    "healthy": "Healthy weight for your height",
+    "birthDate": "Date of birth",
+    "missing": "Add your height, date of birth and sex: Glidepath then works out your BMI and picks the right reference ranges.",
+    "why": "Height is needed for BMI and indexes, age and sex for the body fat reference. Everything stays on your own server."
+  },
+  "goal": {
+    "toLose": "{kg} kg to go to your target.",
+    "toGain": "{kg} kg to gain to your target.",
+    "reached": "Target reached.",
+    "since": "Since the first weighing in this period: {kg} kg.",
+    "aria": "{pct}% of the way to your target"
+  },
+  "latest": {
+    "title": "Latest measurement",
+    "empty": "No weighing in this period yet. Start with ‘+ Measurement’.",
+    "when": "{when}",
+    "whenDevice": "{when} · {device}",
+    "compared": "Changes compared with {date}, same device.",
+    "derived": "derived",
+    "showTrend": "Show trend",
+    "note": "Tap a tile for its trend. Statuses are indicative adult references, not a diagnosis. Green change: the good direction."
+  },
+  "trend": {
+    "title": "Trend",
+    "metric": "Value",
+    "device": "Device",
+    "allDevices": "All devices",
+    "dayMonth": "{m}/{d}",
+    "target": "target",
+    "aria": "Trend of {metric}",
+    "few": "Too few measurements for a line yet (at least two).",
+    "note": "Compare body composition within one device only: a home scale and an analysis at a sports clinic measure differently. Weigh at the same time of day, preferably before eating."
+  },
+  "segments": {
+    "title": "Per body part",
+    "right": "Right",
+    "left": "Left",
+    "diff": "Difference",
+    "muscle": {
+      "arm": "Muscle arms",
+      "leg": "Muscle legs",
+      "trunk": "Muscle trunk"
+    },
+    "fat": {
+      "arm": "Fat arms",
+      "leg": "Fat legs",
+      "trunk": "Fat trunk"
+    }
+  },
+  "bp": {
+    "title": "Blood pressure",
+    "empty": "No blood pressure in this period yet. Measuring at home? Add it with ‘+ Blood pressure’.",
+    "last": "Latest",
+    "average": "Average",
+    "count": {
+      "one": "over {count} reading",
+      "other": "over {count} readings"
+    },
+    "pulse": "Pulse",
+    "pulseSub": "average while measuring",
+    "aria": "Systolic per reading",
+    "list": "All readings",
+    "systolic": "Systolic (mmHg)",
+    "diastolic": "Diastolic (mmHg)",
+    "newTitle": "Add blood pressure",
+    "editTitle": "Correct blood pressure",
+    "textPlaceholder": "E.g. morning, left arm, after 5 min rest",
+    "note": "One reading says little. Measure twice in the morning and evening for a week after five minutes of rest; the average counts. Thresholds per the ESC 2024 guideline. Discuss values with your doctor."
+  },
+  "history": {
+    "title": "All weighings",
+    "when": "When",
+    "device": "Device",
+    "note": "Your previous versions are saved. You can restore this entry later in Log → More options → Show deleted entries."
+  },
+  "group": {
+    "fat": "Fat",
+    "muscle": "Muscle, bone and protein",
+    "water": "Water",
+    "metabolism": "Metabolism",
+    "size": "Circumference",
+    "heart": "Heart (scale)",
+    "segments": "Per body part (professional analysis)"
+  },
+  "form": {
+    "newTitle": "Add measurement",
+    "editTitle": "Correct measurement",
+    "lead": "Only weight is required. Fill in what your scale or report shows; BMI, fat mass and indexes are worked out by Glidepath.",
+    "date": "Date",
+    "time": "Time",
+    "device": "Device",
+    "devicePlaceholder": "E.g. Home scale",
+    "text": "Note",
+    "textPlaceholder": "E.g. before breakfast, after training"
+  },
+  "paste": {
+    "title": "Paste text from your scale app",
+    "how": "On iPhone: open the screenshot, hold your finger on the text, choose ‘Select All’ and ‘Copy’, then paste here. Glidepath finds the values on your phone; nothing is sent anywhere. Check the fields afterwards.",
+    "placeholder": "Weight 82.4 kg  Body fat 21.5 %  Muscle mass 61.0 kg …",
+    "fill": "Fill in the fields",
+    "found": {
+      "one": "{count} value found. Check the fields and save.",
+      "other": "{count} values found. Check the fields and save."
+    },
+    "none": "No values found. Type them yourself, or send the screenshot to your assistant: it can prepare the measurement as a proposal."
+  },
+  "help": {
+    "intro": "Your weighings with body composition and your blood pressure in one place. On top your profile and the latest measurement with a status per value, below that the trend, per body part, blood pressure and all weighings.",
+    "profile": {
+      "title": "Profile",
+      "what": "Your height, date of birth, sex and target weight.",
+      "read": "Healthy weight is the weight at a BMI of 18.5 to 25 for your height.",
+      "watch": "BMI ignores muscle: with a lot of muscle it reads higher. So look at fat % and waist too.",
+      "calc": "Age follows from the date of birth on the day of the measurement. Healthy weight = 18.5 × H² to 24.9 × H² (H in m).",
+      "source": "WHO adult BMI classes."
+    },
+    "latest": {
+      "title": "Latest measurement",
+      "what": "All values of your latest weighing, measured and derived.",
+      "read": "‘derived’ means Glidepath worked it out from other values. The coloured bar and label give an indicative status; the number below is the change since the previous measurement on the same device.",
+      "watch": "Hydration, food and exercise shift fat % and muscle day to day. Look at the trend over weeks, not one reading.",
+      "calc": "BMI = weight/H². Fat mass = weight × fat %. Fat-free mass = weight − fat mass. Muscle share = muscle mass/weight. FFMI = fat-free mass/H². Limb muscle index = arm+leg muscle/H². ECW/TBW = ECW/(ECW+ICW). Measured values always win.",
+      "limits": "Statuses only where a known adult reference exists: BMI (WHO), fat % by age and sex (Gallagher 2000), visceral fat (Tanita rating: 1–12 healthy), waist-to-height (below 0.5 healthy). Other brands may use their own visceral fat scale.",
+      "source": "Bio-impedance (BIA) estimates composition from resistance; it depends on device, hydration and time of day."
+    },
+    "trend": {
+      "title": "Trend",
+      "what": "One value over time, one point per measurement.",
+      "read": "Pick the value and, if needed, the device. For weight your target shows as a dashed line.",
+      "watch": "Compare weight across devices, composition only within one device."
+    },
+    "segments": {
+      "title": "Per body part",
+      "what": "Muscle and fat mass per arm, leg and trunk, from a professional analysis (e.g. Tanita MC-780).",
+      "read": "The difference shows how far left and right differ.",
+      "calc": "Difference = |right − left| / the larger of the two."
+    },
+    "bp": {
+      "title": "Blood pressure",
+      "what": "Your blood pressure readings: latest, average and the systolic trend.",
+      "read": "Below 120/70 not raised, up to 139/89 raised, from 140/90 the hypertension range.",
+      "watch": "With diabetes blood pressure matters extra for heart, kidneys and eyes. Discuss your average with your doctor.",
+      "source": "ESC 2024 guideline on elevated blood pressure and hypertension."
+    },
+    "history": {
+      "title": "All weighings",
+      "what": "All weighings in the chosen period, newest first, with the main values."
+    },
+    "paste": {
+      "title": "Paste from your scale app",
+      "what": "Fastest way to copy twenty values: copy the text from a screenshot and paste it.",
+      "read": "Glidepath recognises Dutch and English names from most scale apps and the Tanita report. Anything not found you fill in yourself.",
+      "watch": "Check the fields before saving. Alternative: send the screenshot to your assistant (via the Glidepath connection); it prepares the measurement as a proposal you confirm."
+    }
+  }
+}

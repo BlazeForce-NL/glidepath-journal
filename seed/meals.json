@@ -1,0 +1,179 @@
+{
+ "source": "example meals",
+ "meals": [
+  {
+   "name": "Ontbijt havermout",
+   "items": [
+    {
+     "ingredient": "Havermout (droog)",
+     "grams": 50
+    },
+    {
+     "ingredient": "Melk halfvol",
+     "grams": 200
+    },
+    {
+     "ingredient": "Banaan",
+     "grams": 120
+    },
+    {
+     "ingredient": "Blauwe bessen",
+     "grams": 50
+    }
+   ]
+  },
+  {
+   "name": "Lunch 2 boterhammen kaas",
+   "items": [
+    {
+     "ingredient": "Volkorenbrood",
+     "grams": 70
+    },
+    {
+     "ingredient": "Roomboter / halvarine",
+     "grams": 10
+    },
+    {
+     "ingredient": "Kaas (48+)",
+     "grams": 40
+    },
+    {
+     "ingredient": "Appel",
+     "grams": 150
+    }
+   ]
+  },
+  {
+   "name": "Pasta bolognese",
+   "items": [
+    {
+     "ingredient": "Pasta (gekookt)",
+     "grams": 200
+    },
+    {
+     "ingredient": "Rundergehakt",
+     "grams": 100
+    },
+    {
+     "ingredient": "Tomatensaus (pasta)",
+     "grams": 150
+    },
+    {
+     "ingredient": "Ui",
+     "grams": 50
+    },
+    {
+     "ingredient": "Wortel",
+     "grams": 75
+    }
+   ]
+  },
+  {
+   "name": "Rijst met kip en broccoli",
+   "items": [
+    {
+     "ingredient": "Witte rijst (gekookt)",
+     "grams": 180
+    },
+    {
+     "ingredient": "Kipfilet",
+     "grams": 120
+    },
+    {
+     "ingredient": "Broccoli",
+     "grams": 200
+    },
+    {
+     "ingredient": "Olijfolie",
+     "grams": 10
+    }
+   ]
+  },
+  {
+   "name": "Kwark met fruit",
+   "items": [
+    {
+     "ingredient": "Kwark mager",
+     "grams": 150
+    },
+    {
+     "ingredient": "Aardbeien",
+     "grams": 100
+    },
+    {
+     "ingredient": "Honing",
+     "grams": 10
+    }
+   ]
+  },
+  {
+   "name": "Yoghurt met muesli",
+   "items": [
+    {
+     "ingredient": "Yoghurt naturel",
+     "grams": 200
+    },
+    {
+     "ingredient": "Muesli",
+     "grams": 45
+    }
+   ]
+  },
+  {
+   "name": "Omelet met brood",
+   "items": [
+    {
+     "ingredient": "Ei",
+     "grams": 100
+    },
+    {
+     "ingredient": "Volkorenbrood",
+     "grams": 70
+    }
+   ]
+  },
+  {
+   "name": "Brood met pindakaas",
+   "items": [
+    {
+     "ingredient": "Volkorenbrood",
+     "grams": 70
+    },
+    {
+     "ingredient": "Pindakaas",
+     "grams": 20
+    }
+   ]
+  },
+  {
+   "name": "Rijst met gehakt en ui",
+   "items": [
+    {
+     "ingredient": "Witte rijst (gekookt)",
+     "grams": 180
+    },
+    {
+     "ingredient": "Rundergehakt",
+     "grams": 100
+    },
+    {
+     "ingredient": "Ui",
+     "grams": 50
+    }
+   ]
+  },
+  {
+   "name": "Pasta met tomatensaus",
+   "items": [
+    {
+     "ingredient": "Pasta (gekookt)",
+     "grams": 200
+    },
+    {
+     "ingredient": "Tomatensaus (pasta)",
+     "grams": 150
+    }
+   ]
+  }
+ ]
+}

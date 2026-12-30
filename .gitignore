@@ -1,0 +1,22 @@
+# Real health data exports must never be committed.
+data/local/
+*.fit
+export.zip
+export.xml
+export_cda.xml
+apple_health_export/
+
+# OS / editor
+output/playwright/
+.DS_Store
+.vscode/
+.idea/
+
+# Node
+node_modules/
+public/vision/
+.next/
+dist/
+.env
+.env.*
+!.env.example

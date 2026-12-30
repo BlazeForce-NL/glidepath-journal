@@ -1,0 +1,126 @@
+{
+  "elapsed": "Including pauses {time}",
+  "endUnknown": "End estimated from active time. Pauses unknown.",
+  "kicker": "Workouts",
+  "title": "Workout and recovery",
+  "intro": "Choose a watch workout and see your sensor glucose and heart rate before, during and after it.",
+  "picker": {
+    "label": "Workout",
+    "noGlucose": "no glucose"
+  },
+  "window": {
+    "before": "Before",
+    "after": "After",
+    "minutes": {
+      "one": "{count} min",
+      "other": "{count} min"
+    },
+    "hours": {
+      "one": "{count} hour",
+      "other": "{count} hours"
+    }
+  },
+  "duration": {
+    "hm": "{h} h {m} min",
+    "m": "{m} min"
+  },
+  "tile": {
+    "sport": "Workout",
+    "sportDefault": "Workout",
+    "duration": "Duration",
+    "avgHr": "Avg. heart rate during",
+    "glucose": "Glucose start → end"
+  },
+  "noData": "no data",
+  "chart": {
+    "title": "Glucose and heart rate",
+    "aria": "Glucose and heart rate around the workout",
+    "bpm": "bpm"
+  },
+  "readout": {
+    "hint": "Tap or move over the chart for values.",
+    "historic": "historic {value} ({time})",
+    "scan": "scan {value} ({time})",
+    "hr": "heart rate {bpm} bpm"
+  },
+  "legend": {
+    "historic": "Glucose, historic (15 min)",
+    "scan": "Glucose, scan",
+    "hr": "Heart rate",
+    "target": "Target range",
+    "activity": "Workout"
+  },
+  "notes": {
+    "timeZones": "Glucose times are derived from local time without an offset (assumed time zone: {zones}). Heart rate times have an explicit offset.",
+    "dst": {
+      "one": "{count} glucose reading falls in a daylight saving time change and was converted using an assumption.",
+      "other": "{count} glucose readings fall in a daylight saving time change and were converted using an assumption."
+    },
+    "llu": {
+      "one": "{count} glucose value comes from LibreLinkUp and fills a gap in the LibreView export.",
+      "other": "{count} glucose values come from LibreLinkUp and fill gaps in the LibreView export."
+    },
+    "noGlucose": "No glucose readings in this window. Has the LibreView export for this period been imported?",
+    "noHr": "No heart rate data for this workout.",
+    "hrDuplicates": {
+      "one": "{count} heart rate sample shares a timestamp with another sample; shown as the mean per {s} s.",
+      "other": "{count} heart rate samples share a timestamp with another sample; shown as the mean per {s} s."
+    },
+    "hrGap": "Largest gap in heart rate data: {s} s. Lines are broken at gaps; nothing is filled in."
+  },
+  "empty": {
+    "title": "No workouts yet.",
+    "text": "Add a LibreView export (CSV) and a watch workout under",
+    "link": "Data",
+    "how": "LibreView: libreview.com, Glucose History, Export. Suunto: through the Suunto connector with Claude, a Suunto bundle or the workout JSON from the Suunto app. Garmin: connect it under Settings."
+  },
+  "loadFailed": "Loading failed ({detail}). Please try again.",
+  "lagNote": "During exercise, sensor glucose lags further behind blood glucose: a drop in your blood may have started earlier than the chart shows.",
+  "help": {
+    "intro": "One watch workout with your sensor glucose and heart rate in the same chart. Choose how much time before and after you want to see, and tap the chart for the values at that moment.",
+    "screen": {
+      "title": "Workouts",
+      "what": "Your sensor glucose and the heart rate from your watch around one workout, on one timeline.",
+      "read": "The orange area is the workout, the green area your target range. The thick line with dots is your glucose every 15 minutes, the thin light line is scans, the red line your heart rate (right axis).",
+      "watch": "Glucose can fall during and for hours after exercise. Your sensor then lags further behind. If in doubt, do a finger-prick test.",
+      "calc": "Glucose: LibreView historic values, gaps filled with LibreLinkUp values (only when there is no historic value within 15 min); scans separately. Heart rate: mean per 5 seconds of the workout's samples. Lines are broken at gaps larger than 20 min (historic), 5 min (scan) or 30 s (heart rate); nothing is interpolated.",
+      "limits": "Libre times are local device times without an offset and are converted with an assumed time zone; around a daylight saving time change that is an assumption. Watch times have an explicit UTC offset. Small shifts between the two clocks are possible. Sensor (interstitial) glucose lags a few minutes behind blood glucose, more during rapid changes.",
+      "source": "LibreView export, LibreLinkUp, Suunto (workout JSON or connection), Garmin (connection)."
+    },
+    "chart": {
+      "title": "Glucose and heart rate",
+      "what": "Your glucose (left axis, in your chosen unit) and heart rate (right axis, beats per minute) on the same timeline.",
+      "read": "Move over or tap the chart: below it you see the time, the nearest glucose value and your heart rate.",
+      "watch": "A drop in the chart may have started earlier in your blood than the sensor shows.",
+      "calc": "The time axis is local time using the workout's UTC offset. Glucose (stored in UTC after conversion with the assumed time zone) and heart rate (UTC from your watch) share the same UTC timeline. The ‘before’ and ‘after’ windows count from the start and from the end. The readout below the chart shows the nearest historic value within 10 min, scan within 3 min and heart rate within 30 s. Target range = your limits from Settings.",
+      "limits": "No correction for sensor lag: the lines show the time of measurement, not the moment your blood glucose was at that level. A missing glucose or heart rate period stays empty."
+    },
+    "window": {
+      "title": "Window",
+      "what": "How much time before the start and after the end of the workout you see.",
+      "calc": "30 min to 4 hours, remembered in this browser. The server allows up to 24 hours."
+    },
+    "sport": {
+      "title": "Workout",
+      "what": "The type of workout according to your watch, with date and start time in local time."
+    },
+    "duration": {
+      "title": "Duration",
+      "what": "How long the workout lasted, with the energy used according to your watch.",
+      "limits": "Energy is an estimate by the watch."
+    },
+    "avgHr": {
+      "title": "Average heart rate",
+      "what": "Your average heart rate between start and end.",
+      "calc": "Mean of the 5-second means within the workout.",
+      "limits": "An estimate by your watch or chest strap, not a medical measurement."
+    },
+    "glucose": {
+      "title": "Glucose start → end",
+      "what": "The first and last historic glucose value within the workout.",
+      "read": "A quick comparison. Sport & recovery uses a mean around start and end and is therefore more stable.",
+      "calc": "First and last value (historic, including LibreLinkUp fill-in) with a time between the start and end of the workout.",
+      "limits": "With values every 15 minutes, the first value can be up to a quarter of an hour after the start. Sensor glucose lags behind blood glucose."
+    }
+  }
+}

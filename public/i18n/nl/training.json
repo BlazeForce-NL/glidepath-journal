@@ -1,0 +1,126 @@
+{
+  "elapsed": "Inclusief pauzes {time}",
+  "endUnknown": "Eindtijd afgeleid uit actieve duur. Pauzes onbekend.",
+  "kicker": "Trainingen",
+  "title": "Training en herstel",
+  "intro": "Kies een training van je horloge en zie je sensorglucose en hartslag ervoor, tijdens en erna.",
+  "picker": {
+    "label": "Training",
+    "noGlucose": "geen glucose"
+  },
+  "window": {
+    "before": "Voor",
+    "after": "Na",
+    "minutes": {
+      "one": "{count} min",
+      "other": "{count} min"
+    },
+    "hours": {
+      "one": "{count} uur",
+      "other": "{count} uur"
+    }
+  },
+  "duration": {
+    "hm": "{h} u {m} min",
+    "m": "{m} min"
+  },
+  "tile": {
+    "sport": "Training",
+    "sportDefault": "Training",
+    "duration": "Duur",
+    "avgHr": "Gem. hartslag tijdens",
+    "glucose": "Glucose begin → eind"
+  },
+  "noData": "geen data",
+  "chart": {
+    "title": "Glucose en hartslag",
+    "aria": "Glucose en hartslag rond de training",
+    "bpm": "bpm"
+  },
+  "readout": {
+    "hint": "Tik of beweeg over de grafiek voor waarden.",
+    "historic": "historisch {value} ({time})",
+    "scan": "scan {value} ({time})",
+    "hr": "hartslag {bpm} bpm"
+  },
+  "legend": {
+    "historic": "Glucose, historisch (15 min)",
+    "scan": "Glucose, scan",
+    "hr": "Hartslag",
+    "target": "Doelbereik",
+    "activity": "Training"
+  },
+  "notes": {
+    "timeZones": "Glucosetijden zijn afgeleid van lokale tijd zonder offset (aangenomen tijdzone: {zones}). Hartslagtijden hebben een expliciete offset.",
+    "dst": {
+      "one": "{count} glucosemeting valt in een zomer/wintertijd-overgang en is met een aanname omgerekend.",
+      "other": "{count} glucosemetingen vallen in een zomer/wintertijd-overgang en zijn met een aanname omgerekend."
+    },
+    "llu": {
+      "one": "{count} glucosewaarde komt van LibreLinkUp en vult een gat in de LibreView-export.",
+      "other": "{count} glucosewaarden komen van LibreLinkUp en vullen gaten in de LibreView-export."
+    },
+    "noGlucose": "Geen glucosemetingen in dit venster. Is de LibreView-export van deze periode geïmporteerd?",
+    "noHr": "Geen hartslagdata bij deze training.",
+    "hrDuplicates": {
+      "one": "{count} hartslagsample deelt een tijdstip met een ander sample; getoond als gemiddelde per {s} s.",
+      "other": "{count} hartslagsamples delen een tijdstip met een ander sample; getoond als gemiddelde per {s} s."
+    },
+    "hrGap": "Grootste gat in hartslagdata: {s} s. Lijnen worden bij gaten onderbroken, er wordt niets ingevuld."
+  },
+  "empty": {
+    "title": "Nog geen trainingen.",
+    "text": "Voeg een LibreView-export (CSV) en een training van je horloge toe bij",
+    "link": "Gegevens",
+    "how": "LibreView: libreview.com, Glucosegeschiedenis, Exporteren. Suunto: via de Suunto-koppeling met Claude, een Suunto-bundel of de workout-JSON uit de Suunto-app. Garmin: koppelen bij Instellingen."
+  },
+  "loadFailed": "Laden mislukt ({detail}). Probeer het opnieuw.",
+  "lagNote": "Bij inspanning loopt sensorglucose extra achter op bloedglucose: een daling in je bloed kan al eerder begonnen zijn dan de grafiek laat zien.",
+  "help": {
+    "intro": "Eén training van je horloge met je sensorglucose en hartslag in dezelfde grafiek. Kies hoeveel tijd ervoor en erna je wilt zien en tik in de grafiek voor de waarden op dat moment.",
+    "screen": {
+      "title": "Trainingen",
+      "what": "Je sensorglucose en de hartslag van je horloge rond één training, op één tijdlijn.",
+      "read": "Het oranje vlak is de training, het groene vlak je doelbereik. De dikke lijn met punten is je glucose per 15 minuten, de dunne lichte lijn zijn scans, de rode lijn je hartslag (as rechts).",
+      "watch": "Glucose kan tijdens en uren na inspanning dalen. Je sensor loopt dan extra achter. Twijfel je, prik dan je vinger.",
+      "calc": "Glucose: LibreView-historiewaarden, gaten aangevuld met LibreLinkUp-waarden (alleen als er binnen 15 min geen historiewaarde is); scans apart. Hartslag: gemiddelde per 5 seconden van de samples van de training. Lijnen worden onderbroken bij gaten groter dan 20 min (historie), 5 min (scan) of 30 s (hartslag); er wordt niets geïnterpoleerd.",
+      "limits": "Libre-tijden zijn lokale apparaattijden zonder offset en worden met een aangenomen tijdzone omgerekend; rond de zomer/wintertijdovergang is dat een aanname. Horlogetijden hebben een expliciete UTC-offset. Kleine verschuivingen tussen beide klokken zijn mogelijk. Sensorglucose (interstitieel) loopt enkele minuten achter op bloedglucose, bij snelle veranderingen meer.",
+      "source": "LibreView-export, LibreLinkUp, Suunto (workout-JSON of koppeling), Garmin (koppeling)."
+    },
+    "chart": {
+      "title": "Glucose en hartslag",
+      "what": "Je glucose (as links, in je gekozen eenheid) en hartslag (as rechts, slagen per minuut) op dezelfde tijdlijn.",
+      "read": "Beweeg of tik in de grafiek: onder de grafiek staan dan de tijd, de dichtstbijzijnde glucosewaarde en je hartslag.",
+      "watch": "Een daling in de grafiek kan in je bloed al eerder begonnen zijn dan de sensor laat zien.",
+      "calc": "De tijdas is lokale tijd met de UTC-offset van de training. Glucose (opgeslagen in UTC na omrekening met de aangenomen tijdzone) en hartslag (UTC van je horloge) liggen op dezelfde UTC-tijdlijn. In het venster ‘voor’ en ‘na’ telt alles vanaf de start en vanaf het einde. De meetwaarde onder de grafiek toont de dichtstbijzijnde historiewaarde binnen 10 min, scan binnen 3 min en hartslag binnen 30 s. Doelbereik = je grenzen uit Instellingen.",
+      "limits": "Geen correctie voor de vertraging van de sensor: de lijnen tonen het tijdstip van meten, niet het moment waarop je bloedglucose zo was. Een ontbrekende glucose- of hartslagperiode blijft leeg."
+    },
+    "window": {
+      "title": "Venster",
+      "what": "Hoeveel tijd vóór de start en na het einde van de training je ziet.",
+      "calc": "30 min tot 4 uur, onthouden in deze browser. De server staat maximaal 24 uur toe."
+    },
+    "sport": {
+      "title": "Training",
+      "what": "De soort training volgens je horloge, met datum en starttijd in lokale tijd."
+    },
+    "duration": {
+      "title": "Duur",
+      "what": "Hoe lang de training duurde, met de verbruikte energie volgens je horloge.",
+      "limits": "Energie is een schatting van het horloge."
+    },
+    "avgHr": {
+      "title": "Gemiddelde hartslag",
+      "what": "Je gemiddelde hartslag tussen start en einde.",
+      "calc": "Gemiddelde van de 5-secondengemiddelden binnen de training.",
+      "limits": "Schatting van je horloge of borstband, geen medische meting."
+    },
+    "glucose": {
+      "title": "Glucose begin → eind",
+      "what": "De eerste en laatste glucose-historiewaarde binnen de training.",
+      "read": "Een snelle vergelijking. Sport & herstel gebruikt een gemiddelde rond start en einde en is daardoor stabieler.",
+      "calc": "Eerste en laatste waarde (historie, inclusief LibreLinkUp-aanvulling) met een tijdstip tussen start en einde van de training.",
+      "limits": "Met waarden per 15 minuten kan de eerste waarde tot een kwartier na de start liggen. Sensorglucose loopt achter op bloedglucose."
+    }
+  }
+}

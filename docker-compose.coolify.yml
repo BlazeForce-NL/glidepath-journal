@@ -1,0 +1,57 @@
+# Glidepath on Coolify, public domain behind Cloudflare Access.
+# See docs/deployment-coolify.md. No host ports: Coolify's proxy (Traefik)
+# routes the domain to port 3000 over the internal Docker network.
+services:
+  glidepath:
+    build: .
+    restart: unless-stopped
+    expose:
+      - "3000"
+    environment:
+      GLIDEPATH_REQUIRE_ACCESS: "true"
+      GLIDEPATH_CF_ACCESS_TEAM_DOMAIN: ${GLIDEPATH_CF_ACCESS_TEAM_DOMAIN:?}
+      GLIDEPATH_CF_ACCESS_AUD: ${GLIDEPATH_CF_ACCESS_AUD:?}
+      GLIDEPATH_ALLOWED_EMAILS: ${GLIDEPATH_ALLOWED_EMAILS:?}
+      GLIDEPATH_AUTH_USER: ${GLIDEPATH_AUTH_USER:-}
+      GLIDEPATH_AUTH_PASSWORD: ${GLIDEPATH_AUTH_PASSWORD:-}
+      GLIDEPATH_TIME_ZONE: ${GLIDEPATH_TIME_ZONE:-Europe/Amsterdam}
+      GLIDEPATH_TARGET_LOW: ${GLIDEPATH_TARGET_LOW:-3.9}
+      GLIDEPATH_TARGET_HIGH: ${GLIDEPATH_TARGET_HIGH:-10.0}
+      # MCP endpoint for Claude (docs/mcp.md). Off unless set to "on"; needs the Access bypass app first.
+      GLIDEPATH_MCP: ${GLIDEPATH_MCP:-}
+      GLIDEPATH_PUBLIC_URL: ${GLIDEPATH_PUBLIC_URL:-}
+      # LibreLinkUp follower account (docs/librelinkup.md). Off when empty. Mark the password as secret in Coolify.
+      GLIDEPATH_LLU_EMAIL: ${GLIDEPATH_LLU_EMAIL:-}
+      GLIDEPATH_LLU_PASSWORD: ${GLIDEPATH_LLU_PASSWORD:-}
+      GLIDEPATH_LLU_REGION: ${GLIDEPATH_LLU_REGION:-eu}
+      GLIDEPATH_LLU_INTERVAL_MIN: ${GLIDEPATH_LLU_INTERVAL_MIN:-1}
+      GLIDEPATH_LLU_KEY_DIR: /var/lib/glidepath-keys
+      # Garmin Connect Personal API (docs/garmin.md). Off unless "on". Enter the key in the app under Settings, or give it
+      # here as a secret. The key directory above also holds the key that encrypts it.
+      GLIDEPATH_GARMIN: ${GLIDEPATH_GARMIN:-off}
+      GLIDEPATH_GARMIN_KEY: ${GLIDEPATH_GARMIN_KEY:-}
+      GLIDEPATH_GARMIN_INTERVAL_MIN: ${GLIDEPATH_GARMIN_INTERVAL_MIN:-60}
+      # Optional meal analysis, server-only runtime secrets. Never build arguments.
+      GLIDEPATH_OPENAI_API_KEY: ${GLIDEPATH_OPENAI_API_KEY:-}
+      GLIDEPATH_ANTHROPIC_API_KEY: ${GLIDEPATH_ANTHROPIC_API_KEY:-}
+    volumes:
+      - glidepath-data:/data
+      - glidepath-keys:/var/lib/glidepath-keys
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/healthz"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+      # Traefik only routes healthy containers; check quickly after start.
+      start_period: 30s
+      start_interval: 3s
+
+volumes:
+  glidepath-data:
+  glidepath-keys:

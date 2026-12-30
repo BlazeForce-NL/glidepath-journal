@@ -1,0 +1,142 @@
+{
+  "kicker": "Events",
+  "title": "Events with glucose response",
+  "intro": {
+    "one": "Food, insulin, exercise and notes from Libre, your log and your assistant, with what your glucose did afterwards (window {hours} hour).",
+    "other": "Food, insulin, exercise and notes from Libre, your log and your assistant, with what your glucose did afterwards (window {hours} hours)."
+  },
+  "range": {
+    "from": "From",
+    "to": "To (inclusive)"
+  },
+  "note": "Start = mean sensor value from 20 min before to 5 min after the event. Food within {hours} hours of other food counts as ‘overlapping’ and is left out of averages and the top 5.",
+  "empty": "No events in this period.",
+  "noMatch": "No events match these filters.",
+  "suggestion": "suggestion: {name}",
+  "suggestedMark": "(suggestion)",
+  "openChart": "Chart of this workout",
+  "notCounted": "Not counted: {reason}",
+  "filter": {
+    "title": "Filters",
+    "kind": "Type",
+    "part": "Part of day",
+    "assessment": "Assessment",
+    "search": "Search",
+    "searchPlaceholder": "Description or meal",
+    "allKinds": "All types",
+    "noMeasurement": "All except single readings",
+    "allParts": "All parts of the day",
+    "allAssessments": "All assessments",
+    "counted": "Counted in averages",
+    "excluded": "Not counted",
+    "reset": "Clear filters",
+    "count": {
+      "one": "{shown} of {total} event",
+      "other": "{shown} of {total} events"
+    }
+  },
+  "col": {
+    "time": "Time",
+    "kind": "Type",
+    "dayPart": "Part of day",
+    "description": "Description",
+    "carbs": "Carbs",
+    "bolus": "Rapid",
+    "basal": "Basal",
+    "start": "Start",
+    "peak": "Peak",
+    "after2h": "After 2 h",
+    "rise": "Rise",
+    "lowest": "Lowest",
+    "drop": "Drop",
+    "assessment": "Assessment"
+  },
+  "help": {
+    "intro": "Every time you ate, took insulin, exercised or wrote a note, with what your glucose did in the hours after. Filter by type, part of the day and assessment, or search for a meal.",
+    "screen": {
+      "title": "Events",
+      "what": "A list of all events in the chosen period: from the Libre app, your log, confirmed suggestions from your assistant and watch workouts. For each event you see how your sensor glucose went afterwards.",
+      "read": "Each row is one event. The glucose columns compare the value around the event (Start) with the highest and lowest point afterwards. Tap the date to open that day in the log.",
+      "watch": "An event that is ‘not counted’ has too few readings or overlaps with other food. It is still listed, but left out of averages and rankings.",
+      "calc": "Sensor source: LibreView historic values (every 15 min), filled in with LibreLinkUp where the export is still missing; scan values are not used. Start = mean of the sensor values from 20 min before up to and including 5 min after the event. Peak and lowest = highest and lowest sensor value after the event, within the response window from Settings (default 3 hours). After 2 h = mean from 110 to 130 min after the event. Rise = peak − start; drop = start − lowest.",
+      "limits": "An event is only assessed with at least 4 sensor values afterwards covering at least 90 minutes (or the whole window if that is shorter). Sensor glucose lags behind blood glucose. Libre times are local device times with an assumed time zone.",
+      "source": "Libre app (LibreView export), LibreLinkUp, your log, your watch. Calculation rules in src/analytics/compute.ts."
+    },
+    "time": {
+      "title": "Time",
+      "what": "Date and local time of the event.",
+      "read": "Tap it to open that day in the log."
+    },
+    "kind": {
+      "title": "Type",
+      "what": "What kind of event it is: meal, insulin, exercise, note or reading.",
+      "calc": "Libre insulin becomes Insulin; a Libre food entry is always Meal; notes with words such as exercise, running or walking become Exercise, with breakfast, lunch or ate Meal. Words are recognised in Dutch and English. Watch workouts are always Exercise."
+    },
+    "dayPart": {
+      "title": "Part of day",
+      "what": "Which part of the day a meal belongs to. Meals only.",
+      "calc": "By local time: before 05:00 snack, 05:00–10:30 breakfast, 10:30–15:00 lunch, 16:30–20:30 dinner, other times snack."
+    },
+    "description": {
+      "title": "Description",
+      "what": "What you ate, took or did, from Libre, your log or your watch.",
+      "read": "‘suggestion’ means Glidepath suggests a meal you have not confirmed yet."
+    },
+    "carbs": {
+      "title": "Carbohydrates (carbs)",
+      "what": "Carbs of this event, in grams.",
+      "read": "‘≥’ means a lower bound: an ingredient had no carb value, so the real number is higher. ‘(suggestion)’ is an unconfirmed estimate.",
+      "limits": "Carb values are indicative; the label on the pack takes precedence."
+    },
+    "bolus": {
+      "title": "Rapid",
+      "what": "Units of rapid-acting insulin with this event.",
+      "limits": "As entered in the Libre app or your log; Glidepath does not check or calculate this."
+    },
+    "basal": {
+      "title": "Basal",
+      "what": "Units of long-acting (basal) insulin with this event."
+    },
+    "start": {
+      "title": "Start",
+      "what": "Your sensor glucose around the event.",
+      "read": "The starting point for rise and drop.",
+      "calc": "Mean of the sensor values from 20 min before up to and including 5 min after the event. Without a value in that window the event is not counted (‘no start value’)."
+    },
+    "peak": {
+      "title": "Peak",
+      "what": "The highest sensor value after the event.",
+      "calc": "Maximum of the sensor values after the event, within the response window from Settings (default 3 hours)."
+    },
+    "after2h": {
+      "title": "After 2 hours",
+      "what": "Your sensor glucose about two hours after the event.",
+      "calc": "Mean of the sensor values from 110 up to and including 130 min after the event."
+    },
+    "rise": {
+      "title": "Rise",
+      "what": "How much your glucose went up: peak minus start.",
+      "read": "A large rise after a meal shows as ‘big peak’ in the assessment.",
+      "calc": "Peak − start, in the chosen unit."
+    },
+    "lowest": {
+      "title": "Lowest",
+      "what": "The lowest sensor value after the event.",
+      "watch": "A highlighted value is below your low limit.",
+      "calc": "Minimum of the sensor values after the event, within the response window."
+    },
+    "drop": {
+      "title": "Drop",
+      "what": "How much your glucose went down: start minus lowest.",
+      "calc": "Start − lowest, in the chosen unit."
+    },
+    "assessment": {
+      "title": "Assessment",
+      "what": "A short description of what your glucose did after the event. It describes; it is not a judgement or advice.",
+      "read": "For meals: big peak, moderate rise, calm or overlaps with other food. For exercise: drop and rise, clear drop, rise or little change.",
+      "watch": "‘Not counted’ underneath means the event is left out of averages and the top 5, with the reason.",
+      "calc": "Meal: overlapping when other food lies within the overlap time (Settings, default 1.5 hours) before or after; otherwise big peak for a rise of at least the limit from Settings (default 4.0 mmol/L), moderate rise for at least half of that, else calm. Exercise: drop and/or rise of at least 2.0 mmol/L (36 mg/dL). ‘Too few readings’: fewer than 4 values or less than 90 minutes after the event.\n\nNot counted (meals and exercise only): a logged workout that also comes from your watch (start within an hour, counted once), no start value, too few readings, or overlap with other food.",
+      "limits": "A rise after exercise can also come from food, stress or insulin; the assessment does not explain a cause."
+    }
+  }
+}

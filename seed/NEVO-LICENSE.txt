@@ -1,0 +1,12 @@
+Nederlands Voedingsstoffenbestand, NEVO-online versie 2025/9.0, Rijksinstituut voor Volksgezondheid en Milieu (RIVM). Licentie: CC BY 4.0
+
+https://creativecommons.org/licenses/by/4.0/
+https://www.rivm.nl/nederlands-voedingsstoffenbestand/gebruik-nevo-online/download-bestand
+https://www.rivm.nl/nederlands-voedingsstoffenbestand/toegang-nevo-gegevens/nevo-online/copyright-en-disclaimer
+
+NEVO2025_v9.0.csv is the unchanged main table supplied by RIVM.
+SHA-256 28a114cfffd7f74db78d0f008cdc90c78558becc1687d14a19162d98d5b8851e
+
+GlidePath selects nutrient columns, indexes Dutch names and synonyms,
+adds a search alias for dry oats and calculates rounded values per serving.
+The comparisons and selections are made by GlidePath and its user.

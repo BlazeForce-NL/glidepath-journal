@@ -1,0 +1,484 @@
+{
+  "release": {"title":"Versie van GlidePath","schema":"Databaseschema","local":"Lokale versie"},
+  "live": {
+    "title": "LibreLinkUp",
+    "intro": "GlidePath kan elke minuut je sensormetingen ophalen, ook als je deze pagina sluit. Je telefoon en LibreLinkUp moeten de metingen eerst delen.",
+    "open": "LibreLinkUp koppelen",
+    "account": "Gebruik een apart volgaccount dat alleen jouw metingen ziet. Controleer dit eerst in de LibreLinkUp-app.",
+    "email": "E-mailadres volgaccount",
+    "password": "Wachtwoord volgaccount",
+    "storage": "GlidePath bewaart je inloggegevens versleuteld op deze server en gebruikt ze om je metingen bij Abbott op te halen. De koppeling is onofficieel en kan uitvallen. Je kunt op elk moment ontkoppelen.",
+    "submit": "Controleren en koppelen",
+    "checking": "Even geduld, de koppeling wordt gecontroleerd…",
+    "cancel": "Annuleren",
+    "today": "Bekijk Vandaag",
+    "refresh": "Status vernieuwen",
+    "remove": "Ontkoppelen",
+    "confirm": "Ophalen stoppen en de opgeslagen inloggegevens verwijderen? Je metingen blijven bewaard.",
+    "connected": "Gekoppeld",
+    "disconnected": "Ontkoppeld",
+    "on": {
+      "one": "Gekoppeld · elke minuut een controle",
+      "other": "Gekoppeld · elke {minutes} minuten een controle"
+    },
+    "last": "Laatste meting {time} · laatst opgehaald {check}",
+    "failed": "Ophalen mislukt. Volgende poging rond {time}. Controleer je volgaccount in LibreLinkUp.",
+    "locked": "Het opgeslagen account kan niet worden geopend. Koppel opnieuw.",
+    "retry": "Probeer het opnieuw vanaf {time}.",
+    "error": {
+      "invalid": "Controleer het e-mailadres en wachtwoord van je volgaccount.",
+      "action": "Open eerst de LibreLinkUp-app en rond de aanmelding af.",
+      "limited": "Er zijn te veel aanvragen. Wacht even.",
+      "missing": "Geen gedeelde sensor gevonden. Accepteer de uitnodiging in LibreLinkUp.",
+      "multiple": "Dit account volgt meerdere personen. Gebruik een account dat alleen jou volgt.",
+      "changed": "De persoon is gewijzigd. Controleer de koppeling in LibreLinkUp.",
+      "busy": "De koppeling is al actief of wordt nog gecontroleerd. Vernieuw de pagina.",
+      "empty": "Geen geldige metingen ontvangen. Controleer de laatste meting in LibreLinkUp.",
+      "storage": "De server kan de gegevens niet veilig opslaan. Controleer de opslag.",
+      "unavailable": "Geen verbinding. Controleer je internet en vernieuw de pagina."
+    }
+  },
+  "withSettings": "Alle instellingen toevoegen",
+  "withPhotos": "Foto’s van gebruikte recepten toevoegen",
+  "saveFile": "JSON-bestand downloaden",
+  "scopeHelp": "De periode bevat de registraties met bronregels, eerdere versies van gezondheidsregistraties en gebruikte recepten. Een volledige export bevat ook de hele bibliotheek, foto’s en instellingen.",
+  "scopeCount": "In dit bestand gaan {photos} foto’s en {settings} instellingen mee. Controleer de inhoud vóór je het deelt.",
+  "scopeMismatch": "Controleer de periode en de geselecteerde gegevens.",
+  "preparing": "Export voorbereiden…",
+  "kicker": "Gegevens",
+  "title": "Importeren en bronnen",
+  "intro": "LibreView-export (CSV) en Suunto-workouts (JSON) toevoegen. Dubbele metingen worden overgeslagen; het originele bestand blijft bewaard.",
+  "unknown": "onbekend: kon de status niet laden, ververs de pagina",
+  "noConnection": "geen verbinding",
+  "type": {
+    "libreview_csv": "LibreView",
+    "suunto_json": "Suunto",
+    "librelinkup": "LibreLinkUp",
+    "suunto_api": "Suunto-koppeling",
+    "garmin_api": "Garmin-koppeling"
+  },
+  "proposals": {
+    "title": {
+      "one": "Klopt dit? ({count})",
+      "other": "Klopt dit? ({count})"
+    },
+    "loadFailed": "Voorstellen van je assistent konden niet worden geladen ({error}). Er kunnen voorstellen klaarstaan.",
+    "retry": "Opnieuw proberen",
+    "accept": "Klopt",
+    "reject": "Weggooien",
+    "failed": "Niet gelukt of onbekend ({error}). Controleer de lijst opnieuw voordat je het nog eens probeert.",
+    "reload": "Lijst opnieuw laden",
+    "kind": {
+      "weight": "Gewicht",
+      "wellbeing": "Welzijn",
+      "symptom": "Klacht",
+      "stress": "Stress",
+      "note": "Notitie",
+      "meal": "Maaltijd",
+      "insulin": "Insuline",
+      "blood_pressure": "Bloeddruk"
+    },
+    "look": "Bekijken",
+    "details": "Wat wordt er bewaard",
+    "keep": "Toch houden",
+    "more": {
+      "one": "Nog {count}",
+      "other": "Nog {count}"
+    },
+    "accepted": "{name} opgeslagen",
+    "rejected": "{name} weggegooid",
+    "changed": "Dit voorstel is al verwerkt of past niet meer bij het origineel. Laad de lijst opnieuw."
+  },
+  "upload": {
+    "title": "Exports toevoegen",
+    "choose": "Bestanden kiezen",
+    "hint": "LibreView: libreview.com › Glucosegeschiedenis › Glucosegegevens downloaden (Nederlandstalige export). Suunto: de workout-JSON uit de Suunto-app, of een Suunto-bundel die Claude voor je maakte.",
+    "busy": "{name}: bezig…",
+    "failed": "{name}: mislukt ({error})",
+    "result": "{name} ({type}): {new} nieuw, {duplicate} dubbel, {rejected} afgekeurd",
+    "refresh": "Overzicht verversen"
+  },
+  "status": {
+    "title": "Status",
+    "sensor": "Sensor (15 min, LibreView)",
+    "sensorValue": {
+      "one": "{n} meting, {first} t/m {last}",
+      "other": "{n} metingen, {first} t/m {last}"
+    },
+    "nothingYet": "nog niets",
+    "scans": "Scans",
+    "scansValue": {
+      "one": "{n} scan",
+      "other": "{n} scans"
+    },
+    "llu": "LibreLinkUp",
+    "lluOff": "niet ingeschakeld",
+    "lluValue": {
+      "one": "{n} meting, laatst {last}",
+      "other": "{n} metingen, laatst {last}"
+    },
+    "lluNone": "nog geen metingen",
+    "lluError": " · fout: {error}",
+    "suunto": "Suunto (via Claude)",
+    "suuntoValue": "laatste sync {last} · {workouts} trainingen, {days} dagen, {sleeps} slaapdelen",
+    "suuntoNone": "nog geen sync",
+    "garmin": "Garmin",
+    "garminValue": "laatste gegevens {last} · {workouts} trainingen, {days} dagen, {nights} nachten",
+    "libreMoments": "Momenten uit de Libre-app",
+    "libreMomentsValue": "{n} (eten, insuline, notities)",
+    "logJournal": "Logboek en assistent",
+    "logJournalValue": "{log} eigen regels, {journal} bevestigde voorstellen",
+    "timeZone": "Tijdzone"
+  },
+  "imports": {
+    "title": "Imports",
+    "none": "Nog geen imports.",
+    "scope": "Automatische imports staan per dag bij elkaar, voor de laatste 7 dagen. Daarnaast zie je de laatste 20 andere imports. Oudere metingen blijven gewoon bewaard.",
+    "automatic": {
+      "one": "Automatisch, {n} keer",
+      "other": "Automatisch, {n} keer"
+    },
+    "col": {
+      "at": "Laatst",
+      "file": "Bestand",
+      "type": "Type",
+      "new": "Nieuw",
+      "duplicate": "Dubbel",
+      "rejected": "Afgekeurd",
+      "status": "Status"
+    },
+    "status": {
+      "ok": "ok",
+      "partial": "deels",
+      "failed": "mislukt"
+    }
+  },
+  "mcp": {
+    "extended": "Uitgebreide gezondheidsgegevens lezen",
+    "profileWrite": "Na chatakkoord opslaan · profiel, doelen, afspraken en planning",
+    "coachWrite": "Na chatakkoord opslaan · doelen, afspraken en planning",
+    "notebookOff": "Onderzoek uit",
+    "notebookRead": "Onderzoek lezen",
+    "suggest": "Voorstellen ter beoordeling",
+    "run": "Berekeningen direct opslaan",
+    "saved": "Laatste geslaagde bewaaropdracht voor coaching of onderzoek · {at}",
+    "accessLink": "Onderzoeksrechten",
+    "title": "Koppeling met je AI-assistent (MCP)",
+    "unknown": "Status {unknown}. Koppelingen kunnen nog actief zijn.",
+    "address": "MCP-adres voor ChatGPT, Claude en Codex",
+    "claudeOn": "Claude · Volledige leestoegang aan, inclusief notities",
+    "claudeOff": "Claude · Extra leestoegang uit",
+    "claudeDetails": "Wat mag Claude lezen?",
+    "claudeExplanation": "Met volledige leestoegang kan Claude (Anthropic) je hele geschiedenis en nieuwe gegevens opvragen. Dit omvat glucose, voeding, medicatie, insuline, maaltijdafspraken, klachten, gewicht, sport, slaap, hartslag, herstel, sportprofiel, coachafspraken, analyses en persoonlijke notities. Foto’s, gps-routes en inloggegevens blijven afgeschermd. Deze keuze geeft geen extra schrijfrechten. De bestaande toegang tot je logboek en Suunto blijft ook na uitzetten werken. Na opnieuw koppelen moet je deze keuze opnieuw maken.",
+    "claudeEnable": "Claude volledige leestoegang geven, inclusief notities",
+    "claudeDisable": "Extra leestoegang voor Claude uitzetten",
+    "claudeMultiple": "Er zijn meerdere Claude-verbindingen. Houd één koppeling over om extra toegang te kunnen geven.",
+    "claudeFailed": "Wijziging niet bevestigd. Ververs de pagina en controleer de verbinding.",
+    "connection": "{client} · {scope} · laatst gebruikt {last}",
+    "scope": {
+      "demo": "alleen fictieve gegevens",
+      "weekly": "alleen eigen weekcijfers",
+      "health": "volledige leestoegang tot gezondheidsgegevens, analyses en notities",
+      "read": "lezen",
+      "propose": "voorstellen",
+      "import": "Suunto importeren"
+    },
+    "revoke": "Intrekken",
+    "revokeFailed": "Intrekken niet bevestigd ({error}). De koppeling kan nog actief zijn; probeer opnieuw.",
+    "none": "Geen actieve koppelingen.",
+    "audit": "Laatste aanroepen",
+    "auditLine": "{at} {tool} {args} → {outcome}, {items} items, {bytes} bytes"
+  },
+  "yourData": {
+    "title": "Je gegevens",
+    "loadFailed": "Overzicht niet geladen: {error}",
+    "intro": "Wat Glidepath bewaart en waar. De export is leesbare JSON; toegangstokens gaan er nooit in mee.",
+    "col": {
+      "category": "Soort",
+      "data": "Gegevens",
+      "rows": "Aantal",
+      "period": "Periode"
+    },
+    "category": {
+      "gezondheid": "Gezondheid",
+      "bron": "Bron en herkomst",
+      "referentie": "Eigen lijsten",
+      "assistent": "Assistent",
+      "toegang": "Toegang"
+    },
+    "notInExport": "(niet in export)",
+    "rawFiles": {
+      "one": "Originele importbestanden: {n} ({mb} MB).",
+      "other": "Originele importbestanden: {n} ({mb} MB)."
+    },
+    "deletedPeriods": "Definitief verwijderd (wordt bij imports overgeslagen): {periods}.",
+    "period": "{from} t/m {to}",
+    "exportAll": "Volledige export bekijken",
+    "exportFailed": "Export mislukt: {error}",
+    "previewTitle": "Periode kiezen",
+    "from": "Vanaf",
+    "to": "Tot en met",
+    "previewButton": "Overzicht tonen"
+  },
+  "preview": {
+    "onlyOverview": "Dit is alleen een overzicht. Er is niets verwijderd.",
+    "database": "In de database",
+    "sourceRecords": "Originele bronregels: {n}",
+    "noTimeData": "Geen tijdgebonden gegevens in deze periode.",
+    "files": "Originele importbestanden",
+    "file": "{name} ({type}, {date})",
+    "otherDays": " – bevat ook andere dagen",
+    "none": "Geen.",
+    "notTouched": "Blijft staan",
+    "outside": "Kopieën buiten Glidepath",
+    "export": "Periode-export bekijken",
+    "failed": "Overzicht mislukt: {error}"
+  },
+  "delete": {
+    "title": "Definitief verwijderen",
+    "warning": "Dit kan niet ongedaan worden gemaakt in Glidepath. Exporteer de periode eerst als je de gegevens wilt bewaren.",
+    "typeBefore": "Typ ",
+    "typeAfter": " om te bevestigen.",
+    "confirmLabel": "Bevestiging",
+    "button": "Definitief verwijderen",
+    "done": "Verwijderd: {rows} regels en {source} originele bronregels uit {period}. Deze periode wordt voortaan bij imports overgeslagen.",
+    "filesRemoved": "Originele bestanden verwijderd: {files}.",
+    "filesKept": "Blijven staan:",
+    "backups": "Back-ups bevatten deze gegevens nog tot ze uit de rotatie vallen.",
+    "failed": "Verwijderen mislukt: {error}"
+  },
+  "food": {
+    "outdated": "Dit voorstel past niet meer, want het origineel is intussen aangepast of verwijderd. Gooi het weg en vraag je assistent om een nieuw voorstel.",
+    "kind": {
+      "meal": "Maaltijd",
+      "recipe": "Recept",
+      "product": "Product"
+    },
+    "new": {
+      "meal": "Nieuwe maaltijd",
+      "recipe": "Nieuw recept",
+      "product": "Nieuw product"
+    },
+    "change": {
+      "meal": "Maaltijd aanpassen",
+      "recipe": "Recept aanpassen",
+      "product": "Product aanpassen"
+    },
+    "variant": {
+      "recipe": "Nieuwe variant"
+    },
+    "variantOf": "Vergeleken met {name}. Dat recept blijft gewoon staan.",
+    "removed": "{was}, eruit",
+    "added": "{grams}, erbij",
+    "wasNow": "{was} → {now}",
+    "estimated": "geschat",
+    "noCarbs": "koolhydraten onbekend",
+    "carbs": "{grams} g KH",
+    "total": "Totaal {grams} g koolhydraten",
+    "totalPortion": "{grams} g koolhydraten per portie",
+    "totalChange": "Koolhydraten {was} → {now} g",
+    "nutrient": {
+      "kcal": "Energie",
+      "protein": "Eiwit",
+      "fat": "Vet",
+      "fibre": "Vezels",
+      "sugars": "Suikers",
+      "saturatedFat": "Verzadigd vet",
+      "salt": "Zout"
+    },
+    "nevoDiffers": "{name}: {own} g KH per 100 g. RIVM (NEVO {code}) zegt {nevo} g.",
+    "nevoFollow": "Alle voedingswaarden komen daarna van het RIVM. De doseerhulp geeft geen uitkomst voor maaltijden met NEVO-producten.",
+    "lowerBound": "Van minstens één product zijn de koolhydraten onbekend. Het totaal is een ondergrens.",
+    "alsoRecipe": "Wordt ook als recept bewaard.",
+    "historyKept": "Hoeveelheden per portie. Maaltijden die al in je Logboek staan, veranderen niet.",
+    "usedIn": {
+      "one": "Zit in {count} recept. Dat rekent daarna met de nieuwe waarde. Maaltijden die al in je Logboek staan, veranderen niet.",
+      "other": "Zit in {count} recepten. Die rekenen daarna met de nieuwe waarde. Maaltijden die al in je Logboek staan, veranderen niet."
+    },
+    "field": {
+      "nevo": "Volgt RIVM (NEVO)",
+      "rating": "Hoe het viel",
+      "countWith": "Telt samen met",
+      "name": "Naam",
+      "date": "Datum",
+      "time": "Tijd",
+      "portion": "Portie",
+      "extraCarbs": "Extra koolhydraten",
+      "moment": "Moment",
+      "sportPhase": "Rond sport",
+      "note": "Opmerking",
+      "servings": "Aantal porties",
+      "yieldGrams": "Gewicht hele gerecht",
+      "source": "Bron",
+      "preparation": "Bereiding",
+      "carbsPer100g": "Koolhydraten per 100 g",
+      "portionG": "Gewicht per portie",
+      "portionLabel": "Portienaam",
+      "category": "Categorie",
+      "brand": "Merk",
+      "barcode": "Streepjescode",
+      "yieldMl": "Inhoud hele gerecht",
+      "labelSource": "Bron van de waarden",
+      "reference": "Link naar de bron",
+      "basis": "Omgerekend",
+      "mergeInto": "Samenvoegen met",
+      "per100": {
+        "kcal": "Energie per 100 g",
+        "carbs": "Koolhydraten per 100 g",
+        "sugars": "Suikers per 100 g",
+        "protein": "Eiwit per 100 g",
+        "fat": "Vet per 100 g",
+        "saturatedFat": "Verzadigd vet per 100 g",
+        "fibre": "Vezels per 100 g",
+        "salt": "Zout per 100 g"
+      }
+    },
+    "source": {
+      "manufacturer": "Site van de fabrikant",
+      "package": "Etiket op de verpakking",
+      "user": "Zelf ingevuld",
+      "estimate": "Schatting",
+      "unknown": "Onbekend",
+      "nevo": "NEVO"
+    },
+    "recipesChange": {
+      "one": "Koolhydraten per portie in {count} recept",
+      "other": "Koolhydraten per portie in {count} recepten"
+    }
+  },
+  "help": {
+    "intro": "Hier voeg je exports van LibreView en Suunto toe, zie je welke bronnen binnenkomen en bevestig je voorstellen van je assistent. Onderaan zie je wat Glidepath bewaart, kun je alles exporteren en een periode definitief verwijderen.",
+    "screen": {
+      "title": "Gegevens",
+      "what": "Het scherm waar je gegevens binnenkomen en weer weg kunnen. Je ziet welke bestanden zijn ingelezen, hoe recent je sensor- en Suunto-gegevens zijn en welke apps toegang hebben.",
+      "read": "Kijk eerst bij Status: staat de laatste meting van gisteren of vandaag, dan is je data bij. Bij Imports zie je per bestand hoeveel regels nieuw, dubbel of afgekeurd waren.",
+      "watch": "Afgekeurde regels of een foutmelding bij LibreLinkUp betekenen dat er gegevens kunnen ontbreken. Verwijderen kan niet ongedaan worden gemaakt.",
+      "calc": "Dubbele bronregels worden herkend aan bron en sleutel en niet opnieuw opgeslagen. Elk geüpload bestand wordt als origineel bewaard (DATA_DIR/raw) met een importtaak (import_job) als herkomst.",
+      "limits": "LibreLinkUp is een onofficiële koppeling die zonder waarschuwing kan stoppen; de LibreView-CSV blijft de referentie. Suunto-gegevens komen alleen binnen via Claude (MCP) of een geüploade bundel.",
+      "source": "docs/librelinkup.md, docs/suunto.md, docs/delete.md, docs/mcp.md."
+    },
+    "proposals": {
+      "title": "Voorstellen van je assistent",
+      "what": "Dingen die je in een gesprek aan je AI-assistent hebt verteld, zoals een maaltijd, je gewicht of hoe je je voelt. De assistent slaat ze niet zelf op, maar zet ze hier en op Vandaag klaar.",
+      "read": "Klopt het? Kies ‘Klopt’ en het komt in je Logboek. Klopt het niet, tik dan op het kruisje en kies ‘Weggooien’. Staat er ‘Bekijken’, dan verandert er iets wat al bestaat of verdient een waarde aandacht. Je ziet dan eerst alles wat wordt bewaard.",
+      "watch": "Een voorstel telt pas mee als jij het hebt bevestigd. Een bevestigd voorstel corrigeer je later in het Logboek. ‘Geschat’ betekent dat jij het gewicht niet hebt gewogen of genoemd. Controleer dat extra. Met geschatte hoeveelheden rekent de doseerhulp niet. Een variant met minder koolhydraten geeft niet vanzelf een betere glucosereactie. Vergelijk ze als je beide een paar keer hebt gegeten.",
+      "calc": "De assistent maakt een voorstel met een MCP-tool zoals propose_journal_entry of propose_meal (scope ‘voorstellen’). Pas na bevestigen wordt het een registratie; twee keer bevestigen wordt door de server geweigerd. Koolhydraten komen uit je eigen producten, uit NEVO of van het etiket dat je hebt doorgegeven. Eiwit, vet, vezels, suikers en energie zijn alleen bekend voor NEVO-producten. ‘≥’ betekent dat er producten ontbreken. Een voorstel op iets wat je intussen zelf hebt aangepast, wordt geweigerd."
+    },
+    "upload": {
+      "title": "Exports toevoegen",
+      "what": "Hier lees je bestanden in: de glucose-export van LibreView (CSV) en workouts uit de Suunto-app (JSON) of een Suunto-bundel.",
+      "read": "Na het inlezen zie je per bestand hoeveel regels nieuw, dubbel en afgekeurd waren.",
+      "watch": "Hetzelfde bestand twee keer inlezen kan geen kwaad: dubbele regels worden overgeslagen. Gebruik de Nederlandstalige LibreView-export.",
+      "calc": "Upload via POST /api/import. Het type wordt uit de inhoud herkend. Een workout die al via de Suunto-koppeling binnenkwam (start binnen 2 minuten) wordt aangevuld in plaats van dubbel opgeslagen. Gegevens in een definitief verwijderde periode worden overgeslagen.",
+      "source": "docs/suunto.md (bundelformaat glidepath-suunto-bundle/1), docs/delete.md."
+    },
+    "status": {
+      "title": "Status",
+      "what": "Hoeveel gegevens er per bron zijn en hoe recent ze zijn.",
+      "read": "Is de laatste datum oud, dan is je data niet bij. Voeg dan een nieuwe export toe of controleer de koppeling.",
+      "watch": "‘onbekend’ betekent dat de status niet kon worden geladen; het zegt niet dat iets uit staat."
+    },
+    "status_sensor": {
+      "title": "Sensor (LibreView)",
+      "what": "De automatische sensorwaarden uit je LibreView-export, één per 15 minuten.",
+      "read": "Je ziet het aantal metingen en de eerste en laatste.",
+      "calc": "LibreView-reeks ‘historic’ (interval 15 minuten). Dit is de hoofdbron voor tijd in bereik en het glucoseprofiel."
+    },
+    "status_scans": {
+      "title": "Scans",
+      "what": "De keren dat je je sensor scande. Die waarden staan apart in de LibreView-export.",
+      "calc": "LibreView-reeks ‘scan’."
+    },
+    "status_llu": {
+      "title": "LibreLinkUp",
+      "what": "Automatisch ophalen van je sensorwaarden via LibreLinkUp, voor de periode waar nog geen LibreView-export is.",
+      "read": "Je ziet hoeveel metingen zo binnenkwamen en wanneer de laatste was. Een fout staat erachter.",
+      "watch": "‘Niet ingeschakeld’ is normaal als je dit niet hebt ingesteld. Bij een fout over je account: open LibreLinkUp één keer met dat account en accepteer de voorwaarden.",
+      "calc": "GlidePath controleert standaard elke minuut. Vandaag toont de nieuwste metingen. Voor rapporten vult LibreLinkUp hiaten in de LibreView-export aan met maximaal één meting per kwartier.",
+      "limits": "Onofficiële API van Abbott; kan zonder waarschuwing stoppen. De CSV-export blijft de referentie.",
+      "source": "docs/librelinkup.md, docs/adr/0003-librelinkup-polling.md."
+    },
+    "status_suunto": {
+      "title": "Suunto (via Claude)",
+      "what": "Trainingen, stappen, slaap en dagelijkse bronnen van je Suunto-horloge. Claude haalt die op en zet ze in Glidepath.",
+      "read": "Je ziet wanneer de laatste sync was en hoeveel trainingen, dagen en slaapdelen er zijn.",
+      "watch": "Waarden van het horloge zijn schattingen, geen medische metingen.",
+      "calc": "Claude leest Suunto met de Suunto-connector en schrijft met de MCP-tool import_suunto_data (scope ‘Suunto importeren’). De Glidepath-server praat zelf nooit met Suunto. Elke aanroep is een importtaak van het type Suunto-koppeling.",
+      "limits": "GPS-posities en serienummers worden niet opgeslagen. Licht- en REM-slaap meldt niet elk horloge.",
+      "source": "docs/suunto.md."
+    },
+    "status_garmin": {
+      "title": "Garmin",
+      "what": "Trainingen, dagen en nachten die via de Garmin-koppeling binnenkwamen.",
+      "read": "Meet je ook met Suunto, dan telt per dag, nacht en training één horloge. De andere opname blijft bewaard.",
+      "source": "docs/garmin.md."
+    },
+    "status_libreMoments": {
+      "title": "Momenten uit de Libre-app",
+      "what": "Wat je in de Libre-app noteerde: eten, insuline en notities. Ze komen mee met de LibreView-export.",
+      "read": "In het Logboek kun je zo’n moment aanvullen; het origineel blijft ongewijzigd."
+    },
+    "status_logJournal": {
+      "title": "Logboek en assistent",
+      "what": "Het aantal regels dat je zelf in het Logboek hebt gezet, en het aantal voorstellen van je assistent dat je hebt bevestigd."
+    },
+    "status_timeZone": {
+      "title": "Tijdzone",
+      "what": "De tijdzone waarin Glidepath tijden en dagen toont.",
+      "calc": "Instelling GLIDEPATH_TIME_ZONE op de server (standaard Europe/Amsterdam). Glucosetijden in de export zijn lokale apparaattijden; ze worden in deze zone gelezen."
+    },
+    "imports": {
+      "title": "Imports",
+      "what": "Elk bestand dat gegevens binnenbracht. De automatische koppelingen zijn per bron en dag opgeteld.",
+      "read": "Status ‘ok’: alles is ingelezen. ‘Deels’: een deel van de regels is afgekeurd. ‘Mislukt’: er is niets ingelezen.",
+      "calc": "Automatische rijen tellen alle ophaalrondes van die dag met nieuwe gegevens op (LibreLinkUp) of alle rondes (Suunto). Afgekeurd is daar het hoogste aantal in één ronde, omdat elke ronde dezelfde regels opnieuw kan afkeuren. Dubbel blijft leeg. Status ‘deels’ als minstens één regel is afgekeurd; bij de Suunto-koppeling ‘mislukt’ als alle regels zijn afgekeurd."
+    },
+    "imports_new": {
+      "title": "Nieuw",
+      "what": "Regels die nog niet in Glidepath stonden en nu zijn toegevoegd."
+    },
+    "imports_duplicate": {
+      "title": "Dubbel",
+      "what": "Regels die al eerder waren ingelezen. Die worden overgeslagen, dus niets telt twee keer.",
+      "calc": "Herkend aan bron en bronsleutel. Regels in een definitief verwijderde periode tellen hier ook mee; ze worden niet opnieuw ingelezen."
+    },
+    "imports_rejected": {
+      "title": "Afgekeurd",
+      "what": "Regels die niet gelezen konden worden of geen geldige waarde hadden.",
+      "watch": "Veel afgekeurde regels? Controleer of het de juiste (Nederlandstalige) export is."
+    },
+    "imports_status": {
+      "title": "Status",
+      "what": "Ok, deels of mislukt: of alle regels van dit bestand zijn ingelezen."
+    },
+    "mcp": {
+      "title": "Koppeling met je AI-assistent (MCP)",
+      "what": "Welke assistenten gekoppeld zijn en welke toestemming je hebt gegeven.",
+      "read": "ChatGPT kan voorbeeldgegevens, weekcijfers of je volledige gezondheidsgeschiedenis en analyses lezen. Je kiest dit bij het verbinden. Claude en Codex hebben hun eigen rechten.",
+      "watch": "Herken je een koppeling niet, trek hem dan in. Wat je assistent leest, gaat door het gesprek.",
+      "calc": "GlidePath controleert per aanroep de verleende rechten. De gebruiksgeschiedenis bevat geen resultaten of gezondheidswaarden.",
+      "source": "docs/mcp.md, docs/adr/0002-mcp-server.md."
+    },
+    "yourData": {
+      "title": "Je gegevens",
+      "what": "Een overzicht van alles wat Glidepath bewaart, per soort, met aantallen en periode.",
+      "read": "‘Niet in export’ betekent dat iets wel bewaard wordt maar niet in de export gaat, zoals toegangsgegevens.",
+      "calc": "Soorten: gezondheid (glucose, logboek, gezondheidsregistraties, trainingen, slaap), bron en herkomst (originele bronregels, imports, verwijderde perioden), eigen lijsten (ingrediënten, maaltijden, insuline, factoren, instellingen), assistent (voorstellen, auditlog) en toegang."
+    },
+    "export": {
+      "title": "Exporteren",
+      "what": "Download al je gegevens als één leesbaar JSON-bestand, of alleen een gekozen periode.",
+      "read": "Bewaar het bestand op een veilige plek: er staan gezondheidsgegevens in.",
+      "calc": "Toegangstokens en koppelingsstatus gaan nooit mee in de export."
+    },
+    "delete": {
+      "title": "Definitief verwijderen",
+      "what": "Eerst zie je welke gegevens van een periode weg zouden gaan; er wordt dan nog niets verwijderd. Daarna kun je die periode definitief verwijderen.",
+      "read": "Om te bevestigen typ je de periode precies zoals getoond. Pas dan werkt de knop.",
+      "watch": "Dit kun je in Glidepath niet ongedaan maken. Exporteer de periode eerst als je de gegevens wilt bewaren. Back-ups, LibreView, Suunto en gesprekken met je assistent vallen erbuiten.",
+      "calc": "Verwijdert in één transactie glucosewaarden, trainingen met hartslag, slaap, Suunto-dag- en uurwaarden, logboekregels, gezondheidsregistraties met eerdere versies, voorstellen en originele bronregels van de periode. Eigen lijsten, instellingen, toegang en het auditlog blijven. Een origineel bestand met ook andere dagen blijft staan.",
+      "limits": "Maximaal 400 dagen per keer. De periode wordt vastgelegd (zonder waarden) en voortaan bij elke import, LibreLinkUp en Suunto-sync overgeslagen; dat terugdraaien kan alleen met de hand.",
+      "source": "docs/delete.md."
+    }
+  }
+}

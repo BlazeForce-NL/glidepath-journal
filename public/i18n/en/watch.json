@@ -1,0 +1,244 @@
+{
+  "title": "Garmin",
+  "intro": "Fetches workouts, sleep, heart rate, HRV, Body Battery and more through the official Garmin Connect Personal API. Read only, for personal use.",
+  "step1": "Create an API key in Garmin Connect (on a computer):",
+  "keyPage": "page for your API key",
+  "step2": "Choose how long the key is valid. Garmin emails you about a week before it ends.",
+  "step3": "Paste the key below. Never send it to a chat or an assistant.",
+  "key": "Garmin API key",
+  "valid": {
+    "label": "Validity you chose at Garmin",
+    "unknown": "I don't know",
+    "days": "{count} days"
+  },
+  "history": {
+    "label": "Fetch history",
+    "d90": "Last 90 days",
+    "y1": "Last year",
+    "all": "Everything",
+    "own": "From a date",
+    "from": "From"
+  },
+  "keepFiles": "Keep original FIT files",
+  "keepFilesHint": "Encrypted on your own server. These files also hold your locations and device numbers. Without this, GlidePath reads the file and then discards it.",
+  "share": "I understand that an assistant I give access can read this data too, and that I decide who has access.",
+  "otherAccount": "This is a different Garmin account than before. I still want to add the data of this account.",
+  "connect": "Connect Garmin",
+  "replace": "Replace key",
+  "newKey": "New key",
+  "checking": "Checking the key with Garmin…",
+  "connected": "Garmin is connected. Data is being fetched in the background.",
+  "disconnectConfirm": "Stop fetching and remove the key from this server? Your history stays.",
+  "disconnected": "Garmin is disconnected and the key is removed from this server. Delete the key in Garmin Connect too, so it no longer works anywhere.",
+  "keyStored": "Key",
+  "fromServer": "(set on the server)",
+  "deploymentKey": "This key is part of the server settings. You can only disconnect there.",
+  "validated": "Last checked",
+  "expires": "Key expires",
+  "expiresSoon": {
+    "one": "Your key expires in 1 day. Create a new one at Garmin and enter it here.",
+    "other": "Your key expires in {count} days. Create a new one at Garmin and enter it here."
+  },
+  "unavailable": "Secure storage for the key is not available on this server, so Garmin cannot be connected yet.",
+  "removedPeriods": "Periods you removed permanently are not fetched again.",
+  "progress": {
+    "one": "Fetching your history from {from}. 1 kind of data to go. This continues by itself.",
+    "other": "Fetching your history from {from}. {count} kinds of data to go. This continues by itself."
+  },
+  "perKind": "Per kind of data",
+  "perKindHint": "Empty means Garmin sent nothing. That is not the same as zero.",
+  "filesWaiting": {
+    "one": "1 workout file left to read.",
+    "other": "{count} workout files left to read."
+  },
+  "col": {
+    "kind": "Kind",
+    "status": "Status",
+    "history": "History",
+    "newest": "Newest value",
+    "date": "Date"
+  },
+  "state": {
+    "waiting": "waiting",
+    "ok": "fine",
+    "empty": "nothing received",
+    "partial": "partial",
+    "failed": "failed",
+    "unsupported": "not available",
+    "forbidden": "no permission",
+    "not_tested": "not tested yet",
+    "not_offered": "not offered",
+    "excluded": "left out on purpose"
+  },
+  "removeTitle": "Delete Garmin data",
+  "removeText": "Deletes everything that came in through Garmin, including kept files. Suunto, your logbook and your glucose stay. This cannot be undone.",
+  "removeWord": "Type Garmin to confirm",
+  "removeDo": "Delete permanently",
+  "removed": "The Garmin data has been deleted.",
+  "error": {
+    "key": "Garmin does not accept this key. Check that it is correct and still valid, or create a new one.",
+    "limited": "Garmin asks to wait. GlidePath tries again later by itself.",
+    "forbidden": "Garmin gives no permission for this data.",
+    "unsupported": "Garmin does not offer this for this account or watch.",
+    "server": "Garmin has a problem. GlidePath tries again later.",
+    "offline": "Garmin cannot be reached. GlidePath tries again later.",
+    "schema": "Garmin sent an unknown answer. It was not stored.",
+    "storage": "Storage on the server failed. Check disk space and key storage.",
+    "account": "This key belongs to a different Garmin account than before.",
+    "input": "Check the fields you filled in.",
+    "busy": "Another action is running. Try again in a moment.",
+    "off": "Garmin is switched off on this server.",
+    "other": "That did not work. Try again later."
+  },
+  "dataset": {
+    "daily": "Daily totals",
+    "activities": "Workouts",
+    "files": "Workout files",
+    "sleep": "Sleep",
+    "heart_rate": "Daytime heart rate",
+    "hrv": "HRV",
+    "body_battery": "Body Battery",
+    "vo2max": "VO2max",
+    "zones": "Heart rate zones",
+    "weight": "Weight",
+    "fitness_age": "Fitness age",
+    "spo2": "Blood oxygen",
+    "food": "Food and drinks",
+    "weight_goal": "Target weight"
+  },
+  "evidence": {
+    "documented": "described by Garmin, tested with made-up data",
+    "call_only": "only the request is described",
+    "not_offered": "not in the official API",
+    "excluded": "not requested on purpose"
+  },
+  "matrix": {
+    "title": "What Garmin does and does not deliver",
+    "intro": "For each kind, how certain the connection is and what your account has shown so far.",
+    "proof": "Evidence",
+    "seen": "For you"
+  },
+  "main": {
+    "title": "Main watch",
+    "intro": "If you wear two watches, one watch counts per day and per night, so nothing counts twice. Choose which watch goes first.",
+    "watch": "Watch",
+    "from": "From",
+    "always": "For my whole history",
+    "start": "from the beginning",
+    "since": "from {date}",
+    "saved": "Your choice is saved and the days are sorted again.",
+    "undo": "Undo last choice",
+    "coverage": "Taken from the other watch, because your main watch clearly saw less: {list}."
+  },
+  "domain": {
+    "day": "day",
+    "sleep": "sleep"
+  },
+  "pair": {
+    "title": "Recorded with two watches",
+    "minutes": "{n} min",
+    "counts": "counts",
+    "kept": "kept, does not count",
+    "same": "{share}% of the time overlaps with {brand}, so this counts as one workout.",
+    "unsure": "{share}% of the time overlaps with {brand}. That is too little to make it one workout automatically.",
+    "byYou": "Decided by you. {share}% of the time overlaps with {brand}.",
+    "split": "These are two workouts",
+    "join": "This is the same workout",
+    "auto": "Back to automatic",
+    "saved": "Saved. Both recordings are kept."
+  },
+  "own": {
+    "title": "Only from {brand}",
+    "note": "Values specific to {brand}, estimated by the watch. They are never averaged or compared with another brand."
+  },
+  "group": {
+    "recovery": "Body Battery, stress and breathing",
+    "night": "Night and HRV",
+    "fitness": "Fitness and movement",
+    "logged": "Entered in Garmin Connect"
+  },
+  "metric": {
+    "body_battery_max": "Body Battery highest",
+    "body_battery_min": "Body Battery lowest",
+    "body_battery_charged": "Charged",
+    "body_battery_drained": "Drained",
+    "stress_avg": "Stress average",
+    "stress_max": "Stress highest",
+    "respiration_avg": "Breathing",
+    "spo2_min": "Oxygen lowest",
+    "sleep_score": "Sleep score",
+    "hrv_night_avg": "HRV night",
+    "hrv_week_avg": "HRV 7 days",
+    "hrv_baseline_low": "HRV lower bound",
+    "hrv_baseline_high": "HRV upper bound",
+    "hrv_status": "HRV status",
+    "sleep_stress": "Stress in sleep",
+    "sleep_respiration": "Breathing in sleep",
+    "resting_hr": "Resting heart rate",
+    "vo2max_running": "VO2max running",
+    "vo2max_cycling": "VO2max cycling",
+    "fitness_age": "Fitness age",
+    "intensity_moderate_min": "Moderate activity",
+    "intensity_vigorous_min": "Vigorous activity",
+    "floors_up": "Floors",
+    "active_kcal": "Active energy",
+    "hydration_ml": "Drinks",
+    "food_kcal": "Energy from food",
+    "food_carbs_g": "Carbohydrates",
+    "food_protein_g": "Protein",
+    "food_fat_g": "Fat",
+    "weight_goal_kg": "Target weight"
+  },
+  "status": {
+    "BALANCED": "balanced",
+    "UNBALANCED": "unbalanced",
+    "LOW": "low",
+    "POOR": "poor",
+    "NO_STATUS": "no status yet"
+  },
+  "zones": {
+    "title": "Heart rate zones from Garmin",
+    "note": "Lower bounds as set in Garmin on {date}. Your GlidePath zones do not change because of this.",
+    "link": "Copy them into your coach profile yourself if you want."
+  },
+  "filter": {
+    "label": "Watch",
+    "all": "All watches"
+  },
+  "mixed": {
+    "one": "1 night of the other watch is left out of HRV, heart rate and sleep quality, because each brand measures differently.",
+    "other": "{count} nights of the other watch are left out of HRV, heart rate and sleep quality, because each brand measures differently."
+  },
+  "help": {
+    "garmin": {
+      "title": "Connecting Garmin",
+      "what": "GlidePath fetches your Garmin data every hour with a key you create yourself. The key is stored encrypted and can't be seen anywhere afterwards.",
+      "read": "Choose how far back you want to go. Recent days come first, then the history in small steps.",
+      "watch": "Delete the key in Garmin Connect too when you stop. Never enter it in a chat or assistant.",
+      "calc": "Official Garmin Connect Personal API, read requests only. Each round fetches the last 2 days again, and once a day the last 7. An empty or failed round deletes nothing.",
+      "limits": "For personal, non-commercial use only. Garmin publishes no fixed limits and may change the service. Training readiness, recovery time and training status are not in this API.",
+      "source": "docs/garmin.md."
+    },
+    "main": {
+      "title": "Main watch",
+      "what": "The watch that goes first when two watches measured the same day or night.",
+      "read": "If your main watch saw less than half of what the other one saw, the other watch counts for that day or night.",
+      "watch": "You can always turn this back. Nothing is thrown away.",
+      "calc": "Day: number of hours with heart rate. Night: sleep duration. Daily totals of two watches are never added up.",
+      "source": "docs/wearables.md."
+    },
+    "pair": {
+      "title": "The same workout on two watches",
+      "what": "Two recordings of different brands that mostly overlap count as one workout.",
+      "read": "If that is wrong, choose yourself. Both recordings are kept.",
+      "calc": "One workout if at least half of the shorter recording overlaps. Workouts that follow each other stay two workouts.",
+      "source": "docs/wearables.md."
+    },
+    "own": {
+      "title": "Values specific to your watch",
+      "what": "What a brand calculates in its own way, such as Body Battery, stress and HRV status.",
+      "watch": "An estimate by the watch, not a medical measurement. Body Battery is not the same as the daily resources of Suunto. Drinks say nothing about dehydration.",
+      "source": "docs/garmin.md."
+    }
+  }
+}

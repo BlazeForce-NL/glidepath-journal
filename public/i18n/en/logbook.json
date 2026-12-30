@@ -1,0 +1,336 @@
+{
+  "rating": {
+    "title": "How did {name} go down?",
+    "meal": "this meal",
+    "label": "How did it go down?",
+    "good": "Well",
+    "ok": "So-so",
+    "bad": "Not well",
+    "complaints": "Did anything bother you?",
+    "later": "Not now",
+    "done": "Done",
+    "clear": "Clear",
+    "failed": "Saving failed. Try again.",
+    "complaint": {
+      "full": "Too full",
+      "bloated": "Bloated",
+      "heartburn": "Heartburn",
+      "nausea": "Nauseous",
+      "cramps": "Stomach ache",
+      "diarrhea": "Diarrhoea",
+      "tired": "Tired",
+      "hungry": "Hungry again soon"
+    }
+  },
+  "timeline": {
+    "title": "My timeline",
+    "find": "Search your log",
+    "all": "All types",
+    "type": "Entry type",
+    "options": "More options",
+    "health": "Health over this period",
+    "day": "Open day",
+    "d1": "Day",
+    "d7": "7 days",
+    "d30": "30 days",
+    "d90": "90 days",
+    "d365": "1 year",
+    "empty": "No entries in this period.",
+    "more": "Show {n} more",
+    "partial": "Some health data could not be loaded. The timeline is incomplete.",
+    "limited": "At least 1,000 health entries were found for one day. Records and totals may be incomplete.",
+    "deletedHint": "Restore deleted notes, health measurements and confirmed proposals here."
+  },
+  "acceptMeal": "Use this suggestion",
+  "reviewPause": "Numeric previews are paused pending independent review. You can still log entries.",
+  "kicker": "Log",
+  "lead": "Your own entries, confirmed proposals, Libre and your watch share one timeline. Weight, blood pressure and wellbeing have no glucose response attached.",
+  "pickDate": "Choose a day",
+  "newMoment": "+ Log an event",
+  "empty": "Nothing on this day yet. Import your LibreView export or log an event.",
+  "list": {
+    "title": "Events on this day",
+    "legend": "For each event: what happened, the source, and on the right how your glucose responded.",
+    "aboutSource": "Source",
+    "aboutComplement": "Complete",
+    "aboutReaction": "Response"
+  },
+  "source": {
+    "libre": "Libre",
+    "journal": "Health",
+    "suunto": "Suunto",
+    "garmin": "Garmin",
+    "log": "Entered by you"
+  },
+  "workout": {
+    "question": "Same workout?",
+    "watch": "Your watch provides the start time and duration. Your own data is kept.",
+    "manual": "Your logged start time and duration are kept.",
+    "linked": "Merged workout",
+    "other": "Logged later or under another sport in Libre?",
+    "check": "The time or sport differs. Only merge if this is the same workout. The time and duration of your watch will be kept.",
+    "choose": "Choose a single record",
+    "effect": "Training effect {value}",
+    "glucose": "During workout {start} → {end}",
+    "lowest": "lowest {value}",
+    "chart": "View workout and glucose",
+    "fixed": "Unlink the workout to change the time, duration or sport.",
+    "add": "Add to watch workout",
+    "addNote": "Your entry will be linked to this workout. Your watch provides the time, duration and sport."
+  },
+  "merge": {
+    "question": "Same meal?",
+    "keep": "Your time of {time}, portion and carbs will be kept.",
+    "action": "Merge",
+    "undo": "Unlink",
+    "linked": "Merged with {source}",
+    "ignored": "{carbs} (excluded)",
+    "closeEditor": "Save or cancel your open entry first.",
+    "busy": "Updating logbook…",
+    "stale": "This event has changed. Refresh the logbook.",
+    "failed": "Could not verify the change. Refresh the logbook.",
+    "fixed": "Unlink the Libre meal to change the time.",
+    "remove": "Unlink the Libre meal before removing the meal and carbs."
+  },
+  "complemented": "completed",
+  "complement": "Complete",
+  "noDescription": "(no description)",
+  "suggestedMeal": "Suggested meal: {name} ({carbs} g carbs)",
+  "react": {
+    "start": "start",
+    "peak": "peak",
+    "rise": "largest change {value}",
+    "after2h": "after 2 h {value}",
+    "excluded": "not counted: {reason}",
+    "noSensor": "no sensor data"
+  },
+  "detail": {
+    "lunchWalk": "Lunch walk · {minutes} min (estimated)",
+    "carbs": "{value} g carbs",
+    "carbsAtLeast": "at least {value} g carbs",
+    "carbsSuggested": "{value} g carbs (suggestion, not confirmed)",
+    "carbsUnknown": "carbs unknown",
+    "unverified": "Libre row type 3: meaning not verified, check and complete it",
+    "bolus": "{value} U rapid",
+    "basal": "{value} U basal",
+    "otherInsulin": "{value} U insulin",
+    "fingerPrick": "finger prick {value}",
+    "glucose2h": "2 h later {value}"
+  },
+  "moment": {
+    "fasting": "Fasting",
+    "beforeBreakfast": "Before breakfast",
+    "afterBreakfast": "After breakfast",
+    "beforeLunch": "Before lunch",
+    "afterLunch": "After lunch",
+    "beforeDinner": "Before dinner",
+    "afterDinner": "After dinner",
+    "snack": "Snack",
+    "bedtime": "Before bed",
+    "night": "Night",
+    "exercise": "Exercise",
+    "correction": "Correction",
+    "hypo": "Hypo"
+  },
+  "sportPhase": {
+    "before": "Before exercise",
+    "during": "During exercise",
+    "after": "After exercise"
+  },
+  "field": {
+    "date": "Date",
+    "time": "Time",
+    "moment": "Moment",
+    "glucose": "Glucose (finger prick)",
+    "meal": "Meal",
+    "portion": "Portion (×)",
+    "carbsExtra": "Extra carbs (g)",
+    "sportPhase": "Around exercise",
+    "insulin": "Insulin",
+    "units": "Units (U)",
+    "exerciseMin": "Exercise (min)",
+    "exerciseType": "Type of exercise",
+    "factor": "Factor",
+    "glucose2h": "Glucose 2 hours later",
+    "note": "Note"
+  },
+  "manage": {
+    "actions": "Manage entry",
+    "edit": "Edit entry",
+    "delete": "Delete this entry?",
+    "extra": "More fields",
+    "own": "This removes the entry from your logbook.",
+    "meal": "This removes the entry from your logbook. The recipe stays in your library.",
+    "linked": "Only your own entry is removed. Original Libre and your watch records are kept.",
+    "journal": "You can restore this entry later in Log → More options → Show deleted entries.",
+    "basal": "This marks the scheduled entry for this day as skipped. It will not be logged again automatically.",
+    "undoTime": "You have 30 seconds to undo this.",
+    "undo": "Undo",
+    "deleted": "Entry at {time} removed",
+    "restored": "Entry restored",
+    "saved": "Entry saved",
+    "changed": "This entry has changed or was removed. Refresh the list and try again.",
+    "failed": "The action could not be confirmed. Check your connection and refresh the list.",
+    "undoFailed": "Could not restore the entry. Check your logbook first.",
+    "reload": "Your change was saved. Refresh the page to see the latest details.",
+    "draft": "Save or cancel the open form first."
+  },
+  "editor": {
+    "titleNew": "New event",
+    "titleEdit": "Edit event",
+    "titleComplement": "Complete Libre event",
+    "libreUnchanged": "The Libre row itself stays unchanged; your additions are linked to it.",
+    "fixedToLibre": "Fixed: belongs to the Libre event",
+    "mealSaved": "{name} (saved: {carbs} g)",
+    "mealSavedAtLeast": "{name} (saved: at least {carbs} g)",
+    "mealOption": "{name} ({carbs} g)",
+    "mealOptionAtLeast": "{name} (≥ {carbs} g)",
+    "walkEstimate": "{minutes} min estimated",
+    "walkHelp": "We estimate {minutes} minutes for this lunch walk. Enter the actual duration, leave it blank for the estimate or enter 0 to skip this walk.",
+    "exerciseTypePlaceholder": "e.g. running",
+    "total": "Total carbs: {value}",
+    "grams": "{value} g",
+    "gramsAtLeast": "at least {value} g",
+    "unknownItems": {
+      "one": " ({count} ingredient without a carbs value; the real total is higher)",
+      "other": " ({count} ingredients without a carbs value; the real total is higher)"
+    },
+    "fromSuggestion": " · suggestion, choose the meal to confirm it",
+    "libreHad": " · Libre had {carbs} g; your entry counts.",
+    "belowLow": "Below your low threshold of {value}.",
+    "invalid": "Not a valid number: {fields}. Use digits only, with a decimal point or comma if needed.",
+    "confirmDelete": "Delete this event? The Libre row itself is kept.",
+    "composition": "Ingredients as logged",
+    "compositionItem": "{ingredient}: {amount} {unit}, {carbs}",
+    "nevoLine": "NEVO {version} · {name} ({code})",
+    "nevoEdited": " · carbs adjusted by hand"
+  },
+  "dose": {
+    "title": "Dose calculator",
+    "foot": "Calculator using your own settings; you decide. Active insulin, exercise, illness, alcohol and fat/protein are not taken into account.",
+    "belowLow": "Glucose {value} (finger prick or sensor around this moment) is below your low threshold: no suggestion.",
+    "needsGlucose": "Enter your glucose (finger prick). Without a glucose value around this moment the calculator gives no suggestion, because a low value cannot be ruled out.",
+    "missingSettings": "First fill in under Settings: {list}.",
+    "blocked": "No suggestion:",
+    "units": "{value} U",
+    "breakdown": "Carbs {carbPart} (ratio 1:{ratio}) + correction {correctionPart} ({glucose} to {target} {unit}, factor {factor})",
+    "nevo": "The NEVO trial is only for the food log. The calculator does not use this meal.",
+    "invalid": "Enter valid numbers; the calculator does not work with incomplete input."
+  },
+  "help": {
+    "intro": "Pick a day or period. Search by text or type. Edit your own entries or tap the bin. Use Add details to add information to Libre or your watch.",
+    "screen": {
+      "title": "Log",
+      "what": "Your own entries, confirmed proposals, Libre and your watch share one timeline. Weight, blood pressure and wellbeing have no glucose response attached.",
+      "read": "Pick a day or period. Search by text or type. Edit your own entries or tap the bin. Use Add details to add information to Libre or your watch.",
+      "watch": "Is something missing from a meal, such as the carbs? Choose ‘Complete’. An event marked ‘not counted’ is left out of averages.",
+      "calc": "Each record appears once. Grouping separate events from Libre, your watch and personal entries requires a confirmed link. Original data is preserved. Your added carbohydrate and insulin values take precedence.",
+      "limits": "You can open the history of health entries with earlier versions. For a meal or workout deleted from the log, you have 30 seconds to undo the deletion.",
+      "source": "LibreView, LibreLinkUp, Suunto, Garmin, personal entries and confirmed proposals."
+    },
+    "dayList": {
+      "title": "My timeline",
+      "what": "Your own entries, confirmed proposals, Libre and your watch share one timeline. Weight, blood pressure and wellbeing have no glucose response attached.",
+      "read": "Below the description are the details: carbs, insulin, finger prick. On the right is the glucose response after the event.",
+      "watch": "‘carbs unknown’ on a meal means no carbs are known. Fill them in, otherwise the meal does not count in your carb totals.",
+      "calc": "The kind follows from the Libre row or from what you enter: with carbs or a meal = meal, otherwise with exercise = exercise, otherwise with insulin = insulin, only a glucose value = measurement, otherwise note. Libre notes are classified by Dutch and English keywords at the start of a word.",
+      "limits": "A Libre insulin row of type 3 has no verified meaning; it stays marked until you check it."
+    },
+    "source": {
+      "title": "Source of an event",
+      "what": "The label shows whether you entered the information, confirmed a proposal or are looking at a record from Libre or your watch.",
+      "read": "‘completed’ next to Libre means you added something to it.",
+      "watch": "Logged twice? Choose Merge on your meal to keep your time, portion and carbs. Unlink restores both events. Suggestions are for separate Libre food records without insulin on the same day, up to 15 minutes apart.",
+      "calc": "Source = libre (LibreView source row), log (manual entry, including merged meals), journal (journal_entry, not deleted, not weight or wellbeing), suunto (workout). Glidepath compares sport, start time and duration on the same day. Logged minutes count once for a compatible watch workout within an hour. Merge shows the workout, logbook entry and a Libre exercise note as one event. Unlink restores the separate rows. Food and insulin keep their own times."
+    },
+    "complement": {
+      "title": "Complete",
+      "what": "‘Complete’ adds to a Libre event what the Libre app does not know: the meal from your list, portion, extra carbs, insulin, exercise, a factor and a note.",
+      "read": "Date and time are fixed: they belong to the Libre event. The Libre row itself stays unchanged.",
+      "watch": "After completing, your carbs and insulin count, not Libre's. That way nothing is counted twice.",
+      "calc": "The completion is a log_entry with libreRecordId = id of the Libre source row (unique), so a new import never shifts anything. Meal name, carbs, ingredients and insulin name are kept as a snapshot at the time of logging (GP-004).",
+      "limits": "If ‘Count carbs and insulin from the Libre app’ is on and you log everything twice, it can count twice; see Settings."
+    },
+    "reaction": {
+      "title": "Glucose response",
+      "what": "How your sensor glucose responded after the event: the start, the highest value (peak), the largest change and the value after about 2 hours.",
+      "read": "The label sums it up, for example ‘big peak’ or ‘calm’. For exercise you see whether your glucose fell, rose or both.",
+      "watch": "‘not counted’ means this event is left out of averages and rankings, for example because of too few readings or another meal just before or after.",
+      "calc": "Start = mean of sensor values from 20 min before to 5 min after the event. Peak and lowest = within the analysis window (default 3 hours, adjustable 1–6 h). Largest change = peak − start. After 2 h = mean of 110–130 min after. Meal: big peak at a rise ≥ the ‘big rise’ threshold (default 4 mmol/L, 72 mg/dL), moderate rise at ≥ half of that, otherwise calm; another meal within the overlap time (default 1.5 hours) before or after gives ‘overlap’. Exercise: fall and/or rise of ≥ 2 mmol/L (36 mg/dL). Insufficient readings: fewer than 4 values after the event or less than 90 minutes (or the window, if shorter) observed.",
+      "limits": "Sensor glucose lags blood glucose, especially during exercise. The response describes but explains nothing: insulin, exercise and other factors overlap.",
+      "source": "Glidepath's fixed calculation rules (see Help → How Glidepath calculates), tightened after the review of 17 December 2026."
+    },
+    "moment": {
+      "title": "Moment",
+      "what": "Which moment of the day this entry belongs to, such as ‘Before breakfast’ or ‘Before bed’.",
+      "read": "When you complete a meal, the moment is filled in in advance based on the time.",
+      "calc": "Part of day by time: before 05:00 snack, before 10:30 breakfast, before 15:00 lunch, 16:30–20:30 dinner, otherwise snack. Stored as a fixed (Dutch) value in log_entry.moment."
+    },
+    "glucose": {
+      "title": "Glucose (finger prick)",
+      "what": "A glucose value you measure yourself with a finger prick, in the unit you choose under Settings.",
+      "read": "If the value is below your low threshold, you see a warning straight away.",
+      "watch": "Without sensor data in a period, the dashboard uses your finger pricks from the log.",
+      "calc": "Stored in mmol/L (1–35). In mg/dL mode converted with 18.016, except the consensus thresholds (3.0 ↔ 54, 3.9 ↔ 70, 7.8 ↔ 140, 10.0 ↔ 180, 13.9 ↔ 250)."
+    },
+    "meal": {
+      "title": "Meal",
+      "what": "Choose a meal from your own list. The carbs of that meal are recorded with this event.",
+      "read": "‘saved’ is the value from when you logged it. If you change the meal later, this event does not change with it.",
+      "watch": "A meal with ingredients without a carbs value shows ‘at least’: the real total is higher.",
+      "calc": "Total carbs = meal carbs × portion + extra carbs. If ‘Fill in default meal automatically’ is on, a Libre meal without carbs gets a suggestion (meal name in the note, otherwise the default meal for that part of the day); the suggestion only counts as confirmed once you choose the meal."
+    },
+    "portion": {
+      "title": "Portion",
+      "what": "How much of the meal you ate, as a factor. 1 is a whole portion, 0.5 half, 2 double.",
+      "calc": "Allowed 0.1 to 10; empty counts as 1."
+    },
+    "carbsExtra": {
+      "title": "Extra carbs",
+      "what": "Carbs in grams that are not in the chosen meal, for example an extra piece of fruit. Can also be used without a meal.",
+      "calc": "Allowed 0 to 500 g; added to meal × portion."
+    },
+    "sportPhase": {
+      "title": "Around exercise",
+      "what": "Whether you ate or drank this before, during or after exercise. Leave empty if it has nothing to do with exercise.",
+      "limits": "Currently only stored and shown; it does not change any calculation."
+    },
+    "insulin": {
+      "title": "Insulin",
+      "what": "Which insulin you injected and how many units. Choose the type from your own list.",
+      "read": "Whether it counts as rapid-acting or basal follows from the use set for the insulin type.",
+      "calc": "Insulin name and use are kept as a snapshot (GP-004). Units 0–100; units without a chosen type are refused."
+    },
+    "exercise": {
+      "title": "Exercise",
+      "what": "How many minutes you were active and what you did, for example running.",
+      "watch": "If the same workout also comes from your watch (starting within an hour), it counts once.",
+      "calc": "Minutes 0–1440."
+    },
+    "factor": {
+      "title": "Factor",
+      "what": "Something that can affect your glucose, such as stress, illness or alcohol. Choose from your Factors list.",
+      "read": "The factor then appears in the event's description."
+    },
+    "glucose2h": {
+      "title": "Glucose 2 hours later",
+      "what": "A finger prick about 2 hours after the event, if you measure one.",
+      "calc": "Stored in mmol/L (1–35). Separate from the sensor value ‘after 2 h’ (mean of 110–130 min) shown with the response."
+    },
+    "dose": {
+      "title": "Dose calculator",
+      "what": "A calculator that you switch on yourself under Settings. It uses your own carb ratio, correction factor and target, agreed with your diabetes team.",
+      "read": "The number always comes with its calculation. If it says ‘No suggestion’, it gives the reason and deliberately shows no number.",
+      "watch": "It is not advice: you decide. Active insulin, exercise, illness, alcohol and fat/protein are not taken into account. When in doubt, follow what you agreed with your diabetes team.",
+      "calc": "Units = carbs ÷ carb ratio + (glucose − target) ÷ correction factor, using the ratio and correction of the event's time block. A negative correction only if you switch it on. Rounded to your pen step (default 0.5 U). Glucose = your finger prick, otherwise the latest sensor value up to 20 min before the event (with a notice).",
+      "limits": "No number (fail closed) if: the calculator is off; your finger prick, the sensor value used, or any sensor value from 30 min before to 5 min after the event is below your low threshold (never lower than 3.9 mmol/L, 70 mg/dL); there is no glucose value; carb ratio, correction factor or target is missing; the event is more than 30 minutes from now; the carbs are not confirmed as complete (a suggestion or an ingredient without a carbs value); meal, portion and carbs do not match the chosen meal; the meal contains NEVO ingredients; an unconfirmed Libre insulin row (type 3) falls within the action time; or the result is above your maximum per dose. Rapid-acting insulin within the action time (default 4 hours) is not subtracted but shown as a warning. Input is checked first: glucose 1–35 mmol/L, carbs 0–500 g.",
+      "source": "src/dose.ts and POST /api/v1/logbook/dose (values never in a URL). Owner's decision, 2026-12-17; review 2026-12-17 (GP-001/002/003/005)."
+    }
+  },
+  "versions": {
+    "title": "Earlier versions",
+    "none": "This meal was not changed.",
+    "note": "This is the meal before each change. The charts use the current version.",
+    "line": "Until {when}: {name}, {portion}×, {carbs} g carbs"
+  }
+}

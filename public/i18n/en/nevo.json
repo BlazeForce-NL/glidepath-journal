@@ -1,0 +1,125 @@
+{
+  "title": "Search NEVO",
+  "kicker": "RIVM · Dutch food composition",
+  "per100g": "100 g",
+  "per100ml": "100 ml",
+  "perBasis": "per {basis}",
+  "source": "NEVO {version} · {code}",
+  "sourceEdited": "NEVO {version} · {code} · carbs edited by hand",
+  "carbsG": "{carbs} g carbs",
+  "carbsPer100ml": "{carbs} g carbs per 100 ml",
+  "foodMeta": "NEVO {version} · code {code} · per {basis}",
+  "back": "‹ All results",
+  "unknown": "Unknown",
+  "traces": "Traces",
+  "kcal": "{value} kcal",
+  "grams": "{value} g",
+  "nutrient": {
+    "energy": "Energy",
+    "protein": "Protein",
+    "fat": "Fat",
+    "fibre": "Fibre",
+    "sugars": "Sugars",
+    "polyols": "Polyols"
+  },
+  "nutrientNote": "Sugars and polyols are already included in the carbohydrates. For a branded product, use the current label.",
+  "mlOnly": "Only available per 100 ml. It cannot be saved in grams.",
+  "search": {
+    "label": "Product or code",
+    "placeholder": "E.g. rijst gekookt or 658",
+    "hint": "Search by name, synonym or NEVO code (product names are in Dutch). Check the preparation and the edible weight.",
+    "busy": "Searching…",
+    "none": "No results. Try fewer words or another name.",
+    "first": {
+      "one": "First {shown} of {count} result. Refine your search.",
+      "other": "First {shown} of {count} results. Refine your search."
+    },
+    "results": {
+      "one": "{count} result · Choose a product to compare.",
+      "other": "{count} results · Choose a product to compare."
+    },
+    "failed": "NEVO could not be loaded. {detail}"
+  },
+  "compare": {
+    "none": "No comparison",
+    "with": "Compare with own ingredient",
+    "weight": "Weight (g)",
+    "weightInvalid": "Enter a weight between {min} and {max} grams.",
+    "nevo": "NEVO · g carbs",
+    "own": "Own · g carbs",
+    "diff": "Difference · g carbs",
+    "carbTraces": "NEVO reports traces of carbohydrate for the value 0.",
+    "mlPortion": "Your own portion mentions ml. Weigh in grams for a valid comparison.",
+    "noMeasure": "No matching household measure in Portie-online. Weigh the portion yourself."
+  },
+  "recipes": {
+    "title": "If you replaced this ingredient",
+    "carbs": "{carbs} g carbs",
+    "atLeast": "at least {carbs} g carbs",
+    "line": "{meal} ({grams} g of this ingredient) · {before} → {after}"
+  },
+  "save": {
+    "title": "Save as your own variant",
+    "name": "New name",
+    "duplicateName": "{name} (NEVO {code})",
+    "remember": "Save this weight as the standard portion",
+    "confirm": "Product, preparation and weight in grams checked",
+    "note": "Your current ingredients and meals stay the same. The dose helper does not use meals with NEVO ingredients during the trial.",
+    "submit": "Save new ingredient"
+  },
+  "credit": {
+    "file": "Source file",
+    "license": "Licence",
+    "changes": "Selection of nutrients, search index, portion calculation and rounding by Glidepath."
+  },
+  "help": {
+    "intro": "Search Dutch foods in the RIVM's NEVO table, compare them with your own ingredient and, if you like, save one as a new ingredient.",
+    "screen": {
+      "title": "Searching NEVO",
+      "what": "NEVO is the Dutch food composition table from the RIVM. You search by name, synonym or NEVO code and compare a product with your own ingredient.",
+      "read": "Each result shows the carbohydrates per 100 g (or per 100 ml). Choose a product to see the values for your weight.",
+      "watch": "Choose the right variant: raw or cooked, with or without skin. For a branded product the label is what counts.",
+      "calc": "Searching runs locally on the server in the bundled catalogue; the app shows the first 20 hits. Amounts = weight × value per 100 g ÷ 100, rounded to 0.01.",
+      "limits": "View and compare only; nothing changes without explicitly saving a new ingredient. The dose helper gives no result for meals with NEVO ingredients.",
+      "source": "Nederlands Voedingsstoffenbestand (Dutch Food Composition Database), NEVO-online version 2025/9.0, RIVM. Licence CC BY 4.0."
+    },
+    "panel": {
+      "title": "Searching NEVO",
+      "what": "Search for a product by name, synonym or NEVO code, for example ‘rijst gekookt’ (cooked rice) or ‘658’. Product names are in Dutch.",
+      "read": "On the right of each result you see the carbohydrates per 100 g or per 100 ml.",
+      "watch": "Don't use personal notes as a search term.",
+      "calc": "The query goes to your own server (GET /api/v1/nevo/search); no request goes outside. The first 20 hits are shown.",
+      "limits": "Products based on 100 ml (53 of them) can only be viewed, not saved in grams."
+    },
+    "source": {
+      "title": "Source and licence",
+      "what": "The nutritional values come from the Dutch Food Composition Database (NEVO) of the RIVM.",
+      "read": "An ingredient from NEVO shows the version and the NEVO code. ‘Carbs edited by hand’ means you changed the carbohydrate value yourself.",
+      "calc": "Glidepath selects nutrients, indexes names and synonyms, adds a search alias for dry oats, and calculates and rounds portions.",
+      "limits": "The bundled version is fixed (2025/9.0) and is checked on loading (checksum, version, schema). A new release only arrives with a new app version.",
+      "source": "Nederlands Voedingsstoffenbestand, NEVO-online versie 2025/9.0, Rijksinstituut voor Volksgezondheid en Milieu (RIVM). Licence: CC BY 4.0."
+    },
+    "nutrients": {
+      "title": "Nutritional values",
+      "what": "Energy, protein, fat, fibre, sugars and polyols for the weight you enter.",
+      "read": "‘Unknown’ means NEVO has no value. ‘Traces’ means a very small amount.",
+      "watch": "Sugars and polyols are already part of the carbohydrates; don't add them again. A trace is not an allergen warning.",
+      "calc": "Value = weight × value per 100 g ÷ 100. Energy in whole kcal, the rest with one decimal."
+    },
+    "recipes": {
+      "title": "Effect on your meals",
+      "what": "What the total of each meal containing the chosen own ingredient would become with the NEVO value.",
+      "read": "On the left the current total, on the right the total with the NEVO value. ‘At least’ means another ingredient has no carb value yet.",
+      "watch": "This is only a comparison. Your meals do not change.",
+      "calc": "Per meal: lines with the chosen ingredient get grams × NEVO carbs per 100 g ÷ 100; other lines keep their own carbs. Sum rounded to 0.1 g."
+    },
+    "save": {
+      "title": "Saving as your own variant",
+      "what": "You can save the NEVO product as a new ingredient under your own name.",
+      "read": "Your existing ingredients and meals stay the same. You then choose the new ingredient in a meal yourself.",
+      "watch": "Confirm that product, preparation and weight in grams are right. The standard portion is optional.",
+      "calc": "The server checks the confirmation, version, code, unit and name, reads the source values itself and writes the ingredient and its source in one transaction. Portion 0.1–2,000 g.",
+      "limits": "A logged meal keeps its composition and source from that moment. The dose helper gives no result for meals with NEVO ingredients (trial)."
+    }
+  }
+}
